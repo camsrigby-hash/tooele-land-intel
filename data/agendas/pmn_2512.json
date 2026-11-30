@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "2512",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/2512.html",
-  "scraped_at": "2026-11-23T19:53:25.357765+00:00",
+  "scraped_at": "2026-11-30T20:51:51.675222+00:00",
   "notices": [
     {
       "notice_id": "1120181",
@@ -25,23 +25,6 @@
       "canceled": false
     },
     {
-      "notice_id": "1118709",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1118709.html",
-      "title": "Notice of Intent to Annex the Logan Annexation",
-      "event_date": "November 10, 2026 07:00 PM",
-      "event_date_iso": "2026-11-10T19:00:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "PUBLIC NOTICE\r\n\r\nLOGAN ANNEXATION\r\nPUBLIC HEARING\r\n\r\n\r\nOn September 22, 2026, the Lehi City Council passed Resolution #2026-54 approving Lehi City's intent to annex approximately 2.68 acres of real property owned by Danny Logan, located at approximately 1300 South 1700 West, Lehi, Utah. \r\nA public hearing has been scheduled before the Lehi City Council on the 10th day of November, 2026, at 7:00 p.m. for the purpose of receiving public comment.  The public hearing will be held at the Lehi Civic Center, in the Council Chambers, located at 131 N. 100 E., Lehi, UT.  \r\nThe Lehi City Council will annex the above described parcel unless, at or before the public hearing, written protests to the annexation are filed by the owners of real property located within the area proposed for annexation covering a majority of the total private land area within the entire area proposed for annexation and also is equal to at least 1/2 the assessed value of all private real property within the entire area proposed for annexation.",
-      "meeting_location": "131 N 100 E LEHI, UT 84043 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Teisha Wilson",
-      "contact_email": "twilson@lehi-ut.gov",
-      "posted_on": "October 27, 2026 10:52 PM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
       "notice_id": "1120439",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120439.html",
       "title": "Lehi City Notice of Public Hearing for a Fee Schedule Amendment",
@@ -56,6 +39,23 @@
       "contact_name": "Teisha Wilson",
       "contact_email": "twilson@lehi-ut.gov",
       "posted_on": "November 03, 2026 10:53 PM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1118709",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1118709.html",
+      "title": "Notice of Intent to Annex the Logan Annexation",
+      "event_date": "November 10, 2026 07:00 PM",
+      "event_date_iso": "2026-11-10T19:00:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "PUBLIC NOTICE\r\n\r\nLOGAN ANNEXATION\r\nPUBLIC HEARING\r\n\r\n\r\nOn September 22, 2026, the Lehi City Council passed Resolution #2026-54 approving Lehi City's intent to annex approximately 2.68 acres of real property owned by Danny Logan, located at approximately 1300 South 1700 West, Lehi, Utah. \r\nA public hearing has been scheduled before the Lehi City Council on the 10th day of November, 2026, at 7:00 p.m. for the purpose of receiving public comment.  The public hearing will be held at the Lehi Civic Center, in the Council Chambers, located at 131 N. 100 E., Lehi, UT.  \r\nThe Lehi City Council will annex the above described parcel unless, at or before the public hearing, written protests to the annexation are filed by the owners of real property located within the area proposed for annexation covering a majority of the total private land area within the entire area proposed for annexation and also is equal to at least 1/2 the assessed value of all private real property within the entire area proposed for annexation.",
+      "meeting_location": "131 N 100 E LEHI, UT 84043 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Teisha Wilson",
+      "contact_email": "twilson@lehi-ut.gov",
+      "posted_on": "October 27, 2026 10:52 PM",
       "attachments": [],
       "canceled": false
     },

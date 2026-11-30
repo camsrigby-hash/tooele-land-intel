@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "5555",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/5555.html",
-  "scraped_at": "2026-11-23T19:55:31.071149+00:00",
+  "scraped_at": "2026-11-30T20:54:05.987929+00:00",
   "notices": [
     {
       "notice_id": "1124347",
@@ -79,6 +79,39 @@
           "url": "https://www.utah.gov/pmn/files/1521487.pdf",
           "date_added": "2026/11/20 03:11 PM",
           "file_id": "1521487"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126593",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126593.html",
+      "title": "City Council Agenda",
+      "event_date": "December 1, 2026 06:00 PM",
+      "event_date_iso": "2026-12-01T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "CITY COUNCIL AGENDA\r\n\r\n\r\nTuesday, December 1, 2026, 6:00 PM\r\n\r\n1020 E. Pioneer Rd.\r\n\r\nDraper, Utah 84020\r\n\r\n\r\n6:00 PM STUDY SESSION (ADMINISTRATIVE CONFERENCE ROOM)\r\n\r\nCLOSED MEETING, IF NECESSARY - TO BE ANNOUNCED IN MOTION\r\n\r\nThe Draper City Council may temporarily recess the meeting and convene in a closed meeting as provided by UCA § 52-4-205.\r\n\r\nDiscussion: Council Assignments - Kellie\r\n\r\nDiscussion: Fiscal Year 2025-2026 Audit - John\r\n\r\nDiscussion: Willow Springs - Scott\r\n\r\nCouncil/Manager Reports\r\n\r\n7:00 PM BUSINESS SESSION\r\n\r\n1.\tCall to Order\r\n\r\n2.\tPledge of Allegiance\r\n\r\n3.\tPublic Comments\r\n\r\nTo be considerate of everyone attending the meeting, public comments will be restricted to items that are not listed on this or a future agenda and limited to three minutes per person. Comments which cannot be made within these limits should be submitted in writing to the City Recorder prior to noon the day before the meeting. Comments pertaining to an item on the agenda should not be given at this time but should be held until that item is called.\r\n\r\n4.\tConsent Items\r\n\r\n4.a Approve the Minutes of the November 10, 2026 and November 17, 2026 City Council Meetings\r\n\r\n4.b Approve Resolution #26-52\r\n\r\nA resolution of the Draper City Council approving the City Council Assignments for 2027. Staff: Kellie Challburg\r\n \r\n4.c Approve Ordinance #1747\r\n\r\nAn ordinance amending various chapters of Title 6 of the Draper City Municipal Code regarding business licensing and regulations. Staff: Travis DeJong\r\n\r\n4.d Approve Resolution #26-53\r\n\r\nA resolution of the Draper City Council appointing Fred Lowry to serve as the Mayor Pro Tempore for the Year 2027. Staff: Kellie Challburg\r\n\r\n4.e Approve Resolution #26-54\r\n\r\nA resolution reappointing Ty Montalvo to the Draper City Building Board of Appeals. Staff: Kellie Challburg\r\n\r\n4.f  Approve Resolution #26-55\r\n\r\nA resolution reappointing Shanda Gonzalez as a member of the Draper City Historic Preservation Commission. Staff: Kellie Challburg\r\n\r\n4.g Approve Resolution #26-57\r\n\r\nA resolution amending the Consolidated Fee Schedule of Draper City. Staff:\r\n\r\nJohn Vuyk.\r\n\r\n4.h Approve Resolution #26-56\r\n\r\nA resolution of the Draper City Council adopting the Draper City Communications Policy. Staff: Linda Peterson\r\n\r\n5.\tItems for Council Consideration\r\n\r\n5.a Public Hearing: Ordinance #1751\r\n\r\nAn ordinance amending the Official Zoning Map of Draper City for approximately 2.06 acres of land located at approximately 999 E. 13200 S. Staff report by Todd Draper.\r\n\r\n5.b Public Hearing: Ordinances #1748, #1749 and #1750\r\n\r\nOrdinances amending the Official Land Use Map and Official Zoning Map of Draper City and approving an amendment to a Development Agreement for approximately 0.61 acres located at 13720 S. 300 East. Staff report by Maryann DeHaven\r\n\r\n5.c Public Hearing: Resolution #26-58\r\n\r\nA resolution amending the adopted budget of Draper City for fiscal year 2026-2027. Staff report by John Vuyk\r\n\r\n6.\tAction Items\r\n \r\n6.a Action Item: Ordinance 1752\r\n\r\nOrdinance approving the 12th Amendment to the Hidden Canyon Estates-Mercer Mountain Estates Development Agreement for approximately 25.9 acres of land located at approximately 2635 East 15040 South. Staff report by Jennifer Jastremsky.\r\n\r\n7.\tAdjournment\r\n\r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper City Council meeting to be held December 1, 2026, were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\nNicole Smedley, CMC, City Recorder Draper City, State of Utah",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "November 25, 2026 03:42 PM",
+      "attachments": [
+        {
+          "file_name": "2026-12-01_CityCouncil_Agenda.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523719.pdf",
+          "date_added": "2026/11/25 03:41 PM",
+          "file_id": "1523719"
+        },
+        {
+          "file_name": "2026-12-01_CityCouncil_Packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523721.pdf",
+          "date_added": "2026/11/25 03:41 PM",
+          "file_id": "1523721"
         }
       ],
       "canceled": false
@@ -261,60 +294,6 @@
           "url": "https://www.utah.gov/pmn/files/1515399.pdf",
           "date_added": "2026/11/12 11:38 AM",
           "file_id": "1515399"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1116323",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1116323.html",
-      "title": "City Council Agenda",
-      "event_date": "October 20, 2026 06:00 PM",
-      "event_date_iso": "2026-10-20T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "CITY COUNCIL AGENDA\r\n\r\n\r\nTuesday, October 20, 2026, 6:00 PM\r\n\r\n1020 E. Pioneer Rd.\r\n\r\nDraper, Utah 84020\r\n\r\n6:00 PM STUDY SESSION (ADMINISTRATIVE CONFERENCE ROOM)\r\n\r\nCLOSED MEETING, IF NECESSARY - TO BE ANNOUNCED IN MOTION\r\n\r\nThe Draper City Council may temporarily recess the meeting and convene in a closed meeting as provided by UCA § 52-4-205.\r\n\r\nDiscussion: Fleet Policy - Robert\r\n\r\nCouncil Manager Reports\r\n\r\n7:00 PM BUSINESS SESSION\r\n\r\n1.\tCall to Order\r\n\r\n2.\tPledge of Allegiance\r\n\r\n3.\tProclamation - Extra Mile Day\r\n\r\n4.\tPublic Comments\r\n\r\nTo be considerate of everyone attending the meeting, public comments will be restricted to items that are not listed on this or a future agenda and limited to three minutes per person. Comments which cannot be made within these limits should be submitted in writing to the City Recorder prior to noon the day before the meeting. Comments pertaining to an item on the agenda should not be given at this time but should be held until that item is called.\r\n\r\n5.\tConsent Items\r\n\r\n5.a Approve the Minutes of the October 6, 2026 City Council Meeting\r\n\r\n5.b Approve Resolution #26-49\r\n\r\nA resolution of the Draper City Council amending and extending an agreement with APC Towers. Staff: Spencer DuShane.\r\n\r\n6.\tAdjournment\r\n \r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper City Council meeting to be held October 20, 2026, were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\n\r\nNicole Smedley, CMC, City Recorder Draper City, State of Utah",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "October 16, 2026 02:59 PM",
-      "attachments": [
-        {
-          "file_name": "2026-10-20_CityCouncil_Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1519605.pdf",
-          "date_added": "2026/11/18 04:14 PM",
-          "file_id": "1519605"
-        },
-        {
-          "file_name": "2026-10-20_CityCouncil_Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1502789.pdf",
-          "date_added": "2026/10/16 02:57 PM",
-          "file_id": "1502789"
-        },
-        {
-          "file_name": "2026-10-20_CityCouncil_Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1502791.pdf",
-          "date_added": "2026/10/16 02:58 PM",
-          "file_id": "1502791"
-        },
-        {
-          "file_name": "2026-10-20 Meeting Recap.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1504397.pdf",
-          "date_added": "2026/10/21 09:45 AM",
-          "file_id": "1504397"
-        },
-        {
-          "file_name": "Brief Fleet Management Policy_Presentation 20OCT2026.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1504399.pdf",
-          "date_added": "2026/10/21 09:45 AM",
-          "file_id": "1504399"
         }
       ],
       "canceled": false

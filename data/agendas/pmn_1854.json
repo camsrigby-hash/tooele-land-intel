@@ -4,8 +4,25 @@
   "public_body": "City of Saratoga Springs Planning Commission",
   "body_id": "1854",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1854.html",
-  "scraped_at": "2026-11-23T19:53:59.623572+00:00",
+  "scraped_at": "2026-11-30T20:52:28.292802+00:00",
   "notices": [
+    {
+      "notice_id": "1126088",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126088.html",
+      "title": "Public Hearings for Planning Commission",
+      "event_date": "December 10, 2026 06:00 PM",
+      "event_date_iso": "2026-12-10T18:00:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Notice of Public Hearing\r\n\r\nNotice is hereby given that The City of Saratoga Springs Planning Commission will conduct a public hearing during their regular meeting beginning at 6:00 p.m. on December 10, 2026 in the City Council Chambers, 319 S. Saratoga Road, Saratoga Springs UT 84045, on the following:\r\n\r\n1.\tAmendment to Title 19 Land Development Code of the City of Saratoga Springs, Chapter 19.08 Home Occupations - The code amendment would allow home occupations to have an outdoor sales stand located on a front porch or in the front yard. Citywide. City-Initiated. \r\n2.\tWest Lake Market Community Plan - Located at the southwest corner of Pony Express Parkway and Redwood Road. This is a new non-residential Community Plan that is contained within the City Center District Area Plan. Rick Magness and Ryan Bull as applicants.\r\n\r\nComments & questions may be directed to the Community Development Dept. 801-766-9793 ext. 155. Comments may also be submitted to comments@saratogasprings-ut.gov.",
+      "meeting_location": "319 South Saratoga Road Saratoga Springs, UT, UT 84045 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicolette Fike",
+      "contact_email": "nfike@saratogasprings-ut.gov",
+      "posted_on": "November 24, 2026 02:21 PM",
+      "attachments": [],
+      "canceled": false
+    },
     {
       "notice_id": "1120723",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120723.html",
@@ -241,67 +258,20 @@
       "canceled": true
     },
     {
-      "notice_id": "1101077",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1101077.html",
-      "title": "Planning Commission Meeting Annexation Policy Plan Notice",
+      "notice_id": "1102169",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1102169.html",
+      "title": "Public Hearings for Planning Commission",
       "event_date": "August 27, 2026 06:00 PM",
       "event_date_iso": "2026-08-27T18:00:00",
       "notice_types": [
         "Notice"
       ],
-      "agenda_text": "NOTICE OF PUBLIC MEETING\r\n\r\n\r\nNotice is hereby given that The City of Saratoga Springs Planning Commission will hold a Public Meeting to allow affected entities to examine and provide input on a proposed Amendment to the City's Annexation Policy Plan and Expansion Area Map.\r\n\r\nThe public meeting will occur on Thursday August 27, 2026 at 6:00 p.m. in the Saratoga Springs City Offices, City Council Chambers, 319 So. Saratoga Road, Saratoga Springs, Utah 84045.\r\n\r\nQuestions or Comments regarding this proposed amendment may be directed to the Planning Dept. 801-766-9793.",
+      "agenda_text": "Notice of Public Hearing for Planning Commission\r\n\r\nNotice is hereby given that The City of Saratoga Springs Planning Commission will conduct a public hearing during their regular meeting beginning at 6:00 p.m. on August 27, 2026 in the City Council Chambers, 319 S. Saratoga Road, Saratoga Springs UT 84045, on the following:\r\n\r\n1.\tAndover Rezone from Agricultural to R1-9 (Residential Single Family, 9,000), located at approximately northeast of Clark Drive and Pony Express Parkway. Scott Carson as applicant.\r\n2.\tAmendment to Title 19 Land Development Code of the City of Saratoga Springs, Chapter 19.20 - Internal Accessory Dwelling Units (IADUs). The proposed amendment establishes regulations for detached accessory dwelling units (DADUs), in accordance with recent changes to Utah State Code. Citywide. City-Initiated.\r\n3.\tAmendment to Title 18, Building and Construction Code, Chapter 18.02 - Flood Damage Prevention. The proposed amendment would update the City's floodplain development requirements, including increasing the required elevation of structures above the floodplain and providing a permitting process and flowchart for projects involving Letters of Map Revision (LOMR) and hydraulic analyses. Citywide. City-Initiated.\r\n\r\nComments & questions may be directed to the Community Development Dept. 801-766-9793 ext. 155. Comments may also be submitted to comments@saratogasprings-ut.gov.",
       "meeting_location": "319 South Saratoga Road Saratoga Springs, UT, UT 84045 Show in Apple Maps Show in Google Maps",
       "contact_name": "Nicolette Fike",
       "contact_email": "nfike@saratogasprings-ut.gov",
-      "posted_on": "August 11, 2026 01:09 PM",
-      "attachments": [
-        {
-          "file_name": "2026-08-27 Annexation Policy Plan Notice.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1472825.pdf",
-          "date_added": "2026/08/11 01:09 PM",
-          "file_id": "1472825"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1103425",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1103425.html",
-      "title": "Planning Commission Meeting",
-      "event_date": "August 27, 2026 06:00 PM",
-      "event_date_iso": "2026-08-27T18:00:00",
-      "notice_types": [
-        "Meeting"
-      ],
-      "agenda_text": "PLANNING COMMISSION MEETING\r\n\r\nCITY OF SARATOGA SPRINGS\r\nThursday, August 27, 2026 @ 6:00 pm\r\nCity of Saratoga Springs Council Chambers\r\n319 S. Saratoga Road, Saratoga Springs, UT 84045\r\n\r\n\r\nCALL TO ORDER\r\n\r\n1.\tPledge of Allegiance.\r\n2.\tRoll Call.\r\n3.\tPublic Input - This time has been set aside for the public to express ideas, concerns, and comments for subject matter not listed as public hearing on the agenda. Please avoid repetitive comments. Limit of 3 minutes per speaker, unused time may not be given to another. Time for Public Input is limited to no more than 15 minutes total.\r\n\r\nCONSENT ITEMS\r\n\r\nThe Commission may approve or recommend these items without discussion or public comment and may remove an item to the Business Items for discussion and consideration.\r\n\r\n1.\tSummerhill Phase 2 Amended Plat Amendment, located at 133 West Honeysuckle Drive. Shauna Kirkham as applicant. Planner II Caden Baines.\r\n2.\tApproval of Minutes: August 13, 2026\r\n\r\nBUSINESS ITEMS\r\n\r\nThe Commission will discuss (without public comment) and may either make a recommendation to the City Council, or approve the following items as needed:\r\n\r\n1.\tAnnexation Policy Plan and Expansion Area Map Update. Planner II Sam Stout.\r\n(Affected entities will be allowed time to provide input on the proposed Amendment).\r\n2.\tRedwood Medical Preliminary Plat and Site Plan, located at 1843 North Redwood Road. Colton Burton as applicant. Planner II Sam Stout.\r\n3.\tSCI Wasatch Lawn Funeral Home Preliminary Plat and Site Plan, located at 877 West Peony Drive. Brayden Allsop as applicant. Senior Planner David Jellen.\r\n\r\nPUBLIC HEARINGS\r\n\r\n\tThe Commission will accept public comment and may make a recommendation to the City Council for the following items:\r\n\r\n1.\tAndover Rezone from Agricultural to R1-9 (Residential Single Family, 9,000), located at approximately northeast of Clark Drive and Pony Express Parkway. Scott Carlson as applicant. Planner II Sam Stout.\r\n2.\tAmendment to Title 19 Land Development Code of the City of Saratoga Springs, Chapter 19.20 - Internal Accessory Dwelling Units (IADUs). Code Amendment for Detached Accessory Dwelling Units (DADUs) Citywide. City-Initiated. Senior Planners David Jellen and Kendal Black.\r\n3.\tAmendment to Title 18, Building and Construction Code, Chapter 18.02 - Flood Damage Prevention. Citywide. City-Initiated.\r\n\r\nREPORTS\r\n\r\n1.\tCommissioner's Comments.\r\n2.\tDirector's Report.\r\n\r\nCLOSED SESSION\r\n\r\n\tPossible motion to enter into closed session for the purchase, exchange, or lease of property; pending or reasonably imminent litigation; the character, professional competence, or the physical or mental health of an individual; or the deployment of security personnel, devices, or systems.\r\n\r\nADJOURNMENT",
-      "meeting_location": "319 South Saratoga Road Saratoga Springs, UT, UT 84045 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicolette Fike",
-      "contact_email": "nfike@saratogasprings-ut.gov",
-      "posted_on": "August 20, 2026 04:16 PM",
-      "attachments": [
-        {
-          "file_name": "2026-08-27 pc minutes approved.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1493535.pdf",
-          "date_added": "2026/09/25 12:17 PM",
-          "file_id": "1493535"
-        },
-        {
-          "file_name": "2026-08-27 PC Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1477975.pdf",
-          "date_added": "2026/08/20 04:14 PM",
-          "file_id": "1477975"
-        },
-        {
-          "file_name": "2026-08-27 PC Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1477977.pdf",
-          "date_added": "2026/08/20 04:15 PM",
-          "file_id": "1477977"
-        }
-      ],
+      "posted_on": "August 14, 2026 03:15 PM",
+      "attachments": [],
       "canceled": false
     }
   ]

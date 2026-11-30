@@ -4,8 +4,46 @@
   "public_body": "City Council",
   "body_id": "5",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/5.html",
-  "scraped_at": "2026-11-23T19:56:36.177261+00:00",
+  "scraped_at": "2026-11-30T20:55:16.053414+00:00",
   "notices": [
+    {
+      "notice_id": "1126851",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126851.html",
+      "title": "Spanish Fork City Council Public Hearing notice for the Builders Firstsource Zone Map Amendment",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "PUBLIC HEARING\r\n\r\nBuilders Firstsource\r\nZone map amendment\r\n\r\nCity COUNCIL MEETING\r\n\r\n6:00 pm\r\n\r\nTuesday, December 8 , 20 26\r\n\r\nSPANISH FORK CITY COUNCIL CHAMBERS\r\n80 South Main Street | Second Floor | Spanish Fork, Utah\r\n\r\nPROJECT PROPOSAL: A public hearing will be held with the City Council on\r\na proposed Zone Map Amendment to change the zoning of the subject\r\nproperty located at 1617 North 300 West, from R -R to I -1.\r\nFOR MORE INFORMATION , please contact: Kasey Woodard by calling\r\n801.804.4580 or emailing kwoodard@spanishfork.gov.",
+      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Tara Silver",
+      "contact_email": "tsilver@spanishfork.org",
+      "posted_on": "November 30, 2026 10:30 AM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126801",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126801.html",
+      "title": "Spanish Fork City Notice of Public Hearing on the Proposed Transportation Utility Fee (TUF)",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "SPANISH FORK CITY\r\nNOTICE OF PUBLIC HEARING\r\nPROPOSED TRANSPORTATION UTILITY FEE (TUF)\r\n\r\nNotice is hereby given that the Spanish Fork City Council will hold a public hearing on Tuesday, December 8, 2026, at 6:00 p.m. in the City Council Chambers, located at Library Hall Council Chambers, 80 South Main Street, Spanish Fork, Utah 84660, Spanish Fork, Utah.\r\n\r\nPursuant to Utah Code § 10-6-134.5, Transportation Utility Fee.\r\n\r\nThe City Council will hold a public hearing on December 8 at 6 pm to further study the matter. §10-6-113, and §10-6-114, Spanish Fork is considering a Transportation Utility Fee (TUF) to maintain roads, sidewalks, trails, and traffic signals. The fee would provide a more direct, transparent, and sustainable funding source which would reduce reliance on other city utilities.\r\n\r\nThe purpose of the public hearing is to receive public comment regarding the proposed establishment of a Transportation Utility Fee to fund the maintenance and repair of City transportation infrastructure, including roads, sidewalks, trails, and traffic signals.\r\n\r\nThe proposed fee would provide a dedicated funding source for transportation maintenance and reduce reliance on transfers from other City utility funds.\r\n\r\nThe initial proposed residential fee is $1.95 per month. Nonresidential fees would vary based on estimated traffic generation. If adopted, the fee is proposed to take effect January 1, 2027.\r\n\r\nAll interested persons are invited to attend the public hearing and provide comments regarding the proposed fee.\r\n\r\nAdditional information regarding the proposed Transportation Utility Fee is available at:\r\n\r\nhttps://www.spanishfork.gov/business-development/engineering/transportation-utility-fee-tuf/\r\n\r\nIf you have further questions, please contact\r\n\r\nDillon Muirbrook at dmuirbrook@spanishfork.gov\r\n\r\nTara Silver\r\nSpanish Fork City Recorder",
+      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Tara Silver",
+      "contact_email": "tsilver@spanishfork.org",
+      "posted_on": "November 30, 2026 09:18 AM",
+      "attachments": [],
+      "canceled": false
+    },
     {
       "notice_id": "1125395",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125395.html",
@@ -276,43 +314,6 @@
           "file_id": "1506127"
         }
       ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1110859",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1110859.html",
-      "title": "Spanish Fork City Council Public Notice Regarding Fiscal Year 2027 Employee Compensation for Elective, Statutory, and Executive Municipal Officers",
-      "event_date": "October 6, 2026 06:00 PM",
-      "event_date_iso": "2026-10-06T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "NOTICE OF THE FISCAL YEAR 2027 EMPLOYEE COMPENSATION FOR ELECTIVE, STATUTORY, AND EXECUTIVE MUNICIPAL OFFICERS PUBLIC HEARING\r\n\r\nA Public Hearing for the Fiscal Year 2027 employee compensation for elective, statutory, and executive municipal officers of Spanish Fork City will be held before the Spanish Fork City Council on October 6, 2026, at 6:00 P.M. This hearing is to receive public comment on proposed compensation increases for elected officials and municipal employees, including executive municipal officers, as set forth in the Fiscal Year 2027 Budget Revision 1.\r\n\r\nThis will be held in the Spanish Fork City Council Chambers at 6 pm located at 80 S Main Street, Spanish Fork, Utah. All interested residents are invited to attend.\r\n\r\nIf you need special accommodation to participate in the meeting please contact the City Manager's office, 801-804-4530.\r\nThis was published on the Utah Public Notice Website, the City Website, and posted at the Parks and Recreation, Library Hall, and City Hall buildings by the City Recorder on 09-24-2026.\r\n\r\nTara Silver\r\nCity Recorder",
-      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Tara Silver",
-      "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "September 24, 2026 07:50 AM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1110855",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1110855.html",
-      "title": "Spanish Fork City Council Public Hearing Notice Leland Meadows and Oak Village",
-      "event_date": "October 6, 2026 06:00 PM",
-      "event_date_iso": "2026-10-06T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "Notice of Public Hearings\r\n\r\nThe City Council will hold public hearings on Tuesday October 6, 2026, at 6:00 pm.\r\n\r\nZone Change & Preliminary Plat (Public Hearing):\r\n\r\n- Leland Meadows: A public hearing will be held with the City Council as part of the\r\nreview of the proposed Leland Meadows Zone Change and Preliminary Plat approval\r\nrequest. This proposal involves changing the current zoning of multiple properties from\r\nR-R to R-1-6 and R-1-15 with the Master Planned Development Overlay to accommodate\r\na residential subdivision of 206 residential lots and garden homes as a Master Planned\r\nDevelopment to be located at approximately 1200 West 1400 South.\r\n\r\nZone Change & Preliminary Plat (Public Hearing):\r\n\r\n- Oak Village: A public hearing will be held with the City Council as part of the review of\r\nthe proposed Oak Village Subdivision Zone Change and Preliminary Plat approval\r\nrequest. This proposal involves changing the current zoning of multiple properties from\r\nR-R and R-1-12 to R-1-9 and R-1-12 with the Master Planned Development Overlay to\r\naccommodate a residential subdivision of 110 lots as a Master Planned Development to\r\nbe located at approximately 100 South Spanish Fork Parkway.\r\n\r\nThese hearings will be held in the Council Chambers at 80 South Main Street, Second Floor,\r\nSpanish Fork. If you have any questions or comments concerning these requests, please\r\ncontact Kasey Woodard at 801.804.4580 or by email at kwoodard@spanishfork.gov. Written\r\nquestions and comments will be forwarded to the City Council.",
-      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Tara Silver",
-      "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "September 24, 2026 07:39 AM",
-      "attachments": [],
       "canceled": false
     }
   ]

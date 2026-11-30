@@ -4,8 +4,62 @@
   "public_body": "City Council & Planning Commission",
   "body_id": "2803",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/2803.html",
-  "scraped_at": "2026-11-23T19:55:19.624262+00:00",
+  "scraped_at": "2026-11-30T20:53:53.893788+00:00",
   "notices": [
+    {
+      "notice_id": "1126451",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126451.html",
+      "title": "Notice of Public Hearing",
+      "event_date": "December 9, 2026 06:00 PM",
+      "event_date_iso": "2026-12-09T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that a public meeting will be held before the Bluffdale City Council on Wednesday, December 9, 2026, at Bluffdale City Hall, 2222 W 14400 S, which will begin at 6:00 p.m., or as soon thereafter as possible, for the purpose of receiving public comment on a proposed Text Amendment to Chapter 11.20 to enact a definition of 'Natural Gas Regulator Station' and to Section 11.350.020 to allow Natural Gas Regulator Stations as a permitted use in all nonresidential zones.\r\nEnbridge Gas Utah, represented by Kevin Mulvey, Applicant. Caitlyn Tubbs, Staff Presenter. (Ordinance 2026-25)\r\nIn addition to attendance at the City Council meeting, if you have any comments or concerns, there are several additional ways to participate: \r\n1.\tView meeting on the City's website at www.bluffdale.gov.\r\n2.\tEmail your comments to councilmeetingcomment@bluffdale.gov for the City Council and include 'Natural Gas Regulator Station' or 'Ordinance 2026-25' in the subject line of the email. Comments should be sent before 4:00 PM on December 9, 2026 to be provided to the City Council in advance of the meeting.\r\n3.\tMailed written comments will also be accepted. Please mail to the following:\r\nCity of Bluffdale Planning Department\r\nc/o Caitlyn Tubbs, Planning Manager\r\n2222 West 14400 South\r\nBluffdale, UT 84065\r\n\r\nFor further information, please contact Caitlyn Tubbs at ctubbs@bluffdale.gov or 801-849-9466.\r\nIn compliance with the Americans with Disabilities Act, individuals needing assistance or other services for this meeting should contact Bluffdale City Hall at least 24 hours in advance of such meeting at 801-254-2200. TTY 7-1-1. The City website is located at www.bluffdale.gov.",
+      "meeting_location": "2222 West 14400 South Bluffdale, UT 84065 Show in Apple Maps Show in Google Maps",
+      "contact_name": null,
+      "contact_email": null,
+      "posted_on": "November 25, 2026 12:22 PM",
+      "attachments": [
+        {
+          "file_name": "Nat Gas Regulator Station Text Amendment_CC Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523471.pdf",
+          "date_added": "2026/11/25 12:22 PM",
+          "file_id": "1523471"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126449",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126449.html",
+      "title": "Notice of Public Hearing",
+      "event_date": "December 9, 2026 06:00 PM",
+      "event_date_iso": "2026-12-09T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that a public meeting will be held before the Bluffdale City Council on Wednesday, December 9, 2026, at Bluffdale City Hall, 2222 W 14400 S, which will begin at 6:00 p.m., or as soon thereafter as possible, for the purpose of receiving public comment on a proposed Text Amendment to:\r\n-\tAmend Chapter 2.10 of the Bluffdale City Code to update the Planning Commission's Policies and Procedures following changes adopted in SB 284; and\r\n-\tAmend Chapter 11.340 to reduce off-street parking requirements for detached accessory dwelling units less than 650 square feet in size and to allow for conversion of an existing accessory building into a detached accessory dwelling unit pursuant to changes adopted in SB 284. \r\nCity of Bluffdale, Applicant. Caitlyn Tubbs, Staff Presenter. (Ordinance 2026-28)\r\nIn addition to attendance at the City Council meeting, if you have any comments or concerns, there are several additional ways to participate: \r\n1.\tView meeting on the City's website at www.bluffdale.gov.\r\n2.\tEmail your comments to councilmeetingcomment@bluffdale.gov for the City Council and include 'SB 284' or 'Ordinance 2026-28' in the subject line of the email. Comments should be sent before 4:00 PM on December 2, 2026 to be provided to the City Council in advance of the meeting.\r\n3.\tMailed written comments will also be accepted. Please mail to the following:\r\nCity of Bluffdale Planning Department\r\nc/o Caitlyn Tubbs, Planning Manager\r\n2222 West 14400 South\r\nBluffdale, UT 84065\r\n\r\nFor further information, please contact Caitlyn Tubbs at ctubbs@bluffdale.gov or 801-849-9466.\r\nIn compliance with the Americans with Disabilities Act, individuals needing assistance or other services for this meeting should contact Bluffdale City Hall at least 24 hours in advance of such meeting at 801-254-2200. TTY 7-1-1. The City website is located at www.bluffdale.gov.",
+      "meeting_location": "2222 West 14400 South Bluffdale, UT 84065 Show in Apple Maps Show in Google Maps",
+      "contact_name": null,
+      "contact_email": null,
+      "posted_on": "November 25, 2026 12:21 PM",
+      "attachments": [
+        {
+          "file_name": "SB 284 Text Amendment_CC Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523469.pdf",
+          "date_added": "2026/11/25 12:21 PM",
+          "file_id": "1523469"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1120967",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120967.html",
@@ -213,58 +267,6 @@
           "url": "https://www.utah.gov/pmn/files/1501853.pdf",
           "date_added": "2026/10/15 11:29 AM",
           "file_id": "1501853"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1106121",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1106121.html",
-      "title": "Notice of Public Hearing",
-      "event_date": "September 23, 2026 06:00 PM",
-      "event_date_iso": "2026-09-23T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the Bluffdale Planning Commission will hold a public hearing on Wednesday, September 16, 2026, at Bluffdale City Hall, 2222 W 14400 S, which will begin at 6:00 PM or as soon thereafter as possible and the Bluffdale City Council will hold a public hearing on Wednesday September 23, 2026, at Bluffdale City Hall, 2222 W 14400 S, which will begin at 6:00 PM or as soon thereafter as possible for the purpose of receiving public comment on updates to Roadway Standard Cross Sections.\r\n\r\nIn addition to attendance at the Planning Commission and City Council meetings, if you have any comments or concerns, there are several additional ways to participate:\r\n1.\tView meeting on the City's website at www.bluffdale.gov.\r\n2.\tEmail your comments to planningmeetingcomment@bluffdale.gov and councilmeetingcomment@bluffdale.gov and include 'Road Standards' in the subject line of the email. Please send your email before 4:00 PM on Wednesday, September 16, 2026, to ensure delivery to the Planning Commission and before 4:00 PM on Wednesday, September 23, 2026, to ensure delivery to the Council.\r\n3.\tMailed written comments will also be accepted. Please mail to the following: \r\nCity of Bluffdale Engineering Department\r\nc/o Addison Mitton, Assistant City Engineer\r\n2222 West 14400 South \r\nBluffdale, Utah 84065\r\n\r\nFor further information, please contact Addison Mitton at amitton@bluffdale.com or 801-849-9427.\r\n\r\nIn compliance with the Americans with Disabilities Act, individuals needing assistance or other services for these meetings should contact Bluffdale City Hall at least 24 hours in advance of such meeting at (801)-254-2200. TTY 7-1-1. The City website is located at www.bluffdale.gov.",
-      "meeting_location": "2222 West 14400 South Bluffdale, UT 84065 Show in Apple Maps Show in Google Maps",
-      "contact_name": null,
-      "contact_email": null,
-      "posted_on": "September 03, 2026 12:17 PM",
-      "attachments": [
-        {
-          "file_name": "Street Cross Section Updates PC Notice.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1483725.pdf",
-          "date_added": "2026/09/03 12:17 PM",
-          "file_id": "1483725"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1106211",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1106211.html",
-      "title": "Notice of Public Hearing",
-      "event_date": "September 23, 2026 06:00 PM",
-      "event_date_iso": "2026-09-23T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that a public hearing will be held before the Bluffdale City Planning Commission on Wednesday, September 16, 2026, at Bluffdale City Hall, 2222 W 14400 S, which will begin at 6:00 p.m., or as soon thereafter as possible and before the Bluffdale City Council on Wednesday, September 23, 2026, at Bluffdale City Hall, 2222 West 14400 South, which will begin at 6:00 p.m., or as soon thereafter as possible for the purpose of receiving public comment on the following:\r\n\r\n-\tA request to amend the General Plan Map for approximately 2.09 acres at 14553 South 3400 West (outlined in yellow) from Very Low Density Residential to Low Density Residential and to amend the Zoning Map for the same property from R1 Residential to R2 Residential;\r\n\r\n        \r\n\r\nIn addition to attendance at the Planning Commission and City Council meetings, if you have any comments or concerns, there are several additional ways to participate:\r\n1.\tView meeting on the City's website at www.bluffdale.gov.\r\n2.\tEmail your comments to planningmeetingcomment@bluffdale.gov for the Planning Commission and include 'Day Rezone' in the subject line of the email.\r\n3.\tEmail your comments to councilmeetingcomment@bluffdale.gov for the City Council and include 'Day Rezone' in the subject line of the email.\r\n4.\tMailed written comments will also be accepted. Please mail to the following: \r\nCity of Bluffdale Planning Department\r\nc/o Caitlyn Tubbs, Planning Manager\r\n2222 West 14400 South \r\nBluffdale, Utah 84065\r\n\r\nFor further information, please contact Caitlyn Tubbs at ctubbs@bluffdale.gov or 801-849-9466.\r\n\r\nIn compliance with the Americans with Disabilities Act, individuals needing assistance or other services for this meeting should contact Bluffdale City Hall at least 24 hours in advance of such meeting at 801.254.2200. TTY 7-1-1. The City website is located at www.bluffdale.gov.",
-      "meeting_location": "2222 West 14400 South Bluffdale, UT 84065 Show in Apple Maps Show in Google Maps",
-      "contact_name": null,
-      "contact_email": null,
-      "posted_on": "September 03, 2026 02:50 PM",
-      "attachments": [
-        {
-          "file_name": "Day GP and ZM Amendment PC CC Double Notice (73 Mail, 1 Post).pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1483867.pdf",
-          "date_added": "2026/09/03 02:49 PM",
-          "file_id": "1483867"
         }
       ],
       "canceled": false

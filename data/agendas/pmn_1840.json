@@ -4,8 +4,130 @@
   "public_body": "Grantsville City Council",
   "body_id": "1840",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1840.html",
-  "scraped_at": "2026-11-23T19:52:16.814821+00:00",
+  "scraped_at": "2026-11-30T20:50:38.667511+00:00",
   "notices": [
+    {
+      "notice_id": "1126633",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126633.html",
+      "title": "Grantsville City Council Regular Meeting and Public Hearing",
+      "event_date": "December 2, 2026 07:00 PM",
+      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, December 2, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the November 18, 2026 City Council Regular Meeting\r\n     b.\tApproval of bills\r\n3.\tPublic Hearing Item: Consideration of Resolution 2026-41 approving the transfer of certain proceeds derived from the sale of water credits from the water enterprise fund to the General Fund pursuant to Utah Code §10-6-135.5\r\n4.\tPublic Hearing Item: Consideration of Resolution 2026-85 approving an amendment to the Fiscal Year 2027 Municipal Budget\r\n5.\tDiscussion regarding Flock Cameras\r\n6.\tUpdate regarding the Wells Crossing Subdivision flooding\r\n7.\tClosed Session - (Imminent Litigation, Real Estate Negotiations, Personnel) as needed\r\n8.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 25, 2026 05:46 PM",
+      "attachments": [
+        {
+          "file_name": "12.02 City Council Agenda v1.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523799.pdf",
+          "date_added": "2026/11/25 05:46 PM",
+          "file_id": "1523799"
+        },
+        {
+          "file_name": "12.02 Packet v1.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523801.pdf",
+          "date_added": "2026/11/25 05:46 PM",
+          "file_id": "1523801"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126493",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126493.html",
+      "title": "Notice of Public Hearing Proposed Fiscal Year 2027 Budget Amendment",
+      "event_date": "December 2, 2026 07:00 PM",
+      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "GRANTSVILLE CITY\r\n\r\nNOTICE OF PUBLIC HEARING\r\n\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENT\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 2, 2026, at 7:00 p.m. in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding proposed amendments to the Fiscal Year 2027 budget for the fiscal period beginning July 1, 2026, and ending June 30, 2027, pursuant to Utah Code §§ 10-6-113, 10-6-114, and 10-6-127.\r\n\r\nThe proposed budget amendment includes adjustments to anticipated revenues, expenditures, interfund transfers, and fund balances, including the proposed transfer of $18,461,458.25 from the Water Enterprise Fund to the General Fund and the appropriation of $1,683,569.00 for the purchase of a ladder truck for the Grantsville City Fire Department.\r\n\r\nThe proposed budget amendment and supporting financial documentation are available for public inspection at the Grantsville City Recorder's Office, located at 429 East Main Street, Grantsville, Utah, during regular business hours.\r\n\r\nAll interested persons are invited to attend the public hearing and provide comments regarding the proposed budget amendment. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov prior to the public hearing.\r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendment.\r\n\r\nIndividuals requiring special accommodations to participate in the public hearing should contact Grantsville City at 435-884-3411 at least 48 hours prior to the meeting.\r\n\r\nDated this 25th day of November, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 25, 2026 01:15 PM",
+      "attachments": [
+        {
+          "file_name": "12.02.2026 FY27 Budget Amendment and Fire Truck Purchase Public Hearing Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523563.pdf",
+          "date_added": "2026/11/25 01:15 PM",
+          "file_id": "1523563"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126483",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126483.html",
+      "title": "Notice of Public Hearing Proposed Water Enterprise Fund Transfer - Fiscal Year 2027",
+      "event_date": "December 2, 2026 07:00 PM",
+      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "GRANTSVILLE CITY\r\n\r\nNOTICE OF PUBLIC HEARING\r\n\r\nPROPOSED WATER ENTERPRISE FUND TRANSFER - FISCAL YEAR 2027\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 2, 2026, at 7:00 p.m. in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding a proposed transfer of funds from the Water Enterprise Fund to the General Fund, pursuant to Utah Code § 10-6-135.5.\r\n\r\nAn interfund transfer is the movement of cash or other financial resources from one fund to another. Grantsville City proposes a one-time transfer of proceeds received from the developer of the Deseret Development for the purchase of Water Credits pursuant to the Master Water Services Agreement approved by Resolution 2025-81.\r\n\r\nThe proposed transfer is intended to provide funding for public safety equipment, grant matching opportunities, wastewater treatment infrastructure, and parks and recreation improvements.\r\n\r\nProposed FY2027 Enterprise Fund Transfer\r\n\r\nDescription\t                                                                                                Amount\r\nOriginating Fund\t                                                                                        Water Enterprise Fund\r\nReceiving Fund\t                                                                                        General Fund\r\nExisting Budgeted Water Fund Expenditures\t                                        $4,256,945.00\r\nProposed Transfer\t                                                                                $18,461,458.25\r\nTotal Proposed Expenditures, Including Transfer\t                                $22,718,403.25\r\nTransfer as a Percentage of Total Enterprise Fund Expenditures\t81.26%\r\n\r\nThe proposed transfer represents 100% of the Water Credit proceeds and approximately 89.28% of the Water Enterprise Fund's combined cash balance as of October 31, 2026.\r\n\r\nProposed Allocation of Transferred Funds\r\n\r\nIntended Use\t                                                          Amount\r\nGrant Matching Funds\t                                          $1,643,535.52\r\nFire Department - Ladder Truck\t                          $1,683,569.00\r\nFire Department - Jaws of Life (2 Sets)\t                  $72,411.50\r\nWastewater Treatment Plant Solar Project\t          $4,450,000.00\r\nParks and Recreation Improvements\t                  $10,611,942.23\r\nTotal Proposed Transfer\t                                          $18,461,458.25\r\n\r\nOf the proposed transfer, $1,683,569.00 is intended to be appropriated for the purchase of a ladder truck for the Grantsville City Fire Department through the proposed FY2027 budget amendment. The remaining $16,777,889.25 is intended to be retained for future appropriations associated with the identified projects.\r\n\r\nApproval of the proposed transfer does not constitute immediate authorization to expend the entire transferred balance. Future expenditures remain subject to applicable budget appropriations and City Council approval.\r\n\r\nEnterprise fund accounting data will be presented during the public hearing. All interested persons are invited to attend and provide comments regarding the proposed transfer and the supporting enterprise fund accounting data.\r\n\r\nThis public hearing will be conducted separately and independently from the public hearing regarding the proposed FY2027 budget amendment.\r\n\r\nWritten comments may be submitted to the City Recorder at afairbourne@grantsvilleut.gov prior to the public hearing.\r\n\r\nIndividuals requiring special accommodations to participate in the public hearing should contact Grantsville City at 435-884-3411 at least 48 hours prior to the meeting.\r\n\r\nDated this 25th day of November, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 25, 2026 01:10 PM",
+      "attachments": [
+        {
+          "file_name": "12.02.2026 Water Credit Money Transfer Public Hearing Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523549.pdf",
+          "date_added": "2026/11/25 01:13 PM",
+          "file_id": "1523549"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126637",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126637.html",
+      "title": "Grantsville City Council Special Meeting and Public Hearing (CDBG First Public Hearing)",
+      "event_date": "December 2, 2026 06:45 PM",
+      "event_date_iso": "2026-12-02T18:45:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "The Grantsville City Council will hold a Special Meeting and Public Hearing on Wednesday, December 2, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 6:45 pm. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n\r\n1.\tPublic Hearing to provide citizens with pertinent information about the Community Development Block Grant program and allow discussion of possible applications\r\n2.\tAdjourn\r\n\r\n\r\nAlicia Fairbourne\r\nCity Recorder",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 25, 2026 05:49 PM",
+      "attachments": [
+        {
+          "file_name": "12.02 CDBG Agenda.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523805.pdf",
+          "date_added": "2026/11/25 05:48 PM",
+          "file_id": "1523805"
+        },
+        {
+          "file_name": "CDBG Packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523807.pdf",
+          "date_added": "2026/11/25 05:49 PM",
+          "file_id": "1523807"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1125609",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125609.html",
@@ -216,179 +338,6 @@
           "url": "https://www.utah.gov/pmn/files/1499027.pdf",
           "date_added": "2026/10/08 04:02 PM",
           "file_id": "1499027"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1114175",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1114175.html",
-      "title": "Notice of Ordinance Adoption",
-      "event_date": "October 8, 2026 08:00 PM",
-      "event_date_iso": "2026-10-08T20:00:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "NOTICE OF ORDINANCE ADOPTION\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council adopted the following ordinances at its regular City Council meetings held on the dates identified below:\r\n\r\n- Ordinance 2026-05, adopted August 19, 2026, approves the rezoning of property located at approximately 500 West Apple Street for the Apple Street Townhomes\r\nSubdivision to RM-15 (Multiple Residential District), excluding approximately 1.19 acres retained for commercial use along the SR-138 frontage.\r\n\r\n- Ordinance 2026-29, adopted September 16, 2026, amends Chapter 15 of the Grantsville Land Use and Management Code to allow Micro-Entrepreneurship as a conditional use in the R-1-8, R-1-12, R-1-21, RM-7, and RM-15 zoning districts, subject to existing standards, operating limitations, and separate application and approval requirements.\r\n\r\n- Ordinance 2026-30, adopted September 16, 2026, amends Chapters 2, 6, and 7 of the Grantsville Land Use Ordinance to remove the minimum 100-foot frontage requirement for home occupation permit eligibility, remove the fixed 60-foot driveway separation requirement near intersections, and clarify referral of conditional use applications to the Planning Commission when public comments raise concerns.\r\n\r\n- Ordinance 2026-28, adopted October 5, 2026, amends Chapter 9 of the Grantsville Land Use Ordinance to update landscaping, waterwise landscaping, turf, irrigation, park strip, parkway, and median standards, including requirements for landscape plans, installation, maintenance, and approved plant materials.\r\n\r\nComplete copies of the adopted ordinances are available for review at the Grantsville City Recorder's office during regular business hours and online through the City's website at https://grantsville.municipalcodeonline.com/book?type=orddoc#name=2026 and the Utah Public Notice Website at https://www.utah.gov/pmn/sitemap/publicbody/1840.html.\r\n\r\n\r\nAlicia Fairbourne\r\nGrantsville City Recorder\r\nPublished and posted on October 8, 2026 in accordance with UCA § 10-3-711",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "October 08, 2026 08:22 PM",
-      "attachments": [
-        {
-          "file_name": "Ord 05, 28, 29, 30,.pdf",
-          "category": "Other",
-          "url": "https://www.utah.gov/pmn/files/1499191.pdf",
-          "date_added": "2026/10/08 08:20 PM",
-          "file_id": "1499191"
-        },
-        {
-          "file_name": "Ordinance_2026-05 Approving a Rezone for the Apple Street Townhomes.pdf",
-          "category": "Other",
-          "url": "https://www.utah.gov/pmn/files/1499193.pdf",
-          "date_added": "2026/10/08 08:21 PM",
-          "file_id": "1499193"
-        },
-        {
-          "file_name": "ORDINANCE_2026-29 Amending Ch 15 of GLUMC to Add Zoning Designation for MicroEntrepreneurship.pdf",
-          "category": "Other",
-          "url": "https://www.utah.gov/pmn/files/1499195.pdf",
-          "date_added": "2026/10/08 08:21 PM",
-          "file_id": "1499195"
-        },
-        {
-          "file_name": "ORDINANCE_2026-30 Amending Ch 2, 6, and 7 of GLUMC Regarding Frontage Requirements Driveways and CUP Review.pdf",
-          "category": "Other",
-          "url": "https://www.utah.gov/pmn/files/1499197.pdf",
-          "date_added": "2026/10/08 08:21 PM",
-          "file_id": "1499197"
-        },
-        {
-          "file_name": "ORDINANCE_2026-28 Amending Ch 9 of GLUMC Regarding Landscaping, Waterwise Landscaping, Irrigation, Parkways etc.pdf",
-          "category": "Other",
-          "url": "https://www.utah.gov/pmn/files/1499199.pdf",
-          "date_added": "2026/10/08 08:21 PM",
-          "file_id": "1499199"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1112621",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1112621.html",
-      "title": "Grantsville City Council Regular Meeting (Rescheduled)",
-      "event_date": "October 5, 2026 07:00 PM",
-      "event_date_iso": "2026-10-05T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a rescheduled Regular Meeting on Monday, October 5, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm.\r\n\r\nThe agenda is as follows:\r\n\r\nROLL CALL\r\n\r\nAGENDA:\r\n1. Public Comment\r\n2. Summary Action Items\r\n     a. Approval of Minutes from the September 2, 2026 City Council Regular Meeting\r\n     b. Approval of Minutes from the September 16, 2026 City Council Regular Meeting\r\n     c. Approval of bills\r\n3. Introduction of FKKR, the consultant selected to assist Grantsville City with the General Plan Update, and presentation regarding the General Plan Update process\r\n4. Consideration of Resolution 2026-63 approving an Energy Brokerage & Advisory Services Agreement between Grantsville City Corporation and CIG LLC for the Wastewater Treatment Plant Capital Project\r\n5. Consideration of Ordinance 2026-27 approving the Alington Planned Unit Development (PUD) located at approximately 948 East Main Street (SR-138) within the Mixed Use (MU) Zoning District\r\n6. Consideration of Resolution 2026-62 approving a Master Development Agreement for the Alington Flex Homes Planned Unit Development located at approximately 948 East Main Street (SR-138)\r\n7. Consideration of Ordinance 2026-28 amending Chapter 9 of the Grantsville Land Use Development Code regarding landscaping, waterwise landscaping, irrigation, parkways, park strips, medians, and approved plant materials\r\n8. Consideration of Resolution 2026-69 approving the renaming of Parkview Drive within Sun Sage Terrace Phase 2 to McIntosh Drive\r\n9. Adjourn\r\n\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\n\r\n\r\nCERTIFICATE OF POSTING: This agenda was posted on the Grantsville City Hall Notice Boards, the State Public Notice website at www.utah.gov/pmn/index.html, and the Grantsville City website at www.grantsvilleut.gov.",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "October 02, 2026 06:41 PM",
-      "attachments": [
-        {
-          "file_name": "10.05.2026 City Council Meeting Minutes FINAL.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1509793.pdf",
-          "date_added": "2026/11/02 05:49 PM",
-          "file_id": "1509793"
-        },
-        {
-          "file_name": "10.05.2026 City Council Meeting Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1496283.pdf",
-          "date_added": "2026/10/02 06:41 PM",
-          "file_id": "1496283"
-        },
-        {
-          "file_name": "10.05.2026 Packet v3.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1496977.pdf",
-          "date_added": "2026/10/05 06:45 PM",
-          "file_id": "1496977"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1108779",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1108779.html",
-      "title": "Grantsville City Council Regular Meeting",
-      "event_date": "September 16, 2026 07:00 PM",
-      "event_date_iso": "2026-09-16T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, September 16, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm. \r\n\r\nThe agenda is as follows: \r\nROLL CALL \r\nAGENDA: \r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\na.\tApproval of Minutes from the August 19, 2026 City Council Regular Meeting\r\nb.\tApproval of Minutes from the September 2, 2026 City Council Regular Meeting\r\nc.\tApproval of bills\r\n3.\tConsideration of Ordinance 2026-28 amending Chapter 9 of the Grantsville Land Use Management Code regarding landscaping, waterwise landscaping, irrigation, parkways, park strips, medians, and approved plant materials\r\n4.\tConsideration of Ordinance 2026-27 approving the Alington Planned Unit Development located at approximately 948 E Main Street (SR-138)\r\n5.\tConsideration of Resolution 2026-62 approving a Master Development Agreement for the Alington Flex Homes Planned Unit Development located at approximately 948 E Main Street (SR-138)\r\n6.\tConsideration of Ordinance 2026-29 amending Chapter 15 of the Grantsville Land Use and Management Code to add eligible zoning designations for Micro-Entrepreneurship\r\n7.\tConsideration of Ordinance 2026-30 amending Chapters 2, 6, and 7 of the Grantsville Land Use Management Code regarding frontage requirements, residential driveways, and conditional use permit review\r\n8.\tConsideration of Resolution 2026-68 adopting the APWA Utah Manual of Standard Specifications and Standard Plans as the official Grantsville City Construction Standards\r\n9.\tCouncil Reports\r\n10.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "September 14, 2026 07:52 PM",
-      "attachments": [
-        {
-          "file_name": "09.16.2026 City Council Meeting Minutes FINAL.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1499185.pdf",
-          "date_added": "2026/10/08 08:00 PM",
-          "file_id": "1499185"
-        },
-        {
-          "file_name": "09.16.2026 City Council Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1488373.pdf",
-          "date_added": "2026/09/14 07:51 PM",
-          "file_id": "1488373"
-        },
-        {
-          "file_name": "09.16.2026 City Council Meeting Packet v1.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1488375.pdf",
-          "date_added": "2026/09/14 07:52 PM",
-          "file_id": "1488375"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1105099",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1105099.html",
-      "title": "Grantsville City Council Regular Meeting AMENDED AGENDA",
-      "event_date": "September 2, 2026 07:00 PM",
-      "event_date_iso": "2026-09-02T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting on Wednesday, September 2, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAMENDED AGENDA (amended on 8/31/2026 at 2:20 p.m.): \r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the August 19, 2026 City Council Regular Meeting\r\n     b.\tApproval of bills\r\n3.\tConsideration of Resolution 2026-65 appointing Shana Nelson to the Historic Preservation Committee\r\n4.\tPresentation from the Veterans Committee of the Grantsville Veterans Memorial Statue, 1st Model to Grantsville City\r\n5.\tConsideration of Ordinance 2026-27 approving the Alington Planned Unit Development located at approximately 948 E Main Street (SR-138)\r\n6.\tConsideration of Resolution 2026-62 approving a Master Development Agreement for the Alington Flex Homes Planned Unit Development located at approximately 948 E Main Street (SR-138)\r\n7.\tConsideration of Resolution 2026-57 declaring certain personal property surplus and authorizing its sale or disposal\r\n8.\tConsideration of Resolution 2026-67 awarding the Durfee Street Widening Project to Black Forest Paving Maintenance, LLC and authorizing the execution of the necessary contract documents\r\n9.     Closed Session - (Imminent Litigation, Real Estate Negotiations, Personnel)\r\n10.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "August 28, 2026 06:08 PM",
-      "attachments": [
-        {
-          "file_name": "09.02.2026 City Council Minutes FINAL.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1499189.pdf",
-          "date_added": "2026/10/08 08:01 PM",
-          "file_id": "1499189"
-        },
-        {
-          "file_name": "09.02.2026 Council Meeting Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1481437.pdf",
-          "date_added": "2026/08/28 06:08 PM",
-          "file_id": "1481437"
-        },
-        {
-          "file_name": "09.02.2026 Meeting Packet v1.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1481439.pdf",
-          "date_added": "2026/08/28 06:36 PM",
-          "file_id": "1481439"
         }
       ],
       "canceled": false

@@ -4,8 +4,25 @@
   "public_body": "Planning Commission",
   "body_id": "1151",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1151.html",
-  "scraped_at": "2026-11-23T19:55:08.277332+00:00",
+  "scraped_at": "2026-11-30T20:53:41.631481+00:00",
   "notices": [
+    {
+      "notice_id": "1126016",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126016.html",
+      "title": "Cancellation Notice",
+      "event_date": "December 2, 2026 06:00 PM",
+      "event_date_iso": "2026-12-02T18:00:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "PLANNING COMMISSION AGENDA\r\nWednesday, December 02, 2026\r\n\r\nNOTICE IS HEREBY GIVEN that the \r\nHerriman Planning Commission meeting scheduled for Wednesday, December 02, 2026, has been CANCELLED\r\n\r\nPlease plan to join us for the next Planning Commission meeting scheduled for Wednesday, December 16, 2026\r\n\r\n\r\n\r\n\r\nCERTIFICATE OF POSTING\r\nI, Angela Hansen, the duly appointed, qualified, and acting Deputy City Recorder of Herriman City, Utah, do hereby certify that the above and foregoing is a full, true and correct copy of the agenda; it was emailed to at least one newspaper of general circulation within the geographic jurisdiction of the public body. The agenda was also posted at the principal office of the public body. Also posted on the Utah State Public Notice Website http://www.utah.gov/pmn/index.html and on Herriman City's website at www.herriman.gov\r\n \r\nPosted and dated this 24th day of November, 2026                                        Angela Hansen\r\nDeputy City Recorder",
+      "meeting_location": "5355 W Herriman Main Street Herriman City, UT 84096 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Angela Hansen",
+      "contact_email": "anhansen@herriman.gov",
+      "posted_on": "November 24, 2026 11:06 AM",
+      "attachments": [],
+      "canceled": false
+    },
     {
       "notice_id": "1120805",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120805.html",
@@ -332,38 +349,6 @@
           "url": "https://www.utah.gov/pmn/files/1467909.pdf",
           "date_added": "2026/07/30 03:42 PM",
           "file_id": "1467909"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1094451",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1094451.html",
-      "title": "Planning Commision Meeting",
-      "event_date": "July 15, 2026 06:00 PM",
-      "event_date_iso": "2026-07-15T18:00:00",
-      "notice_types": [
-        "Meeting"
-      ],
-      "agenda_text": "PLANNING COMMISSION AGENDA\r\nWednesday, July 15, 2026\r\n\r\nNOTICE IS HEREBY GIVEN that the Herriman Planning Commission shall assemble for a\r\nmeeting in the City Council Chambers, located at\r\n5355 WEST HERRIMAN MAIN STREET, HERRIMAN, UTAH\r\n\r\n6:00 PM WORK MEETING (Fort Herriman Conference Room)\r\n1.\tCommission Business\r\n\r\n1.1.\tReview of City Council Decisions - Michael Maloy, Planning Director\r\n\r\n1.2.\tReview of Agenda Items - Planning Staff\r\n\r\n1.3.\tReview and discuss elements of the Herriman City General Plan, the Land Development Code, and adopted Herriman City Standards and Policies to ensure compliance with the Utah Land Use Development and Management Act - Michael Maloy, Planning Director\r\n\r\n2.\tAdjournment\r\n\r\n7:00 PM REGULAR PLANNING COMMISSION MEETING (Council Chambers)\r\n3.\tCall to Order\r\n\r\n3.1.\tInvocation, Thought, Reading and/or Pledge of Allegiance\r\n\r\n3.2.\tRoll Call\r\n\r\n3.3.\tConflicts of Interest\r\n\r\n3.4.\tApproval of Minutes for the June 03, 2026 Planning Commission Meeting\r\n\r\n4.\tAdministrative Items \r\nAdministrative items are reviewed based on standards outlined in the ordinance. Public comment may be taken on relevant and credible evidence regarding the application compliance with the ordinance.\r\n4.1.\tReview and consider a Conditional Use Permit for the Haven Event Center located at approximately 6087 W 11800 South in the C-2 Commercial Zone.\r\nApplicant: Swen Nielsen, Real Estate Essentials (authorized agent)\r\nAcreage: (+/-)1.46 acres\r\nFile No: C2026-079\r\n\r\n4.2.\tReview and consider a Conditional Use Permit for a commercial monument sign at the Life Time Athletic Club located at approximately 4684 W 12600 South in the C-2 Commercial Zone.\r\nApplicant: Skylar Walser, YESCO (authorized agent)\r\nAcreage: (+/-)12.6 acres\r\nFile No: C2026-101\r\n\r\n5.\tChair and Commission Comments\r\n\r\n6.\tFuture Meetings\r\n\r\n6.1.\tNext Planning Commission Meeting: August 05, 2026\r\n\r\n6.2.\tNext City Council Meeting: August 12, 2026\r\n\r\n7.\tAdjournment\r\n\r\nIn accordance with the Americans with Disabilities Act, Herriman City will make reasonable accommodation for participation in the meeting. Request assistance by contacting Herriman City at (801) 446-5323 and provide at least 48 hours advance notice of the meeting.\r\nELECTRONIC PARTICIPATION: Members of the City Council may participate electronically via telephone, Skype, or other electronic means during this meeting.\r\nPUBLIC COMMENT POLICY AND PROCEDURE: The purpose of public comment is to allow citizens to address items on the agenda. Citizens requesting to address the Commission will be asked to complete a written comment form and present it to the City Recorder. In general, the chair will allow an individual three minutes to address the Commission. A spokesperson, recognized as representing a group in attendance, may be allowed up to five minutes. This policy also applies to all public hearings. \r\nI, Angela Hansen, certify the foregoing agenda was emailed to at least one newspaper of general circulation within the geographic jurisdiction of the public body, at the principal office of the public body, on the Utah State Public Notice website www.utah.gov/pmn/index.html and on Herriman City's website at www.herriman.gov  Posted and dated this 9th day of July, 2026 Angela Hansen, Deputy City Recorder",
-      "meeting_location": "5355 W Herriman Main Street Herriman City, UT 84096 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Angela Hansen",
-      "contact_email": "anhansen@herriman.gov",
-      "posted_on": "July 09, 2026 01:46 PM",
-      "attachments": [
-        {
-          "file_name": "2026_07_15 PC Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1477475.pdf",
-          "date_added": "2026/08/20 07:40 AM",
-          "file_id": "1477475"
-        },
-        {
-          "file_name": "2026_07_15 PC Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1459775.pdf",
-          "date_added": "2026/07/09 01:49 PM",
-          "file_id": "1459775"
         }
       ],
       "canceled": false
