@@ -4,7 +4,7 @@
   "public_body": "Grantsville City Council",
   "body_id": "1840",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1840.html",
-  "scraped_at": "2026-11-30T20:50:38.667511+00:00",
+  "scraped_at": "2026-12-07T21:26:19.709009+00:00",
   "notices": [
     {
       "notice_id": "1126633",
@@ -17,7 +17,7 @@
         "Meeting",
         "Hearing"
       ],
-      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, December 2, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the November 18, 2026 City Council Regular Meeting\r\n     b.\tApproval of bills\r\n3.\tPublic Hearing Item: Consideration of Resolution 2026-41 approving the transfer of certain proceeds derived from the sale of water credits from the water enterprise fund to the General Fund pursuant to Utah Code §10-6-135.5\r\n4.\tPublic Hearing Item: Consideration of Resolution 2026-85 approving an amendment to the Fiscal Year 2027 Municipal Budget\r\n5.\tDiscussion regarding Flock Cameras\r\n6.\tUpdate regarding the Wells Crossing Subdivision flooding\r\n7.\tClosed Session - (Imminent Litigation, Real Estate Negotiations, Personnel) as needed\r\n8.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
+      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, December 2, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: AMENDED AT 1:22 PM on December 1, 2026\r\n\r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the November 18, 2026 City Council Regular Meeting\r\n     b.\tApproval of bills\r\n3.\tUpdate regarding the Wells Crossing Subdivision flooding\r\n4.\tPublic Hearing Item: Consideration of Resolution 2026-41 approving the transfer of certain proceeds derived from the sale of water credits from the water enterprise fund to the General Fund pursuant to Utah Code §10-6-135.5\r\n5.\tPublic Hearing Item: Consideration of Resolution 2026-85 approving an amendment to the Fiscal Year 2027 Municipal Budget\r\n6.\tDiscussion regarding Flock Cameras\r\n7.\tConsideration of Resolution 2026-66 approving a water credit agreement and claims waiver with SABA55 LLC\r\n8.\tClosed Session - (Imminent Litigation, Real Estate Negotiations, Personnel) as needed\r\n9.\tAdjourn",
       "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
       "contact_name": "Alicia Fairbourne",
       "contact_email": "afairbourne@grantsvilleut.gov",
@@ -31,11 +31,18 @@
           "file_id": "1523799"
         },
         {
-          "file_name": "12.02 Packet v1.pdf",
+          "file_name": "12.02 City Council Agenda v2.pdf",
           "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523801.pdf",
-          "date_added": "2026/11/25 05:46 PM",
-          "file_id": "1523801"
+          "url": "https://www.utah.gov/pmn/files/1525065.pdf",
+          "date_added": "2026/12/01 01:34 PM",
+          "file_id": "1525065"
+        },
+        {
+          "file_name": "12.02 Packet v2.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526343.pdf",
+          "date_added": "2026/12/02 06:06 PM",
+          "file_id": "1526343"
         }
       ],
       "canceled": false

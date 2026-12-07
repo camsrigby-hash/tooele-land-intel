@@ -4,7 +4,7 @@
   "public_body": "Planning Commission",
   "body_id": "183",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/183.html",
-  "scraped_at": "2026-11-30T20:54:43.104296+00:00",
+  "scraped_at": "2026-12-07T21:30:27.039557+00:00",
   "notices": [
     {
       "notice_id": "1124635",
@@ -50,7 +50,7 @@
     {
       "notice_id": "1121057",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121057.html",
-      "title": "Planning Commission Public Notice, Agenda and Packet",
+      "title": "Planning Commission Public Notice, Agenda, Packet and Minutes",
       "event_date": "November 18, 2026 06:30 PM",
       "event_date_iso": "2026-11-18T18:30:00",
       "notice_types": [
@@ -64,6 +64,13 @@
       "contact_email": null,
       "posted_on": "November 05, 2026 03:09 PM",
       "attachments": [
+        {
+          "file_name": "11.18.2026 APPROVED PC Meeting Minutes.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1526981.pdf",
+          "date_added": "2026/12/03 01:13 PM",
+          "file_id": "1526981"
+        },
         {
           "file_name": "2026.11.18_PC Public Notice Letter.pdf",
           "category": "Public Information Handout",

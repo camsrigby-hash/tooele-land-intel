@@ -4,8 +4,84 @@
   "public_body": "City Council",
   "body_id": "5",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/5.html",
-  "scraped_at": "2026-11-30T20:55:16.053414+00:00",
+  "scraped_at": "2026-12-07T21:31:00.572344+00:00",
   "notices": [
+    {
+      "notice_id": "1128405",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128405.html",
+      "title": "Spanish Fork City Council",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "CITY COUNCIL Agenda\r\nTuesday, December 8, 2026 at 6:00 PM\r\n\r\nCITY COUNCIL AGENDA PUBLIC NOTICE is hereby given that the City Council of Spanish Fork, Utah, will \r\nhold a public meeting on December 8, 2026 in the Council Chambers, located on the second floor of \r\nLibrary Hall, 80 South Main Street.\r\n\r\n-A Work Session Meeting will begin at 4:30 pm in the Explorer Room.\r\n-City Council Meeting will begin at 6:00 pm in the Council Chambers. Notice is hereby given that:\r\n-In the event of an absence of a quorum, agenda items will be continued to the next regularly \r\nscheduled meeting.\r\n\r\n-By motion of the Spanish Fork City Council, pursuant to Title 52, Chapter 4 of the Utah Code, the \r\nCity Council may vote to hold a closed meeting for any of the purposes identified in that Chapter.\r\n- Electronic Participation: Members of the City Council and City Staff may participate by phone, \r\nzoom, or other electronic means.\r\n\r\n1.           WORK SESSION AT 4:30 PM\r\n1.1            Preliminary report on proposed Greater Skypark PID\r\n1.2            Fairgrounds Policies & Fees\r\n\r\n2.           ADJOURN TO CLOSED MEETING IF NEEDED- IN THE EXPLORER ROOM\r\n\r\n3.           CALL TO ORDER\r\n3.1            Prayer & Motivational Message\r\n3.2            Pledge, led by invitation\r\n\r\n4.           RECOGNITION\r\n4.1            Employee of the Quarter\r\n\r\n5.           PUBLIC COMMENTS\r\n\r\n\r\n6.           COUNCIL COMMENTS\r\n\r\n7.           STAFF REPORTS\r\n\r\n8.           SPANISH FORK 101\r\n8.1            Water Conservation Report\r\n\r\n\r\nCONSENT ITEMS\r\n9.1            Draft Minutes of City Council for 11-17-2026 Draft 11 City Council Minutes 11-17- \r\n2026.pdf\r\n9.2            City Manager Employment Agreement Amendment\r\n9.3            BizSolar Interconnection Agreement\r\n9.4            Approval of the 2027 Cooperative Wildfire System (CWS) Participation Commitment \r\nStatement.\r\n9.5            Verk Substation Aggregate Piers- Change orderDraft CO1 - Verk 1 Substation Aggregate \r\nPiers - CNC Foundations - 11-30-26.pdf\r\n\r\n10.        PUBLIC HEARING\r\n10.1         Ordinance for the Transportation Utility Fee and Title 13 Amendment\r\n10.2         Ordinance for the Builders FirstSource Zoning Map Amendment\r\n10.3         Ordinance for Larson Park Zoning Map Amendment and Preliminary Plat Approval\r\n10.4         Ordinance for Jex Zone Change\r\n10.5         Ordinance for the Hollow Acres Title 15 Amendment\r\n\r\n11.        NEW BUSINESS\r\n11.1         Public Works Building AIA Contract Addendum - Phase 1 Site Power And Demo\r\n11.2         Resolution Supporting the Thurber School Preservation\r\n11.3         Presentation of Audited Financial Statements\r\n11.4         Park and Recreation Re-Appointments and Appointments\r\n\r\n12.        ADJOURN TO CLOSED MEETING IF NEEDED IN THE EXPLORER ROOM\r\n13.        CLOSED MEETING\r\n\r\n14.        ADJOURNMENT",
+      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Tara Silver",
+      "contact_email": "tsilver@spanishfork.org",
+      "posted_on": "December 03, 2026 04:58 PM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1125387",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125387.html",
+      "title": "Spanish Fork City Council Public Hearing Notice for Hollow Acres Text Amendment",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "This proposal amends city code section 15.3.20.080 (B)(2)(a) to change the minimum contiguous acreage requirement for Master Planned Developments from five acres to four acres",
+      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Tara Silver",
+      "contact_email": "tsilver@spanishfork.org",
+      "posted_on": "November 20, 2026 03:08 PM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1125391",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125391.html",
+      "title": "Spanish Fork City Council Public Hearing Notice for  Jex Property Rezone",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "This proposal requests rezoning a portion of property from R-1-8 Residential to C-2 General Commercial. The subject property is located at approximately 750 South 2000 East",
+      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Tara Silver",
+      "contact_email": "tsilver@spanishfork.org",
+      "posted_on": "November 20, 2026 03:11 PM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1125395",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125395.html",
+      "title": "Spanish Fork City Council Public Hearing Notice for Larson Park",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "This proposal involves a request to change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approximately 1700 West 1900 South.",
+      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Tara Silver",
+      "contact_email": "tsilver@spanishfork.org",
+      "posted_on": "November 20, 2026 03:14 PM",
+      "attachments": [],
+      "canceled": false
+    },
     {
       "notice_id": "1126851",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126851.html",
@@ -45,59 +121,20 @@
       "canceled": false
     },
     {
-      "notice_id": "1125395",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125395.html",
-      "title": "Spanish Fork City Council Public Hearing Notice for Larson Park",
-      "event_date": "December 8, 2026 06:00 PM",
-      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_id": "1122893",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1122893.html",
+      "title": "Spanish Fork City Council",
+      "event_date": "November 17, 2026 06:00 PM",
+      "event_date_iso": "2026-11-17T18:00:00",
       "notice_types": [
         "Notice",
-        "Meeting",
         "Hearing"
       ],
-      "agenda_text": "This proposal involves a request to change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approximately 1700 West 1900 South.",
+      "agenda_text": "CITY COUNCIL Agenda\r\nTuesday, November 17, 2026 at 6:00 PM\r\n\r\nCITY COUNCIL AGENDA PUBLIC NOTICE is hereby given that the City Council of Spanish Fork, Utah, will hold a public meeting on November 17, 2026 in the Council Chambers, located on the second floor of Library Hall, 80 South Main Street.\r\n\r\n-A Work Session Meeting will begin at 4:30 pm in the Explorer Room.\r\n\r\n-City Council Meeting will begin at 6:00 pm in the Council Chambers.\r\n\r\nNotice is hereby given that:\r\n\r\n-In the event of an absence of a quorum, agenda items will be continued to the next regularly scheduled meeting.\r\n\r\n-By motion of the Spanish Fork City Council, pursuant to Title 52, Chapter 4 of the Utah Code, the City Council may vote to hold a closed meeting for any of the purposes identified in that Chapter.\r\n\r\n- Electronic Participation: Members of the City Council and City Staff may participate by phone, zoom, or other electronic means.\r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\n1. WORK SESSION AT 4:30 PM\r\nNo formal actions are taken in a work session.\r\n \r\n1.1 Solid Waste Voucher Programs\r\n \r\n\r\n2. ADJOURN TO CLOSED MEETING IF NEEDED- IN THE EXPLORER ROOM\r\nThe Spanish Fork City Council may temporarily recess the regular meeting and convene in a closed session to discuss (a) discussion of the character, professional competence, or physical or mental health of an individual (b) strategy sessions to discuss collective bargaining, (c) strategy sessions to discuss pending or reasonably imminent litigation, (d) strategy sessions to discuss the purchase, exchange, or lease of real property, including any form of a water right or water shares, or to discuss a proposed development agreement, project proposal, or financing proposal related to the development of land owned by the state, (e) strategy sessions to discuss the sale of real property, including any form of a water right or water shares, (f) discussion regarding deployment of security personnel, devices, or systems, (g) investigative proceedings regarding allegations of criminal misconduct as provided in Utah Code § 52-4-205.\r\n\r\n \r\n\r\n \r\n\r\n3. CALL TO ORDER\r\n \r\n\r\n \r\n\r\n3.1 Prayer & Motivational Message\r\n \r\n\r\n3.2 Pledge, led by invitation\r\n \r\n\r\n4. PUBLIC COMMENTS\r\nIn order to be considerate of everyone attending the meeting and to more closely follow the published agenda times, public comment will be limited to three minutes per person - A spokesperson who has been asked by a group to summarize their concerns will be allowed five minutes to speak - Comments which cannot be made within these limits should be submitted in writing. The Mayor or Council may restrict the comments beyond these guidelines.\r\n\r\n \r\n\r\n \r\n\r\n5. RECOGNITION\r\n \r\n\r\n \r\n\r\n5.1 Employee of the Quarter\r\n \r\n\r\n5.2 Just Serve Heros\r\n \r\n\r\n6. COUNCIL COMMENTS\r\n \r\n\r\n \r\n\r\n7. STAFF REPORTS\r\n \r\n\r\n \r\n\r\n8. SPANISH FORK 101\r\n \r\n\r\n \r\n\r\n8.1 Festival of Lights\r\nStaff will give a preview for the upcoming 34th annual Festival of Lights\r\n\r\n \r\n\r\n9. CONSENT ITEMS\r\nThese items are considered by the City Council to be routine and will be enacted by a single motion. If discussion is desired on any particular consent item, that item may be removed from the consent agenda and considered separately.\r\n\r\n \r\n\r\n \r\n\r\n9.1 Draft Minutes of City Council for 11-03-2026\r\nDraft 11 City Council Minutes 11-03-2026.pdfPublic attachment\r\n\r\n\r\n9.2 GBS Retirement Advisory Agreement\r\nThis agreement is part of the City's transition to GBS Benefits, which was discussed during the November 3, 2026, City Council meeting. The agreement establishes GBS Retire, through Global Retirement Partners, LLC, as the investment advisor for the City's 401(k) retirement plan, effective January 1, 2027.\r\n\r\nServices include investment management and monitoring, retirement plan consulting, employee education, and fiduciary support. The agreement provides for an annual advisory fee of 0.17% (17 basis points) of plan assets, paid monthly from plan assets.\r\n\r\nSpanish Fork City - GBS Retire - 2026 GRP Non-ERISA Plan Advisory Agreement.pdf\r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\n10. PUBLIC HEARING\r\n \r\n\r\n \r\n\r\n10.1 Ordinances and Public Hearing for the South Valley Village\r\nAnnexation, Zone Change and Preliminary Plats for proposed Master Planned Developments located at approximately 2400 North Canyon Creek Parkway.\r\n\r\na. Annexation\r\n\r\nb. Zone Change\r\n\r\nc. Preliminary Plat (South Valley Village)\r\n\r\nd. Preliminary Plat (South Valley Village (Anderson))\r\n\r\nThe proposed Master Planned Developments associated with this request include 896 multi-family homes that would be developed in the R-4 zone and approximately 8 acres that would be zoned C-2.\r\n\r\nexhibit.zoning.11-17-2026.pdfPublic attachment\r\n\r\nmemo.southvalleyvillage.11-17-2026.pdfPublic attachment\r\n\r\nordinance.annexation.svv.11-17-2026.pdfPublic attachment\r\n\r\nordinance.zonechangesvv.11-17-2026.pdfPublic attachment\r\n\r\nplans.southvalleyvillage.9-16-2026.pdfPublic attachment\r\n\r\nplans.southvalleyvillage.9-17-2026.pdfPublic attachment\r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\n11.NEW BUSINESS\r\n \r\n11.1\r\n\r\nPublic Works Building AIA Contract\r\nThe City Council is being asked to approve the AIA contract with Big-D for construction management services for the new Public Works Building, including the attached addendum for construction of a pre-engineered metal building for the Water Department. The Water Department currently stores parts and equipment in three storage containers that must be removed to make way for the new Public Works Building. The new $750,000 metal building will be constructed first to provide replacement storage and allow the existing containers to be removed so demolition and construction of the Public Works Building can begin. The metal building cost is budgeted in the Water Department budget. An additional $150,000 in site work will be paid for by the Public Works Building project, as the site improvements will ultimately serve that project.\r\n\r\nApproval at this time includes the AIA contract terms, general conditions, and the cost of the Water Department metal building. Future phases, including demolition of the existing sewer plant and construction of the new Public Works Building, will be brought back to City Council as additional contract addenda once those phases have been bid and exact costs have been established. SFPW A133-2019 110326.2026-11-10 16_36.Finalized.pdfPublic attachment SFPW A201-2017 -110326.2026-11-10 16_34.Finalized.pdfPublic attachment A133-2019 - Exhibit B Insurance and Bonds SFPU 110326.2026-11-10 16_32.Finalized.pdfPublic attachment Exhibit C Spanish Fork Public Works Facility - Fee Proposal - 031026 T.pdfPublic attachment A133Exhibit A-2019 - GMP SFPU PEMB 111026.2026-11-11 11_45.Finalized.pdfPublic attachment Exhibit A - SFPW - PEMB Water Bldg. - GMP, Clarifications & List of Documents - Nov. 10, 2026.pdfPublic attachment\r\n\r\n\r\n11.2 Resolution approving 2027 annual meeting schedule\r\nState law requires the City to establish an annual meeting schedule for its regularly scheduled meetings.RES Annual Meeting Schedule 2027.docxPublic attachment\r\n\r\n \r\n12. DISCUSSION\r\n \r\n\r\n \r\n\r\n13. ADJOURN TO CLOSED MEETING IF NEEDED IN THE EXPLORER ROOM\r\nThe Spanish Fork City Council may temporarily recess the regular meeting and convene in a closed session to discuss (a) discussion of the character, professional competence, or physical or mental health of an individual (b) strategy sessions to discuss collective bargaining, (c) strategy sessions to discuss pending or reasonably imminent litigation, (d) strategy sessions to discuss the purchase, exchange, or lease of real property, including any form of a water right or water shares, or to discuss a proposed development agreement, project proposal, or financing proposal related to the development of land owned by the state, (e) strategy sessions to discuss the sale of real property, including any form of a water right or water shares, (f) discussion regarding deployment of security personnel, devices, or systems, (g) investigative proceedings regarding allegations of criminal misconduct as provided in Utah Code § 52-4-205.\r\n\r\n \r\n\r\n \r\n\r\n14. CLOSED MEETING\r\n \r\n\r\n \r\n\r\n15. ADJOURNMENT\r\n \r\n\r\nCity Council\r\n\r\n \r\n\r\nThe City Council usually meets on the first and third Tuesdays of every month (except only one meeting in July and December: July 7, 2026 and December 8, 2026) at 6 pm preceded by a work session at the City Offices located at 80 South Main Street. Please check each agenda for times and dates. If you need help call 801-804-4530.\r\n\r\n \r\n\r\nMayor Mike Mendenhall, Council member Stacy Beck, Council member Shane Marshall, Council member Kevin Oyler, and Council member Jesse Cardon and Council member Landon Tooke, are honored to serve you in the capacity of Mayor and City Council members. To send an email to the entire council, address your email to council@spanishfork.org. This will automatically send an email to each council member.\r\n\r\n \r\n\r\nWe strive to make wise decisions to continue the fine traditions made by those who have gone before us. These people built a solid foundation upon which our community stands - the foundation is based upon principles of hard work, dedication and sacrifice. Our meetings are open to the public and we hope to hear from you so we can work together to continue to build our community on sound principles.",
       "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
       "contact_name": "Tara Silver",
       "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "November 20, 2026 03:14 PM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1125391",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125391.html",
-      "title": "Spanish Fork City Council Public Hearing Notice for  Jex Property Rezone",
-      "event_date": "December 8, 2026 06:00 PM",
-      "event_date_iso": "2026-12-08T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "This proposal requests rezoning a portion of property from R-1-8 Residential to C-2 General Commercial. The subject property is located at approximately 750 South 2000 East",
-      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Tara Silver",
-      "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "November 20, 2026 03:11 PM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1125387",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125387.html",
-      "title": "Spanish Fork City Council Public Hearing Notice for Hollow Acres Text Amendment",
-      "event_date": "December 8, 2026 06:00 PM",
-      "event_date_iso": "2026-12-08T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "This proposal amends city code section 15.3.20.080 (B)(2)(a) to change the minimum contiguous acreage requirement for Master Planned Developments from five acres to four acres",
-      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Tara Silver",
-      "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "November 20, 2026 03:08 PM",
+      "posted_on": "November 12, 2026 06:55 PM",
       "attachments": [],
       "canceled": false
     },
@@ -140,24 +177,6 @@
           "file_id": "1520609"
         }
       ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1122893",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1122893.html",
-      "title": "Spanish Fork City Council",
-      "event_date": "November 17, 2026 06:00 PM",
-      "event_date_iso": "2026-11-17T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "CITY COUNCIL Agenda\r\nTuesday, November 17, 2026 at 6:00 PM\r\n\r\nCITY COUNCIL AGENDA PUBLIC NOTICE is hereby given that the City Council of Spanish Fork, Utah, will hold a public meeting on November 17, 2026 in the Council Chambers, located on the second floor of Library Hall, 80 South Main Street.\r\n\r\n-A Work Session Meeting will begin at 4:30 pm in the Explorer Room.\r\n\r\n-City Council Meeting will begin at 6:00 pm in the Council Chambers.\r\n\r\nNotice is hereby given that:\r\n\r\n-In the event of an absence of a quorum, agenda items will be continued to the next regularly scheduled meeting.\r\n\r\n-By motion of the Spanish Fork City Council, pursuant to Title 52, Chapter 4 of the Utah Code, the City Council may vote to hold a closed meeting for any of the purposes identified in that Chapter.\r\n\r\n- Electronic Participation: Members of the City Council and City Staff may participate by phone, zoom, or other electronic means.\r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\n1. WORK SESSION AT 4:30 PM\r\nNo formal actions are taken in a work session.\r\n \r\n1.1 Solid Waste Voucher Programs\r\n \r\n\r\n2. ADJOURN TO CLOSED MEETING IF NEEDED- IN THE EXPLORER ROOM\r\nThe Spanish Fork City Council may temporarily recess the regular meeting and convene in a closed session to discuss (a) discussion of the character, professional competence, or physical or mental health of an individual (b) strategy sessions to discuss collective bargaining, (c) strategy sessions to discuss pending or reasonably imminent litigation, (d) strategy sessions to discuss the purchase, exchange, or lease of real property, including any form of a water right or water shares, or to discuss a proposed development agreement, project proposal, or financing proposal related to the development of land owned by the state, (e) strategy sessions to discuss the sale of real property, including any form of a water right or water shares, (f) discussion regarding deployment of security personnel, devices, or systems, (g) investigative proceedings regarding allegations of criminal misconduct as provided in Utah Code § 52-4-205.\r\n\r\n \r\n\r\n \r\n\r\n3. CALL TO ORDER\r\n \r\n\r\n \r\n\r\n3.1 Prayer & Motivational Message\r\n \r\n\r\n3.2 Pledge, led by invitation\r\n \r\n\r\n4. PUBLIC COMMENTS\r\nIn order to be considerate of everyone attending the meeting and to more closely follow the published agenda times, public comment will be limited to three minutes per person - A spokesperson who has been asked by a group to summarize their concerns will be allowed five minutes to speak - Comments which cannot be made within these limits should be submitted in writing. The Mayor or Council may restrict the comments beyond these guidelines.\r\n\r\n \r\n\r\n \r\n\r\n5. RECOGNITION\r\n \r\n\r\n \r\n\r\n5.1 Employee of the Quarter\r\n \r\n\r\n5.2 Just Serve Heros\r\n \r\n\r\n6. COUNCIL COMMENTS\r\n \r\n\r\n \r\n\r\n7. STAFF REPORTS\r\n \r\n\r\n \r\n\r\n8. SPANISH FORK 101\r\n \r\n\r\n \r\n\r\n8.1 Festival of Lights\r\nStaff will give a preview for the upcoming 34th annual Festival of Lights\r\n\r\n \r\n\r\n9. CONSENT ITEMS\r\nThese items are considered by the City Council to be routine and will be enacted by a single motion. If discussion is desired on any particular consent item, that item may be removed from the consent agenda and considered separately.\r\n\r\n \r\n\r\n \r\n\r\n9.1 Draft Minutes of City Council for 11-03-2026\r\nDraft 11 City Council Minutes 11-03-2026.pdfPublic attachment\r\n\r\n\r\n9.2 GBS Retirement Advisory Agreement\r\nThis agreement is part of the City's transition to GBS Benefits, which was discussed during the November 3, 2026, City Council meeting. The agreement establishes GBS Retire, through Global Retirement Partners, LLC, as the investment advisor for the City's 401(k) retirement plan, effective January 1, 2027.\r\n\r\nServices include investment management and monitoring, retirement plan consulting, employee education, and fiduciary support. The agreement provides for an annual advisory fee of 0.17% (17 basis points) of plan assets, paid monthly from plan assets.\r\n\r\nSpanish Fork City - GBS Retire - 2026 GRP Non-ERISA Plan Advisory Agreement.pdf\r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\n10. PUBLIC HEARING\r\n \r\n\r\n \r\n\r\n10.1 Ordinances and Public Hearing for the South Valley Village\r\nAnnexation, Zone Change and Preliminary Plats for proposed Master Planned Developments located at approximately 2400 North Canyon Creek Parkway.\r\n\r\na. Annexation\r\n\r\nb. Zone Change\r\n\r\nc. Preliminary Plat (South Valley Village)\r\n\r\nd. Preliminary Plat (South Valley Village (Anderson))\r\n\r\nThe proposed Master Planned Developments associated with this request include 896 multi-family homes that would be developed in the R-4 zone and approximately 8 acres that would be zoned C-2.\r\n\r\nexhibit.zoning.11-17-2026.pdfPublic attachment\r\n\r\nmemo.southvalleyvillage.11-17-2026.pdfPublic attachment\r\n\r\nordinance.annexation.svv.11-17-2026.pdfPublic attachment\r\n\r\nordinance.zonechangesvv.11-17-2026.pdfPublic attachment\r\n\r\nplans.southvalleyvillage.9-16-2026.pdfPublic attachment\r\n\r\nplans.southvalleyvillage.9-17-2026.pdfPublic attachment\r\n\r\n \r\n\r\n \r\n\r\n \r\n\r\n11.NEW BUSINESS\r\n \r\n11.1\r\n\r\nPublic Works Building AIA Contract\r\nThe City Council is being asked to approve the AIA contract with Big-D for construction management services for the new Public Works Building, including the attached addendum for construction of a pre-engineered metal building for the Water Department. The Water Department currently stores parts and equipment in three storage containers that must be removed to make way for the new Public Works Building. The new $750,000 metal building will be constructed first to provide replacement storage and allow the existing containers to be removed so demolition and construction of the Public Works Building can begin. The metal building cost is budgeted in the Water Department budget. An additional $150,000 in site work will be paid for by the Public Works Building project, as the site improvements will ultimately serve that project.\r\n\r\nApproval at this time includes the AIA contract terms, general conditions, and the cost of the Water Department metal building. Future phases, including demolition of the existing sewer plant and construction of the new Public Works Building, will be brought back to City Council as additional contract addenda once those phases have been bid and exact costs have been established. SFPW A133-2019 110326.2026-11-10 16_36.Finalized.pdfPublic attachment SFPW A201-2017 -110326.2026-11-10 16_34.Finalized.pdfPublic attachment A133-2019 - Exhibit B Insurance and Bonds SFPU 110326.2026-11-10 16_32.Finalized.pdfPublic attachment Exhibit C Spanish Fork Public Works Facility - Fee Proposal - 031026 T.pdfPublic attachment A133Exhibit A-2019 - GMP SFPU PEMB 111026.2026-11-11 11_45.Finalized.pdfPublic attachment Exhibit A - SFPW - PEMB Water Bldg. - GMP, Clarifications & List of Documents - Nov. 10, 2026.pdfPublic attachment\r\n\r\n\r\n11.2 Resolution approving 2027 annual meeting schedule\r\nState law requires the City to establish an annual meeting schedule for its regularly scheduled meetings.RES Annual Meeting Schedule 2027.docxPublic attachment\r\n\r\n \r\n12. DISCUSSION\r\n \r\n\r\n \r\n\r\n13. ADJOURN TO CLOSED MEETING IF NEEDED IN THE EXPLORER ROOM\r\nThe Spanish Fork City Council may temporarily recess the regular meeting and convene in a closed session to discuss (a) discussion of the character, professional competence, or physical or mental health of an individual (b) strategy sessions to discuss collective bargaining, (c) strategy sessions to discuss pending or reasonably imminent litigation, (d) strategy sessions to discuss the purchase, exchange, or lease of real property, including any form of a water right or water shares, or to discuss a proposed development agreement, project proposal, or financing proposal related to the development of land owned by the state, (e) strategy sessions to discuss the sale of real property, including any form of a water right or water shares, (f) discussion regarding deployment of security personnel, devices, or systems, (g) investigative proceedings regarding allegations of criminal misconduct as provided in Utah Code § 52-4-205.\r\n\r\n \r\n\r\n \r\n\r\n14. CLOSED MEETING\r\n \r\n\r\n \r\n\r\n15. ADJOURNMENT\r\n \r\n\r\nCity Council\r\n\r\n \r\n\r\nThe City Council usually meets on the first and third Tuesdays of every month (except only one meeting in July and December: July 7, 2026 and December 8, 2026) at 6 pm preceded by a work session at the City Offices located at 80 South Main Street. Please check each agenda for times and dates. If you need help call 801-804-4530.\r\n\r\n \r\n\r\nMayor Mike Mendenhall, Council member Stacy Beck, Council member Shane Marshall, Council member Kevin Oyler, and Council member Jesse Cardon and Council member Landon Tooke, are honored to serve you in the capacity of Mayor and City Council members. To send an email to the entire council, address your email to council@spanishfork.org. This will automatically send an email to each council member.\r\n\r\n \r\n\r\nWe strive to make wise decisions to continue the fine traditions made by those who have gone before us. These people built a solid foundation upon which our community stands - the foundation is based upon principles of hard work, dedication and sacrifice. Our meetings are open to the public and we hope to hear from you so we can work together to continue to build our community on sound principles.",
-      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Tara Silver",
-      "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "November 12, 2026 06:55 PM",
-      "attachments": [],
       "canceled": false
     },
     {
@@ -238,82 +257,6 @@
       "contact_email": "tsilver@spanishfork.org",
       "posted_on": "September 25, 2026 04:22 PM",
       "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1116047",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1116047.html",
-      "title": "Spanish Fork City Council",
-      "event_date": "October 20, 2026 06:00 PM",
-      "event_date_iso": "2026-10-20T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "CITY COUNCIL Agenda\r\nTuesday, October 20, 2026 at 6:00 PM\r\nCITY COUNCIL AGENDA PUBLIC NOTICE is hereby given that the City Council of Spanish Fork, Utah, will hold a public\r\nmeeting on October 20, 2026 in the Council Chambers, located on the second floor of Library Hall, 80 South Main\r\nStreet.\r\n-A Work Session Meeting will begin at 4:30 pm in the Explorer Room.\r\n -City Council Meeting will begin at 6:00 pm in the Council Chambers.\r\nNotice is hereby given that:\r\n-In the event of an absence of a quorum, agenda items will be continued to the next regularly scheduled meeting.\r\n-By motion of the Spanish Fork City Council, pursuant to Title 52, Chapter 4 of the Utah Code, the City Council may\r\nvote to hold a closed meeting for any of the purposes identified in that Chapter.\r\n - Electronic Participation: Members of the City Council and City Staff may participate by phone, zoom, or other\r\nelectronic means.\r\n\r\n1. WORK SESSION AT 4:30 PM\r\nNo formal actions are taken in a work session.\r\n1.1 Water & Pressurized Irrigation Master Plans\r\n1.2 Foundry Area Vision\r\n\r\n2. CALL TO ORDER\r\n2.1 Prayer & Motivational Message\r\n2.2 Pledge, led by invitation\r\n\r\n3. RECOGNITION\r\n3.1 Life Saving Award to Jaden Young\r\n\r\n4. PUBLIC COMMENTS\r\nIn order to be considerate of everyone attending the meeting and to more closely follow the\r\npublished agenda times, public comment will be limited to three minutes per person - A\r\nspokesperson who has been asked by a group to summarize their concerns will be allowed\r\nfive minutes to speak - Comments which cannot be made within these limits should be\r\nsubmitted in writing. The Mayor or Council may restrict the comments beyond these\r\nguidelines.\r\n\r\n5. COUNCIL COMMENTS\r\n\r\n6. STAFF REPORTS\r\n\r\n7. SPANISH FORK 101\r\n7.1 Property Taxes\r\n\r\n8. CONSENT ITEMS\r\nThese items are considered by the City Council to be routine and will be enacted by a single\r\nmotion. If discussion is desired on any particular consent item, that item may be removed from\r\nthe consent agenda and considered separately.\r\n8.1 Draft Minutes of City Council for 10-06-2026\r\nDraft 10 City Council Minutes 10-06-2026.pdf\r\n\r\n9. PUBLIC HEARING\r\n9.1 Ordinance and Public Hearing on Ridgeline Townhomes General Plan Land Use\r\nMap Amendment, Zone Change application and Preliminary Plat Approval Request\r\nRidgeline Townhomes General Plan Land Use Map Amendment, Zone Change\r\nApplication and Preliminary Plat Approval Request.\r\na. General Plan Land Use Map Amendment\r\nb. Zone Change\r\nc. Preliminary Plat\r\nThis proposal involves a General Plan Land Use Map Amendment, Zone Change\r\nand Preliminary Plat approval for a Master Planned Development located at 1271\r\nNorth State Route 51. The proposed ordinance would change the Land Use Map\r\nDesignation to High Density Residential. Another proposed ordinance would\r\nchange the zoning to R-3 with the Master Planned Development Overlay. The\r\nproposed Preliminary Plat contains 45 townhomes.\r\nreport.cc.ridgelinetownhomes.10-20-2026.pdf\r\nORD No. Z___- 2026 Ridgeline Townhomes Zone Change.pdf\r\nORD No. ___-2026 Ridgeline Townhomes General Plan Map Amendment.pdf\r\n\r\n9.2 Ordinance and Public Hearing on the Nelson Commercial Zone Change\r\nNelson Commercial Zone Change. This proposal involves a Zone Change for a\r\n3.18-acre site located at 2162 South Main Street. The proposed Ordinance would\r\nchange the zoning from Rural Residential to Commercial 2.\r\nreport.cc.nelsoncommercialzonechange.10-20-2026.pdf\r\nORD No. Z___- 2026 Nelson Commercial Zone Change.pdf\r\n\r\n9.3 Ordinance and Public Hearing on Shady Oaks General Plan Land Use Map\r\nAmendment and Zone Change\r\nShady Oaks General Plan Land Use Map Amendment and Zone Change.\r\na. General Plan Land Use Map Amendment\r\nb. Zone Change\r\nThe subject property contains 2.54 acres and is located at 3575 East River Bottoms\r\nRoad. The proposed Ordinances would change the General Plan Land Use Map for\r\nthe site to Mixed Use and the zoning of the property to Commercial Office.\r\nreport.cc.shadyoaks.10-20-2026.pdf\r\n\r\n9.4 Zoning Ordinance Amendment for Matters Pertaining to the Planning Commission\r\nPlanning Commission Zoning Text Amendment. This proposed Ordinance would\r\nadd language to bring the Municipal Code into alignment with State Law on\r\nmatters involving the Planning Commission.\r\nmemo.title15planningcommission.9-23-26.pdf\r\nORD 2026 Title 15 - Planning Commission.pdf\r\n\r\n10. ADJOURN TO CLOSED MEETING IF NEEDED IN THE EXPLORER ROOM\r\nThe Spanish Fork City Council may temporarily recess the regular meeting and convene in a closed\r\nsession to discuss (a) discussion of the character, professional competence, or physical or mental\r\nhealth of an individual (b) strategy sessions to discuss collective bargaining, (c) strategy sessions\r\nto discuss pending or reasonably imminent litigation, (d) strategy sessions to discuss the\r\npurchase, exchange, or lease of real property, including any form of a water right or water shares,\r\nor to discuss a proposed development agreement, project proposal, or financing proposal related\r\nto the development of land owned by the state, (e) strategy sessions to discuss the sale of real\r\nproperty, including any form of a water right or water shares, (f) discussion regarding deployment\r\nof security personnel, devices, or systems, (g) investigative proceedings regarding allegations of\r\ncriminal misconduct as provided in Utah Code § 52-4-205.\r\n11. CLOSED MEETING\r\n\r\n12. ADJOURNMENT\r\nCity Council\r\nThe City Council usually meets on the first and third Tuesdays of every month (except only one meeting in\r\nJuly and December: July 7, 2026 and December 8, 2026) at 6 pm preceded by a work session at the City\r\nOffices located at 80 South Main Street. Please check each agenda for times and dates. If you need help call\r\n801-804-4530.\r\n\r\nMayor Mike Mendenhall, Council member Stacy Beck, Council member Shane Marshall, Council member\r\nKevin Oyler, and Council member Jesse Cardon and Council member Landon Tooke, are honored to serve\r\nyou in the capacity of Mayor and City Council members. To send an email to the entire council, address your\r\nemail to council@spanishfork.org. This will automatically send an email to each council member.\r\nWe strive to make wise decisions to continue the fine traditions made by those who have gone before us.\r\nThese people built a solid foundation upon which our community stands - the foundation is based upon\r\nprinciples of hard work, dedication and sacrifice. Our meetings are open to the public and we hope to hear\r\nfrom you so we can work together to continue to build our community on sound principles.",
-      "meeting_location": "80 South Main Street at Library Hall Spanish Fork, UT 84660 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Tara Silver",
-      "contact_email": "tsilver@spanishfork.org",
-      "posted_on": "October 15, 2026 04:55 PM",
-      "attachments": [
-        {
-          "file_name": "Adopted 10 City Council Minutes 10-06-2026.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1506115.pdf",
-          "date_added": "2026/10/23 10:54 AM",
-          "file_id": "1506115"
-        },
-        {
-          "file_name": "Adopted 10 City Council Minutes 10-20-2026.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1511161.pdf",
-          "date_added": "2026/11/04 03:32 PM",
-          "file_id": "1511161"
-        },
-        {
-          "file_name": "PRESENTATION 2026 DWMP PIWMP CC Presentation (1).pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506117.pdf",
-          "date_added": "2026/10/23 11:06 AM",
-          "file_id": "1506117"
-        },
-        {
-          "file_name": "PRESENTATION 2026 DWMP PIWMP CC Presentation.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506119.pdf",
-          "date_added": "2026/10/23 11:06 AM",
-          "file_id": "1506119"
-        },
-        {
-          "file_name": "PRESENTATION SF 101 - Property Taxes.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506121.pdf",
-          "date_added": "2026/10/23 11:07 AM",
-          "file_id": "1506121"
-        },
-        {
-          "file_name": "presentation.cc.10-20-2026.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506123.pdf",
-          "date_added": "2026/10/23 11:07 AM",
-          "file_id": "1506123"
-        },
-        {
-          "file_name": "presentation.foundryvision.10-20-2026.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506125.pdf",
-          "date_added": "2026/10/23 11:07 AM",
-          "file_id": "1506125"
-        },
-        {
-          "file_name": "Ordinance Certificates Spanish_Fork_October_20_2026_Ordinance_Certificates.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506127.pdf",
-          "date_added": "2026/10/23 11:09 AM",
-          "file_id": "1506127"
-        }
-      ],
       "canceled": false
     }
   ]

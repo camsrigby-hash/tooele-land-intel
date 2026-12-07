@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "1031",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1031.html",
-  "scraped_at": "2026-11-30T20:53:04.755363+00:00",
+  "scraped_at": "2026-12-07T21:28:48.288822+00:00",
   "notices": [
     {
       "notice_id": "1126757",
@@ -57,6 +57,33 @@
       "canceled": false
     },
     {
+      "notice_id": "1125525",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125525.html",
+      "title": "Notice of Public Hearing",
+      "event_date": "December 1, 2026 06:30 PM",
+      "event_date_iso": "2026-12-01T18:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the South Jordan City Council will hold an in-person meeting on Tuesday, December 1, 2026, beginning at 6:30 PM in the South Jordan City Hall, located at 1600 W. Towne Center Drive, South Jordan, Utah for the purpose of receiving public input on and reviewing each of the following:\r\n\r\n-\tZoning Ordinance 2026-07-Z, Public Hearing - Rezone Application No. PLZBA202600197, Rezone from R-1.8 to R-3, Address: 2929 W 11400 S., Val Brown (applicant) \r\n\r\nThe meeting may also be joined virtually via Zoom.us phone and video conferencing.  All those who desire to attend the meeting via Zoom, please visit https://ut-southjordan.civicplus.com/241/City-Council for further instructions on the day of the meeting. Ability to connect is dependent on an individual's internet connection, not the City.\r\n\r\nTo assure your comments are reviewed and included in the record, written comments may be submitted in advance of the meeting by emailing Ryan Loose at rloose@sjc.utah.gov by 12:00 p.m. on December 1, 2026.  Attachments cannot exceed 20 Mb in size.\r\nQuestions may be addressed Monday through Friday during regular business hours at the South Jordan City Offices at 801-254-3742.\r\n\r\nGreg Schindler, AICP\r\nCity Planner",
+      "meeting_location": "1600 W. Towne Center Drive South Jordan City Hall City Council Chambers South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Anna Crookston",
+      "contact_email": "acrookston@sjc.utah.gov",
+      "posted_on": "November 23, 2026 08:20 AM",
+      "attachments": [
+        {
+          "file_name": "State Notice Website Combined Notice-City Council.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1521741.pdf",
+          "date_added": "2026/11/23 08:20 AM",
+          "file_id": "1521741"
+        }
+      ],
+      "canceled": false
+    },
+    {
       "notice_id": "1126753",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126753.html",
       "title": "City Council Meeting",
@@ -86,33 +113,6 @@
           "url": "https://www.utah.gov/pmn/files/1524007.pdf",
           "date_added": "2026/11/29 03:44 PM",
           "file_id": "1524007"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1125525",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125525.html",
-      "title": "Notice of Public Hearing",
-      "event_date": "December 1, 2026 06:30 PM",
-      "event_date_iso": "2026-12-01T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the South Jordan City Council will hold an in-person meeting on Tuesday, December 1, 2026, beginning at 6:30 PM in the South Jordan City Hall, located at 1600 W. Towne Center Drive, South Jordan, Utah for the purpose of receiving public input on and reviewing each of the following:\r\n\r\n-\tZoning Ordinance 2026-07-Z, Public Hearing - Rezone Application No. PLZBA202600197, Rezone from R-1.8 to R-3, Address: 2929 W 11400 S., Val Brown (applicant) \r\n\r\nThe meeting may also be joined virtually via Zoom.us phone and video conferencing.  All those who desire to attend the meeting via Zoom, please visit https://ut-southjordan.civicplus.com/241/City-Council for further instructions on the day of the meeting. Ability to connect is dependent on an individual's internet connection, not the City.\r\n\r\nTo assure your comments are reviewed and included in the record, written comments may be submitted in advance of the meeting by emailing Ryan Loose at rloose@sjc.utah.gov by 12:00 p.m. on December 1, 2026.  Attachments cannot exceed 20 Mb in size.\r\nQuestions may be addressed Monday through Friday during regular business hours at the South Jordan City Offices at 801-254-3742.\r\n\r\nGreg Schindler, AICP\r\nCity Planner",
-      "meeting_location": "1600 W. Towne Center Drive South Jordan City Hall City Council Chambers South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Anna Crookston",
-      "contact_email": "acrookston@sjc.utah.gov",
-      "posted_on": "November 23, 2026 08:20 AM",
-      "attachments": [
-        {
-          "file_name": "State Notice Website Combined Notice-City Council.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1521741.pdf",
-          "date_added": "2026/11/23 08:20 AM",
-          "file_id": "1521741"
         }
       ],
       "canceled": false
@@ -213,6 +213,13 @@
       "posted_on": "November 13, 2026 12:50 PM",
       "attachments": [
         {
+          "file_name": "11-17-2026 City of South Jordan City Council Meeting Minutes_FINAL.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1525363.pdf",
+          "date_added": "2026/12/01 08:02 PM",
+          "file_id": "1525363"
+        },
+        {
           "file_name": "11-17-2026 City of South Jordan City Council Meeting Agenda_FINAL.pdf",
           "category": "Public Information Handout",
           "url": "https://www.utah.gov/pmn/files/1516536.pdf",
@@ -270,6 +277,13 @@
       "contact_email": "acrookston@sjc.utah.gov",
       "posted_on": "November 09, 2026 09:11 AM",
       "attachments": [
+        {
+          "file_name": "11-10-2026 South Jordan City Council Budget Meeting Minutes_FINAL.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1525361.pdf",
+          "date_added": "2026/12/01 07:59 PM",
+          "file_id": "1525361"
+        },
         {
           "file_name": "11-10-2026 City Council Budget Meeting Agenda_FINAL.pdf",
           "category": "Public Information Handout",

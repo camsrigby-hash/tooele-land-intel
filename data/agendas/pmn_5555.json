@@ -4,8 +4,34 @@
   "public_body": "City Council",
   "body_id": "5555",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/5555.html",
-  "scraped_at": "2026-11-30T20:54:05.987929+00:00",
+  "scraped_at": "2026-12-07T21:29:50.083088+00:00",
   "notices": [
+    {
+      "notice_id": "1128563",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128563.html",
+      "title": "City Council - CANCELLED",
+      "event_date": "December 15, 2026 05:30 PM",
+      "event_date_iso": "2026-12-15T17:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "CITY COUNCIL AGENDA\r\nTuesday, December 15, 2026, 5:30 PM\r\n1020 E. Pioneer Rd.\r\nDraper, Utah 84020\r\n\r\nTHE DECEMBER 15, 2026 CITY COUNCIL MEETING HAS BEEN CANCELLED.\r\n\r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper City\r\nCouncil meeting to be held December 15, 2026, were posted at Draper City Hall, Draper\r\nCity website www.draperutah.gov, and the Utah Public Notice website at\r\nwww.utah.gov/pmn.\r\n\r\nNicole Smedley, CMC, City Recorder\r\nDraper City, State of Utah",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 04, 2026 11:10 AM",
+      "attachments": [
+        {
+          "file_name": "2026-12-15_CityCouncil_CANCELLED.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1527667.pdf",
+          "date_added": "2026/12/04 11:09 AM",
+          "file_id": "1527667"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1124347",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1124347.html",
@@ -27,6 +53,156 @@
           "url": "https://www.utah.gov/pmn/files/1518697.pdf",
           "date_added": "2026/11/17 03:59 PM",
           "file_id": "1518697"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127981",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127981.html",
+      "title": "Notice of Ordinance Adoption: Ordinance #1752 - Hidden Canyon Estates-Mercer Mountain Estates Development Agreement 12th Amendment",
+      "event_date": "December 3, 2026 09:24 AM",
+      "event_date_iso": "2026-12-03T09:24:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Posted on December 3, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1752\r\n\r\nOn December 1, 2026, the Draper City Council adopted Ordinance #1752 approving the Hidden Canyon Estates-Mercer Mountain Estates Development Agreement 12th Amendment for approximately 25.9 acres of property located at approximately 2635 East 15040 South within Draper City. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 3rd Day of December, 2026.\r\n\r\nAttest: \r\nNicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 03, 2026 09:27 AM",
+      "attachments": [
+        {
+          "file_name": "Ord 1752.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526575.pdf",
+          "date_added": "2026/12/03 09:27 AM",
+          "file_id": "1526575"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127971",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127971.html",
+      "title": "Notice of Ordinance Adoption: Ordinance #1751 - Remi Lane Zoning Map Amendment",
+      "event_date": "December 3, 2026 09:17 AM",
+      "event_date_iso": "2026-12-03T09:17:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Posted on December 3, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1751\r\n\r\nOn December 1, 2026, the Draper City Council Adopted Ordinance #1751 amending the Official Zoning Map of Draper City for approximately 2.06 acres of property from the RA1 (Residential-Agricultural, 40,000 ft² min. lot size) and RA2 (Residential-Agricultural, 20,000 ft² min. lot size) Zones to RA1 (Residential-Agricultural, 40,000 ft² min. lot size) and RA2 (Residential-Agricultural, 20,000 ft² min. lot size) Zones, located at approximately 999 E. 13200 S. within Draper City, otherwise known as the Remi Lane Zoning Map Amendment . The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/ \r\n\r\nPublished this 3rd Day of December, 2026.\r\n\r\nAttest: \r\nNicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 03, 2026 09:17 AM",
+      "attachments": [
+        {
+          "file_name": "Ord 1751.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526545.pdf",
+          "date_added": "2026/12/03 09:16 AM",
+          "file_id": "1526545"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127955",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127955.html",
+      "title": "Notice of Ordinance Adoption: Ordinance #1750 - Concord Farm Lane Development Agreement Amendment",
+      "event_date": "December 3, 2026 09:05 AM",
+      "event_date_iso": "2026-12-03T09:05:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Posted on December 3, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1750\r\n\r\nOn December 1, 2026, the Draper City Council Adopted Ordinance #1750 approving the Concord Farm Lane Development Agreement Amendment for approximately 0.61 acres of property located at approximately 13720 S. 300 E. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 3rd Day of December, 2026.\r\n\r\nAttest: \r\nNicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 03, 2026 09:08 AM",
+      "attachments": [
+        {
+          "file_name": "Ord 1750.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526521.pdf",
+          "date_added": "2026/12/03 09:07 AM",
+          "file_id": "1526521"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127949",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127949.html",
+      "title": "Notice of Ordinance Adoption: Ordinance #1749 - Concord Farm Lane Zoning Map Amendment",
+      "event_date": "December 3, 2026 08:56 AM",
+      "event_date_iso": "2026-12-03T08:56:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Posted on December 3, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1749\r\n\r\nOn December 1, 2026, the Draper City Council Adopted Ordinance #1749 amending the official Zoning Map of Draper City for approximately 0.61 acres of property from RA1 (Residential Agricultural, 40,000 square foot minimum) to RM1 I (Multiple-Family Residential, up to 8 dwelling units per acre), located at approximately 13720 S. 300 E. within Draper City, otherwise known as the Concord Farm Lane Zoning Map Amendment. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 3rd Day of December, 2026.\r\n\r\nAttest:\r\nNicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 03, 2026 08:57 AM",
+      "attachments": [
+        {
+          "file_name": "Ord 1749.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526509.pdf",
+          "date_added": "2026/12/03 08:57 AM",
+          "file_id": "1526509"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127847",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127847.html",
+      "title": "Notice of Ordinance Adoption: Ordinance #1748 - Concord Farm Lane Land Use Map Amendment",
+      "event_date": "December 2, 2026 04:58 PM",
+      "event_date_iso": "2026-12-02T16:58:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Posted on December 2, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1748\r\n\r\nOn December 1, 2026, the Draper City Council Adopted Ordinance #1748 amending the official Land Use Map of Draper City for approximately 0.61 acres of property from Residential Low/Medium Density to Residential Medium/High Density, located at approximately 13720 S. 300 E. within Draper City, otherwise known as the Concord Farm Lane Land Use Map Amendment. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 2nd Day of December, 2026.\r\n\r\nAttest: Nicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 02, 2026 04:59 PM",
+      "attachments": [
+        {
+          "file_name": "Ord 1748.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526275.pdf",
+          "date_added": "2026/12/02 04:59 PM",
+          "file_id": "1526275"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127829",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127829.html",
+      "title": "Notice of Ordinance Adoption: Ordinance #1474 - Amending the text of Title 6 Chapters 1-5, 8, 9, 11, 12, 14 & 15 of the Draper Municipal Code relating to Business Regulations",
+      "event_date": "December 2, 2026 04:38 PM",
+      "event_date_iso": "2026-12-02T16:38:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Posted on December 2, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1747\r\n\r\nOn December 1, 2026, the Draper City Council Adopted Ordinance #1747 amending the text of Title 6 Chapters 1, 2, 3, 4, 5, 8, 9, 11, 12, 14, & 15 of the Draper City Municipal Code relating to Business Regulations. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 2nd Day of December, 2026.\r\n\r\nAttest: Nicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 02, 2026 04:39 PM",
+      "attachments": [
+        {
+          "file_name": "Ord 1747.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526249.pdf",
+          "date_added": "2026/12/02 04:43 PM",
+          "file_id": "1526249"
         }
       ],
       "canceled": false
@@ -79,221 +255,6 @@
           "url": "https://www.utah.gov/pmn/files/1521487.pdf",
           "date_added": "2026/11/20 03:11 PM",
           "file_id": "1521487"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1126593",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126593.html",
-      "title": "City Council Agenda",
-      "event_date": "December 1, 2026 06:00 PM",
-      "event_date_iso": "2026-12-01T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "CITY COUNCIL AGENDA\r\n\r\n\r\nTuesday, December 1, 2026, 6:00 PM\r\n\r\n1020 E. Pioneer Rd.\r\n\r\nDraper, Utah 84020\r\n\r\n\r\n6:00 PM STUDY SESSION (ADMINISTRATIVE CONFERENCE ROOM)\r\n\r\nCLOSED MEETING, IF NECESSARY - TO BE ANNOUNCED IN MOTION\r\n\r\nThe Draper City Council may temporarily recess the meeting and convene in a closed meeting as provided by UCA § 52-4-205.\r\n\r\nDiscussion: Council Assignments - Kellie\r\n\r\nDiscussion: Fiscal Year 2025-2026 Audit - John\r\n\r\nDiscussion: Willow Springs - Scott\r\n\r\nCouncil/Manager Reports\r\n\r\n7:00 PM BUSINESS SESSION\r\n\r\n1.\tCall to Order\r\n\r\n2.\tPledge of Allegiance\r\n\r\n3.\tPublic Comments\r\n\r\nTo be considerate of everyone attending the meeting, public comments will be restricted to items that are not listed on this or a future agenda and limited to three minutes per person. Comments which cannot be made within these limits should be submitted in writing to the City Recorder prior to noon the day before the meeting. Comments pertaining to an item on the agenda should not be given at this time but should be held until that item is called.\r\n\r\n4.\tConsent Items\r\n\r\n4.a Approve the Minutes of the November 10, 2026 and November 17, 2026 City Council Meetings\r\n\r\n4.b Approve Resolution #26-52\r\n\r\nA resolution of the Draper City Council approving the City Council Assignments for 2027. Staff: Kellie Challburg\r\n \r\n4.c Approve Ordinance #1747\r\n\r\nAn ordinance amending various chapters of Title 6 of the Draper City Municipal Code regarding business licensing and regulations. Staff: Travis DeJong\r\n\r\n4.d Approve Resolution #26-53\r\n\r\nA resolution of the Draper City Council appointing Fred Lowry to serve as the Mayor Pro Tempore for the Year 2027. Staff: Kellie Challburg\r\n\r\n4.e Approve Resolution #26-54\r\n\r\nA resolution reappointing Ty Montalvo to the Draper City Building Board of Appeals. Staff: Kellie Challburg\r\n\r\n4.f  Approve Resolution #26-55\r\n\r\nA resolution reappointing Shanda Gonzalez as a member of the Draper City Historic Preservation Commission. Staff: Kellie Challburg\r\n\r\n4.g Approve Resolution #26-57\r\n\r\nA resolution amending the Consolidated Fee Schedule of Draper City. Staff:\r\n\r\nJohn Vuyk.\r\n\r\n4.h Approve Resolution #26-56\r\n\r\nA resolution of the Draper City Council adopting the Draper City Communications Policy. Staff: Linda Peterson\r\n\r\n5.\tItems for Council Consideration\r\n\r\n5.a Public Hearing: Ordinance #1751\r\n\r\nAn ordinance amending the Official Zoning Map of Draper City for approximately 2.06 acres of land located at approximately 999 E. 13200 S. Staff report by Todd Draper.\r\n\r\n5.b Public Hearing: Ordinances #1748, #1749 and #1750\r\n\r\nOrdinances amending the Official Land Use Map and Official Zoning Map of Draper City and approving an amendment to a Development Agreement for approximately 0.61 acres located at 13720 S. 300 East. Staff report by Maryann DeHaven\r\n\r\n5.c Public Hearing: Resolution #26-58\r\n\r\nA resolution amending the adopted budget of Draper City for fiscal year 2026-2027. Staff report by John Vuyk\r\n\r\n6.\tAction Items\r\n \r\n6.a Action Item: Ordinance 1752\r\n\r\nOrdinance approving the 12th Amendment to the Hidden Canyon Estates-Mercer Mountain Estates Development Agreement for approximately 25.9 acres of land located at approximately 2635 East 15040 South. Staff report by Jennifer Jastremsky.\r\n\r\n7.\tAdjournment\r\n\r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper City Council meeting to be held December 1, 2026, were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\nNicole Smedley, CMC, City Recorder Draper City, State of Utah",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 25, 2026 03:42 PM",
-      "attachments": [
-        {
-          "file_name": "2026-12-01_CityCouncil_Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523719.pdf",
-          "date_added": "2026/11/25 03:41 PM",
-          "file_id": "1523719"
-        },
-        {
-          "file_name": "2026-12-01_CityCouncil_Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523721.pdf",
-          "date_added": "2026/11/25 03:41 PM",
-          "file_id": "1523721"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1124659",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1124659.html",
-      "title": "Notice of Ordinance Adoption: Ordinance #1746 - 12430 South 700 East Development Agreement",
-      "event_date": "November 18, 2026 01:35 PM",
-      "event_date_iso": "2026-11-18T13:35:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "Posted on November 18, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1746\r\n\r\nOn November 17, 2026, the Draper City Council Adopted Ordinance #1746 approving the 12430 S. 700 East Development Agreement for approximately 1.67 acres of property located at approximately 12430 S. 700 East within Draper City. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 18th Day of November, 2026.\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 18, 2026 01:36 PM",
-      "attachments": [
-        {
-          "file_name": "Ord 1746.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1519375.pdf",
-          "date_added": "2026/11/18 01:36 PM",
-          "file_id": "1519375"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1124655",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1124655.html",
-      "title": "Notice of Ordinance Adoption: Ordinance #1745 - 12430 South 700 East Zoning Map Amendment, from RA1 & RA2 to RA4",
-      "event_date": "November 18, 2026 01:33 PM",
-      "event_date_iso": "2026-11-18T13:33:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "Posted on November 18, 2026, on the Utah Public Notice Website https://www.utah.gov/pmn/, the Draper City Website https://www.draperutah.gov/ and at City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNotice of Ordinance Adoption - Ordinance #1745\r\n\r\nOn November 17, 2026, the Draper City Council Adopted Ordinance #1745 amending the Official Zoning Map of Draper City for approximately 1.67 acres of property from RA1 (Residential Agricultural, 40,000 square foot minimum) and RA2 (Residential Agricultural, 20,000 square foot minimum) to R4 (Single Family Residential, 10,000 square foot minimum), located at approximately 12430 S. 700 East within Draper City, otherwise known as the 12430 S. 700 East Zoning Map Amendment. The complete ordinance is on file at the Draper City Recorder's Office and available online at https://www.draperutah.gov/\r\n\r\nPublished this 18th Day of November, 2026.\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 18, 2026 01:34 PM",
-      "attachments": [
-        {
-          "file_name": "Ord 1745.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1519369.pdf",
-          "date_added": "2026/11/18 01:34 PM",
-          "file_id": "1519369"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1121077",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121077.html",
-      "title": "Notice of Public Hearing: 12430 S. 700 East Zoning Map Amendment and Development Agreement Requests",
-      "event_date": "November 17, 2026 07:00 PM",
-      "event_date_iso": "2026-11-17T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "Posted on November 5, 2026 on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: 12430 S. 700 East Zoning Map Amendment and Development Agreement Requests\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the City Council to consider the above listed requests.  The property is located at approximately 12430 S. 700 East.  The purpose of the request is for a: 1) rezone from RA1 (Residential Agricultural, 40,000 sq. ft. minimum) and RA2 (Residential Agricultural, 20,000 sq. ft. minimum) to R4 (Single Family Residential, 10,000 sq. ft. minimum), and 2) development agreement to allow the property to develop with specific setback, landscaping and fencing standards in conjunction with a rezoning application.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers on November 17, 2026, at 7:00 p.m.  The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Maryann DeHaven at (801) 576-6391 or maryann.dehaven@draperutah.gov.\r\n\r\nDated this 5th Day of November, 2026\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 05, 2026 03:39 PM",
-      "attachments": [
-        {
-          "file_name": "CC 11.17 12430 S. 700 East Zoning Map Amendment and Development Agreement Requests.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1511897.pdf",
-          "date_added": "2026/11/05 03:38 PM",
-          "file_id": "1511897"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1123230",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1123230.html",
-      "title": "City Council Agenda",
-      "event_date": "November 17, 2026 05:30 PM",
-      "event_date_iso": "2026-11-17T17:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "CITY COUNCIL AGENDA\r\n\r\n\r\nTuesday, November 17, 2026, 5:30 PM\r\n\r\n1020 E. Pioneer Rd.\r\n\r\nDraper, Utah 84020\r\n\r\n5:30 PM STUDY SESSION (ADMINISTRATIVE CONFERENCE ROOM)\r\n\r\nCLOSED MEETING, IF NECESSARY - TO BE ANNOUNCED IN MOTION\r\n\r\nThe Draper City Council may temporarily recess the meeting and convene in a closed meeting as provided by UCA § 52-4-205.\r\n\r\nTitle 6 Amendments - Travis\r\n\r\nParks CIP Update - Rhett\r\n\r\nMajor Roads CIP Update - Scott\r\n\r\nCouncil / Manager Reports\r\n\r\n7:00 PM BUSINESS SESSION\r\n\r\n1.\tCall to Order\r\n\r\n2.\tPledge of Allegiance\r\n\r\n3.\tRecognition - Clint Smith\r\n\r\n4.\tPublic Comments\r\n\r\nTo be considerate of everyone attending the meeting, public comments will be restricted to items that are not listed on this or a future agenda and limited to three minutes per person. Comments which cannot be made within these limits should be submitted in writing to the City Recorder prior to noon the day before the meeting. Comments pertaining to an item on the agenda should not be given at this time but should be held until that item is called.\r\n\r\n5.\tConsent Items\r\n\r\n5.a Approve Resolution #26-51\r\n\r\nA resolution establishing 2027 regular meeting schedules for the City Council, Planning Commission, and other committees and subordinate bodies of Draper City. Staff: Nicole Smedley\r\n\r\n6.\tItems for Council Consideration\r\n \r\n6.a Public Hearing: Providing Local Consent for a Special Use Permit for Wasatch Product Development LLC\r\n\r\nStaff report by Travis DeJong.\r\n\r\n6.b Public Hearing: Ordinances #1745 and #1746\r\n\r\nOrdinances amending the Official Zoning Map of Draper City and approving a Development Agreement for approximately 1.67 acres of land located at 12430 South 700 East. Staff report by Maryann DeHaven.\r\n\r\n7.\tAdjournment\r\n\r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper City Council meeting to be held November 17, 2026 , were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E. Pioneer Rd. Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 13, 2026 02:47 PM",
-      "attachments": [
-        {
-          "file_name": "2026-11-17 CityCouncil_Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1516694.pdf",
-          "date_added": "2026/11/13 02:47 PM",
-          "file_id": "1516694"
-        },
-        {
-          "file_name": "2026-11-17 CityCouncil_Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1516696.pdf",
-          "date_added": "2026/11/13 02:47 PM",
-          "file_id": "1516696"
-        },
-        {
-          "file_name": "2026-11-17 Meeting Recap.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1519607.pdf",
-          "date_added": "2026/11/18 04:15 PM",
-          "file_id": "1519607"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1119055",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1119055.html",
-      "title": "Notice of Public Hearing: The Duffin Land Use Map And Zoning Map Amendment Request",
-      "event_date": "November 10, 2026 07:00 PM",
-      "event_date_iso": "2026-11-10T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "Posted on October 29, 2026, on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: The Duffin Land Use Map And Zoning Map Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the City Council to consider the above listed request. The property is located at approximately 267 W. 11915 S. The purpose of the request is to Change the current zoning designation from R3 (Single-family residential) to CBP (Business/manufacturing park) and change the existing land use designation from Residential Medium Density to Business & Light Manufacturing.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers, on November 10, 2026, at 7:00 p.m. The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n.\r\nTo request a copy of the public notice or for additional inquiries contact Nick Whittaker at (801) 576-6522 or Nick.Whittaker@draperutah.gov \r\n\r\nDated this 29th Day of October, 2026\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "October 29, 2026 01:11 PM",
-      "attachments": [
-        {
-          "file_name": "CC 11.10 The Duffin Land Use Map And Zoning Map Amendment Request.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1508343.pdf",
-          "date_added": "2026/10/29 01:11 PM",
-          "file_id": "1508343"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1121431",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121431.html",
-      "title": "City Council Agenda",
-      "event_date": "November 10, 2026 06:00 PM",
-      "event_date_iso": "2026-11-10T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "CITY COUNCIL AGENDA\r\nTuesday, November 10, 2026, 6:00 PM\r\n1020 E. Pioneer Rd.\r\nDraper, Utah 84020\r\n\r\nCouncil Chambers\r\n\r\n6:00 PM STUDY SESSION (ADMINISTRATIVE CONFERENCE ROOM)\r\n\r\nCLOSED MEETING, IF NECESSARY - TO BE ANNOUNCED IN MOTION\r\nThe Draper City Council may temporarily recess the meeting and convene in a closed meeting as provided by UCA § 52-4-205\r\n\r\nCouncil/Manager Reports\r\n\r\n7:00 PM BUSINESS SESSION\r\n\r\n1.\tCall to Order\r\n\r\n2.\tPledge of Allegiance\r\n\r\n3.\tProclamation - World Kindness Week\r\n\r\n4.\tOaths of Office - Fire Department\r\n\r\n5.\tPublic Comments\r\n\r\nTo be considerate of everyone attending the meeting, public comments will be restricted to items that are not listed on this or a future agenda and limited to three minutes per person. Comments which cannot be made within these limits should be submitted in writing to the City Recorder prior to noon the day before the meeting. Comments pertaining to an item on the agenda should not be given at this time but should be held until that item is called.\r\n\r\n6.\tConsent Items\r\n\r\n6.a Approve the October 20, 2026 City Council Meeting Minutes\r\n\r\n6.b Approve Resolution #26-48\r\n\r\nA resolution appointing Deputy Fire Chief Steve Pearson as Interim Fire Chief. Staff: Mike Barker.\r\n\r\n6.c Approve Resolution #26-50\r\n\r\nA resolution approving an At Grade Crossing Agreement with the Utah Transit Authority. Staff: Traci Gundersen.\r\n \r\n7.\tItems for Council Consideration\r\n\r\n7.a Public Hearing: Ordinances #1743 and #1744\r\n\r\nOrdinances amending the Official Land Use Map and Official Zoning Map of Draper City for approximately 7.71 acres of property from Residential Medium Density to Business & Light Manufacturing, and from R3 (Single-Family Residential) to CBP (Business/Manufacturing Park), located at Approximately 267 West 11915 South Within Draper City, Otherwise known as The Duffin Land Use Map Zoning Map Amendment Requests. Staff report by Nick Whittaker, MCMP.\r\n\r\n8.\tAdjournment\r\n\r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper City Council meeting to be held November 10, 2026 , were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E. Pioneer Rd. Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 06, 2026 02:24 PM",
-      "attachments": [
-        {
-          "file_name": "2026-11-10 CityCouncil_Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1512605.pdf",
-          "date_added": "2026/11/06 02:23 PM",
-          "file_id": "1512605"
-        },
-        {
-          "file_name": "2026-11-10 CityCouncil_Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1512607.pdf",
-          "date_added": "2026/11/06 02:23 PM",
-          "file_id": "1512607"
-        },
-        {
-          "file_name": "2026-11-10 Meeting Recap.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1515399.pdf",
-          "date_added": "2026/11/12 11:38 AM",
-          "file_id": "1515399"
         }
       ],
       "canceled": false

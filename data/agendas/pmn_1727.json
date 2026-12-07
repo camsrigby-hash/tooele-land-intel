@@ -4,8 +4,40 @@
   "public_body": "City of Saratoga Springs City Council",
   "body_id": "1727",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1727.html",
-  "scraped_at": "2026-11-30T20:52:16.035132+00:00",
+  "scraped_at": "2026-12-07T21:27:58.682430+00:00",
   "notices": [
+    {
+      "notice_id": "1128313",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128313.html",
+      "title": "City Council Meeting",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "CITY OF SARATOGA SPRINGS\r\nTuesday, December 8, 2026 @ 6:00 pm\r\nCity of Saratoga Springs Council Chambers\r\n319 South Saratoga Road, Saratoga Springs, UT 84045\r\nPOLICY MEETING\r\nCALL TO ORDER\r\n1. Roll Call.\r\n2. Moment of Reflection.\r\n3. Pledge of Allegiance.\r\n4. Presentation: Fire Department Badge Pinning.\r\n5. Presentation: Promotions for Police Department.\r\n6. Public Input - This time has been set aside for the public to express ideas, concerns, and comments for subject matter not listed as public hearing on the agenda. Please avoid repetitive comments. Limit of 3 minutes per speaker, unused time may not be given to another. Time for Public Input is limited to no more than 15 minutes total.\r\nREPORTS\r\n1. Mayor.\r\n2. City Council.\r\n3. Administration.\r\n4. Department Reports: Public Works/Engineering, Planning, Building, Economic Development, Code Enforcement.\r\nCONSENT ITEMS - The Council may approve these items without discussion or public comment and may remove an item to the Business Items for discussion and consideration.\r\n1. Reappointment of Planning Commissioner Doug Willden. Resolution R26-61 (12-08-26).\r\n2. Appointment of Stephen Dawson (Chip) as City Treasurer. Resolution R26-62 (12-08-26).\r\n3. Acceptance of the 2027 Saratoga Springs City Council Annual Notice of Regular Meeting Schedule. Resolution R26-63 (12-08-26).\r\n4. Agriculture Protection Area Removal for City Center District Area Plan Properties. Ryan Bull, Land Reserve as applicant. Ordinance 26-54 (12-08-26).\r\n5. Library Board Policy and Fee Schedule Update. Ordinance 26-55 (12-08-26) & Resolution R26-64 (12-08-26).\r\n6. Approval of the Fiscal Year 2026-2027 Fraud Risk Assessment. Resolution R26-70 (12-08-26).\r\n7. Approval of Minutes: November 10, 2026.\r\nPUBLIC HEARING - The Council will accept public comment and may approve the following items:\r\n1. Adopting an amended Transportation Impact Fee Facilities Plan, amended Impact Fee Analysis, and amended Facilities Impact Fee. Ordinance 26-56 (12-08-26).\r\nRECESS OF CITY COUNCIL MEETING - The City Council will temporarily recess in order to convene the LBA meeting. The Council Meeting will reconvene following that adjournment.\r\nSARATOGA SPRINGS LOCAL BUILDING AUTHORITY (LBA) MEETING - See separate agenda. https://www.saratogasprings-ut.gov/agendacenter\r\nReconvene City Council Meeting\r\nBUSINESS ITEMS - The Council will discuss (without public comment) and may approve the following items:\r\n1. Preliminary Plat and Site Plan for Holiday Oil - Wildflower, located at 963 W. Wild Blossom Blvd. Brent Neel as applicant.\r\n2. Presentation of the Fiscal Year 2025-2026 Audit.\r\n3. Amendments to Title 19, Land Development Code, Chapter 19.18 - Sign Code, regarding City Informational and Political Signs. Ordinance 26-57 (12-08-26).\r\n4. Updates to the Saratoga Springs' Consolidated Fee Schedule. Resolution R26-65 (12-08-26).\r\n5. Change Order #1 with Geneva Rock Products for the Saratoga Road & 145 North Improvements Project. Resolution R26-66 (12-08-26).\r\n6. Award of Bid for the 2026-2027 Saratoga Springs' Irrigation Well 9 at Ring Road Project, to Lang Equipment, LLC. Resolution R26-67 (12-08-26).\r\n7. Change Order #1 with Big-D Construction for the Fire Station #3 Access Road Grading. Resolution R26-68 (12-08-26).\r\n8. Amendment to the Interlocal Cooperation Agreement with Utah County for the Saratoga Road and Pony Express Parkway Widening Project. Resolution R26-69 (12-08-26).\r\n9. Award of Professional Services Agreement to J-U-B Engineers, Inc. for the Fox Hollow Regional Park Master Plan Update. Resolution R26-71 (12-08-26).\r\n10. Award of Professional Services Agreement for the Saratoga Springs Strategic 5-Year Plan Update to Sugarhouse Strategies. Resolution R26-72 (12-08-26).\r\nWORK SESSION - The Council will discuss (without public comment) with no action taken on the following items:\r\n1. Cemetery Policy.\r\n2. Detached Accessory Dwelling Units (DADUs).\r\nCOUNCIL MEMBER COMMENTS - Council members may discuss specific topics or issues they wish to have formally considered for inclusion on a future meeting agenda. No action will be taken.\r\nCLOSED MEETING - Possible motion to enter into closed meeting for the purchase, exchange, or lease of property; pending or reasonably imminent litigation; the character, professional competence, or the physical or mental health of an individual; or the deployment of security personnel, devices, or systems.\r\nADJOURNMENT",
+      "meeting_location": "319 So. Saratoga Road Saratoga Springs, UT 84045 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicolette Fike",
+      "contact_email": "nfike@saratogasprings-ut.gov",
+      "posted_on": "December 03, 2026 03:06 PM",
+      "attachments": [
+        {
+          "file_name": "2026-12-08 cc agenda.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1527153.pdf",
+          "date_added": "2026/12/03 03:12 PM",
+          "file_id": "1527153"
+        },
+        {
+          "file_name": "2026-12-08 cc packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1527155.pdf",
+          "date_added": "2026/12/03 03:12 PM",
+          "file_id": "1527155"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1126285",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126285.html",
@@ -23,11 +55,11 @@
       "posted_on": "November 25, 2026 09:41 AM",
       "attachments": [
         {
-          "file_name": "2026-12-08 CC PH Notice to adopt IFFP IFA Transportation.pdf",
+          "file_name": "2026-12-08 CC PH Notice to adopt IFFP IFA Transportation- UPDATED NOTICE.pdf",
           "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523269.pdf",
-          "date_added": "2026/11/25 09:34 AM",
-          "file_id": "1523269"
+          "url": "https://www.utah.gov/pmn/files/1525305.pdf",
+          "date_added": "2026/12/01 04:46 PM",
+          "file_id": "1525305"
         }
       ],
       "canceled": false
@@ -46,6 +78,49 @@
       "contact_name": "Nicolette Fike",
       "contact_email": "nfike@saratogasprings-ut.gov",
       "posted_on": "November 12, 2026 09:16 AM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1114465",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1114465.html",
+      "title": "City Council Public Hearing - Notice of Intent to Annex Andover Property",
+      "event_date": "November 10, 2026 06:00 PM",
+      "event_date_iso": "2026-11-10T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Hearing"
+      ],
+      "agenda_text": "NOTICE OF PUBLIC HEARING FOR PROPOSED ANNEXATION\r\n\r\nNotice is hereby given that the City Council of the City of Saratoga Springs, Utah, at their meeting of October 6,  has approved Resolution R26-50 (10-06-26), pursuant to Utah Code § 10-2-812, indicating its intent on annexing property owned by the City of Saratoga Springs which constitutes all or part of an unincorporated island or peninsula of Utah County, a county of the second class, contiguous to and/or surrounded by land of the City of Saratoga Springs, Utah, which property is more specifically described as follows:\r\n\r\nPROPERTY DESCRIPTION\r\nA PARCEL OF LAND LYING AND SITUATE IN THE SOUTHWEST QUARTER OF SECTION 19, TOWNSHIP 5 SOUTH, RANGE 1 EAST, SALT LAKE BASE AND MERIDIAN. BASIS OF BEARING FOR SUBJECT PARCEL BEING NORTH 00°10'25' WEST 2651.16 FEET (MEASURED) (COINCIDENT WITH THE WEST LINE OF SAID SOUTHWEST QUARTER OF SECTION 19. SUBJECT PARCEL BEING MORE PARTICULARLY DESCRIBED AS FOLLOWS: COMMENCING AT THE SOUTHWEST CORNER OF SECTION 19, TOWNSHIP 5 SOUTH, RANGE 1 EAST, SALT LAKE BASE AND MERIDIAN, THENCE NORTH 00°10'25' WEST 1022.61 FEET COINCIDENT WITH THE WEST LINE OF THE SOUTHWEST QUARTER OF SAID SECTION 19; THENCE NORTH 89°49'34' EAST 1658.79 FEET; THENCE THE FOLLOWING FIVE (5) COURSES COINCIDENT WITH THE EAST BOUNDARIES OF THE SARATOGA ROAD AND 145 NORTH STREETS DEDICATION PLAT (ENTRY 1919:2020) AND THE PERELLE MEADOWS PHASE 3 SUBDIVISION PLAT (ENTRY 1918:2020): 1) NORTHERLY 28.83 FEET ALONG THE ARC OF A 25.00 FOOT RADIUS CURVE TO THE RIGHT (CENTER BEARS NORTH 23°08'13' EAST) THROUGH A CENTRAL ANGLE OF 66°04'35' TO A POINT OF TANGENCY; 2) NORTH 00°47'12' WEST 200.07 FEET; 3) NORTH 89°46'07' WEST 24.86 FEET; 4) NORTH 00°04'29' WEST 389.35 FEET; AND 5) SOUTH 89°53'04' EAST 3.52 FEET TO A POINT ON A COMMON CORNER OF THE PERELLE MEADOWS PHASE 3 PLAT AND THE EAST LINE OF THE SAID PERELLE MEADOWS ANNEXATION (RECORDED AS ENTRY 11291:2017 MAP # 15767) AND THE TOWN OF SARATOGA SPRINGS INCORPORATION PLAT BOUNDARY (RECORDED AS ENTRY 103823:1997 MAP # 7374) AND THE TRUE POINT OF BEGINNING: THENCE CONTINUING COINCIDENT WITH THE EAST LINE OF SAID PERELLE MEADOWS PHASE 3 PLAT AND THE EAST LINE OF THE SAID PERELLE MEADOWS ANNEXATION NORTH 01°03'23' WEST 24.91 FEET; THENCE SOUTH 89°53'02' EAST 357.75 FEET; THENCE SOUTH 01°07'47' EAST 9.61 FEET; THENCE NORTH 89°14'11' EAST 15.30 FEET; THENCE SOUTH 00°07'14' EAST 15.30 FEET TO A POINT ON THE SAID TOWN OF SARATOGA SPRINGS INCORPORATION BOUNDARY; THENCE SOUTH 89°41'14' WEST 15.30 FEET COINCIDENT WITH SAID TOWN INCORPORATION BOUNDARY; AND CONTINUING COINCIDENT WITH SAID TOWN BOUNDARY NORTH 89°53'04' WEST 358.00 FT MORE OR LESS FEET TO THE POINT OF BEGINNING.\r\n\r\nThe City of Saratoga Springs City Council will hold a public hearing on the proposed annexation on\r\nNovember 10, 2026, at 6:00 p.m. at City Council Chambers, 319 S. Saratoga Road, Saratoga Springs, Utah 84045. \r\n\r\nThe City Council will annex the area unless, at or before the public hearing, written protests to the annexation are filed by the owners of private real property that: (a) is located within the area proposed for annexation; (b) covers a majority of the total private land area within the entire area proposed for annexation; and (c) is equal in value to at least 1/2 the value of all private real property within the entire area proposed for annexation. \r\n\r\nThe annexation petition and plat map are available for inspection and copying at the office of the City Recorder. \r\n\r\nPosted: October 9, 2026.\r\nPublication Method: Class B - UPNW, City Notice Website, Owners, Affected Entity Mailer, Physical Location.\r\n\r\n/s/ Nicolette Fike, City Recorder",
+      "meeting_location": "319 So. Saratoga Road Saratoga Springs, UT 84045 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicolette Fike",
+      "contact_email": "nfike@saratogasprings-ut.gov",
+      "posted_on": "October 09, 2026 03:32 PM",
+      "attachments": [
+        {
+          "file_name": "2026-11-10 CC PH Notice Intent to Annex Andover.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1499723.pdf",
+          "date_added": "2026/10/09 03:29 PM",
+          "file_id": "1499723"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1118523",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1118523.html",
+      "title": "City Council Public Hearing - Budget Amendments FY 2026-2027",
+      "event_date": "November 10, 2026 06:00 PM",
+      "event_date_iso": "2026-11-10T18:00:00",
+      "notice_types": [
+        "Hearing"
+      ],
+      "agenda_text": "Notice of Public Hearing\r\n\r\nNotice is hereby given that the City of Saratoga Springs City Council will conduct a public hearing to receive comments on Budget Amendments for the Fiscal Year 2026-2027 Budget.\r\n\r\nThe public hearing will be held during City Council meeting on Tuesday, November 10, 2026, at 6:00 p.m. held in the City of Saratoga Springs Council Chambers located at 319 South Saratoga Road, Saratoga Springs, Utah. \r\n\r\nQuestions may be directed to the City Finance Dept. 801-766-9793.\r\nPublic Comments may be submitted to comments@saratogasprings-ut.gov",
+      "meeting_location": "319 So. Saratoga Road Saratoga Springs, UT 84045 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicolette Fike",
+      "contact_email": "nfike@saratogasprings-ut.gov",
+      "posted_on": "October 27, 2026 11:01 AM",
       "attachments": [],
       "canceled": false
     },
@@ -77,49 +152,6 @@
           "url": "https://www.utah.gov/pmn/files/1512597.pdf",
           "date_added": "2026/11/06 02:21 PM",
           "file_id": "1512597"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1118523",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1118523.html",
-      "title": "City Council Public Hearing - Budget Amendments FY 2026-2027",
-      "event_date": "November 10, 2026 06:00 PM",
-      "event_date_iso": "2026-11-10T18:00:00",
-      "notice_types": [
-        "Hearing"
-      ],
-      "agenda_text": "Notice of Public Hearing\r\n\r\nNotice is hereby given that the City of Saratoga Springs City Council will conduct a public hearing to receive comments on Budget Amendments for the Fiscal Year 2026-2027 Budget.\r\n\r\nThe public hearing will be held during City Council meeting on Tuesday, November 10, 2026, at 6:00 p.m. held in the City of Saratoga Springs Council Chambers located at 319 South Saratoga Road, Saratoga Springs, Utah. \r\n\r\nQuestions may be directed to the City Finance Dept. 801-766-9793.\r\nPublic Comments may be submitted to comments@saratogasprings-ut.gov",
-      "meeting_location": "319 So. Saratoga Road Saratoga Springs, UT 84045 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicolette Fike",
-      "contact_email": "nfike@saratogasprings-ut.gov",
-      "posted_on": "October 27, 2026 11:01 AM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1114465",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1114465.html",
-      "title": "City Council Public Hearing - Notice of Intent to Annex Andover Property",
-      "event_date": "November 10, 2026 06:00 PM",
-      "event_date_iso": "2026-11-10T18:00:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING FOR PROPOSED ANNEXATION\r\n\r\nNotice is hereby given that the City Council of the City of Saratoga Springs, Utah, at their meeting of October 6,  has approved Resolution R26-50 (10-06-26), pursuant to Utah Code § 10-2-812, indicating its intent on annexing property owned by the City of Saratoga Springs which constitutes all or part of an unincorporated island or peninsula of Utah County, a county of the second class, contiguous to and/or surrounded by land of the City of Saratoga Springs, Utah, which property is more specifically described as follows:\r\n\r\nPROPERTY DESCRIPTION\r\nA PARCEL OF LAND LYING AND SITUATE IN THE SOUTHWEST QUARTER OF SECTION 19, TOWNSHIP 5 SOUTH, RANGE 1 EAST, SALT LAKE BASE AND MERIDIAN. BASIS OF BEARING FOR SUBJECT PARCEL BEING NORTH 00°10'25' WEST 2651.16 FEET (MEASURED) (COINCIDENT WITH THE WEST LINE OF SAID SOUTHWEST QUARTER OF SECTION 19. SUBJECT PARCEL BEING MORE PARTICULARLY DESCRIBED AS FOLLOWS: COMMENCING AT THE SOUTHWEST CORNER OF SECTION 19, TOWNSHIP 5 SOUTH, RANGE 1 EAST, SALT LAKE BASE AND MERIDIAN, THENCE NORTH 00°10'25' WEST 1022.61 FEET COINCIDENT WITH THE WEST LINE OF THE SOUTHWEST QUARTER OF SAID SECTION 19; THENCE NORTH 89°49'34' EAST 1658.79 FEET; THENCE THE FOLLOWING FIVE (5) COURSES COINCIDENT WITH THE EAST BOUNDARIES OF THE SARATOGA ROAD AND 145 NORTH STREETS DEDICATION PLAT (ENTRY 1919:2020) AND THE PERELLE MEADOWS PHASE 3 SUBDIVISION PLAT (ENTRY 1918:2020): 1) NORTHERLY 28.83 FEET ALONG THE ARC OF A 25.00 FOOT RADIUS CURVE TO THE RIGHT (CENTER BEARS NORTH 23°08'13' EAST) THROUGH A CENTRAL ANGLE OF 66°04'35' TO A POINT OF TANGENCY; 2) NORTH 00°47'12' WEST 200.07 FEET; 3) NORTH 89°46'07' WEST 24.86 FEET; 4) NORTH 00°04'29' WEST 389.35 FEET; AND 5) SOUTH 89°53'04' EAST 3.52 FEET TO A POINT ON A COMMON CORNER OF THE PERELLE MEADOWS PHASE 3 PLAT AND THE EAST LINE OF THE SAID PERELLE MEADOWS ANNEXATION (RECORDED AS ENTRY 11291:2017 MAP # 15767) AND THE TOWN OF SARATOGA SPRINGS INCORPORATION PLAT BOUNDARY (RECORDED AS ENTRY 103823:1997 MAP # 7374) AND THE TRUE POINT OF BEGINNING: THENCE CONTINUING COINCIDENT WITH THE EAST LINE OF SAID PERELLE MEADOWS PHASE 3 PLAT AND THE EAST LINE OF THE SAID PERELLE MEADOWS ANNEXATION NORTH 01°03'23' WEST 24.91 FEET; THENCE SOUTH 89°53'02' EAST 357.75 FEET; THENCE SOUTH 01°07'47' EAST 9.61 FEET; THENCE NORTH 89°14'11' EAST 15.30 FEET; THENCE SOUTH 00°07'14' EAST 15.30 FEET TO A POINT ON THE SAID TOWN OF SARATOGA SPRINGS INCORPORATION BOUNDARY; THENCE SOUTH 89°41'14' WEST 15.30 FEET COINCIDENT WITH SAID TOWN INCORPORATION BOUNDARY; AND CONTINUING COINCIDENT WITH SAID TOWN BOUNDARY NORTH 89°53'04' WEST 358.00 FT MORE OR LESS FEET TO THE POINT OF BEGINNING.\r\n\r\nThe City of Saratoga Springs City Council will hold a public hearing on the proposed annexation on\r\nNovember 10, 2026, at 6:00 p.m. at City Council Chambers, 319 S. Saratoga Road, Saratoga Springs, Utah 84045. \r\n\r\nThe City Council will annex the area unless, at or before the public hearing, written protests to the annexation are filed by the owners of private real property that: (a) is located within the area proposed for annexation; (b) covers a majority of the total private land area within the entire area proposed for annexation; and (c) is equal in value to at least 1/2 the value of all private real property within the entire area proposed for annexation. \r\n\r\nThe annexation petition and plat map are available for inspection and copying at the office of the City Recorder. \r\n\r\nPosted: October 9, 2026.\r\nPublication Method: Class B - UPNW, City Notice Website, Owners, Affected Entity Mailer, Physical Location.\r\n\r\n/s/ Nicolette Fike, City Recorder",
-      "meeting_location": "319 So. Saratoga Road Saratoga Springs, UT 84045 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicolette Fike",
-      "contact_email": "nfike@saratogasprings-ut.gov",
-      "posted_on": "October 09, 2026 03:32 PM",
-      "attachments": [
-        {
-          "file_name": "2026-11-10 CC PH Notice Intent to Annex Andover.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1499723.pdf",
-          "date_added": "2026/10/09 03:29 PM",
-          "file_id": "1499723"
         }
       ],
       "canceled": false
@@ -191,52 +223,27 @@
       "canceled": false
     },
     {
-      "notice_id": "1110373",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1110373.html",
-      "title": "City Council Public Hearing - Notice of Vacating Easements",
+      "notice_id": "1111017",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1111017.html",
+      "title": "Notice of Intent to Amend Impact Fee Facilities Plan & Analysis",
       "event_date": "October 6, 2026 06:00 PM",
       "event_date_iso": "2026-10-06T18:00:00",
       "notice_types": [
         "Notice",
         "Hearing"
       ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nThe City of Saratoga Springs, Utah proposes to vacate easements and rights-of-way. The City Council will hold a public hearing on October 6th, 2026, at 6:00 p.m. at 319 S. Saratoga Rd., Saratoga Springs UT, to discuss the proposed the right-of-way, and easement vacations.\r\n\r\n1.\tVacation of Sewer Easement S-1, Ut. County Document Recording Entry No. 2013-59717, The easement is no longer needed for sewer infrastructure.\r\n\r\n2.\tVacation of Storm Drain Easement SD-11, Ut. County Document Recording Entry No.2013-59717, To remove the City as grantee and grant a new easement to the HOA for ongoing access and maintenance of the SD-11 storm drain pond.\r\n\r\n3.\tVacation of 2013 SD-9 Storm Drain Easement, Ut. County Document Recording Entry No. 2013-59717, The easement is no longer needed.\r\n\r\n4.\tVacation of 2014 SD-9 Storm Drain Easement, Ut. County Document Recording Entry No. 46496:2014, To remove the City as grantee and grant a new easement to the HOA for legal access and long-term maintenance of the SD-9 storm drain pond.\r\n\r\n5.\tVacation of Stub Road Right-of-Way on Swainson Avenue, The stub road is no longer needed for access. \r\n6.\tModification of Public Utility Easement (PUE) - Swainson Avenue, Ut. County Document Recording Entry No. 46495:2014, With the vacation of the stub road ROW, this jog is no longer necessary.\r\nPublic Hearing Comments may be submitted to comments@saratogaspringscity.com.  \r\nComments & Questions may be directed to the Planning dept. 801-766-9793 x155.",
+      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the City of Saratoga Springs City Council will conduct a public hearing to consider public input regarding the adoption of an amended Impact Fee Facilities Plans Impact Fee Analyses, and Amended Impact Fees for Storm Drainage.\r\n\r\nThe hearing will be conducted during the regular City Council meeting beginning at 6:00 p.m. on Tuesday, October 6, 2025, at the City Offices located at 319 S. Saratoga Road, Saratoga Springs, Utah 84045. Following the public hearing, the City Council will vote on whether to approve the items. \r\n\r\nThe Impact Fees Facilities Plan, executive summary of the Impact Facilities Plan and Impact Fee Analysis, executive summaries of the Impact Fee Analysis, and a draft of the proposed enactment/ordinance wherein the amended impact fees are enacted are available at the Saratoga Springs Public Library building at 1307 N Commerce Dr. Suite 100, on the City's website at www.saratogasprings-ut.gov and upon request. \r\n\r\nQuestions may be directed to the Engineering dept. 801-766-9793.  \r\nPublic Comments may also be submitted to comments@saratogasprings-ut.gov",
       "meeting_location": "319 So. Saratoga Road Saratoga Springs, UT 84045 Show in Apple Maps Show in Google Maps",
       "contact_name": "Nicolette Fike",
       "contact_email": "nfike@saratogasprings-ut.gov",
-      "posted_on": "September 22, 2026 09:19 AM",
+      "posted_on": "September 24, 2026 01:42 PM",
       "attachments": [
         {
-          "file_name": "2026-10-06 CC PH Notice Fox Hollow Easement Vacation.pdf",
+          "file_name": "2026-10-06 CC PH Notice to adopt IFFP IFA Storm Drain FULL.pdf",
           "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1491679.pdf",
-          "date_added": "2026/09/22 09:19 AM",
-          "file_id": "1491679"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1109271",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1109271.html",
-      "title": "Public Hearing for City Council",
-      "event_date": "October 6, 2026 06:00 PM",
-      "event_date_iso": "2026-10-06T18:00:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that The City of Saratoga Springs, Utah City Council will hold a Public Hearing for an Amendment to the City's Annexation Policy Plan and Expansion Area Map.\r\n\r\nThe public hearing will be held on Tuesday, October 6, 2026 at 6:00 p.m. in the Saratoga Springs City Offices, City Council Chambers, 319 S. Saratoga Road, Saratoga Springs, Utah 84045.\r\n\r\nQuestions or Comments regarding this proposed amendment may be directed to the Planning Dept. 801-766-9793.\r\n\r\nPosted: September 16, 2026.",
-      "meeting_location": "319 South Saratoga Road Saratoga Springs, UT, UT 84045 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicolette Fike",
-      "contact_email": "nfike@saratogasprings-ut.gov",
-      "posted_on": "September 16, 2026 01:24 PM",
-      "attachments": [
-        {
-          "file_name": "2026-10-06 CC PH Notice Policy Plan Update - legal descrip and map.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1489369.pdf",
-          "date_added": "2026/09/16 01:24 PM",
-          "file_id": "1489369"
+          "url": "https://www.utah.gov/pmn/files/1493129.pdf",
+          "date_added": "2026/09/24 01:41 PM",
+          "file_id": "1493129"
         }
       ],
       "canceled": false

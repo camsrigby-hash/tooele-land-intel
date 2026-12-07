@@ -4,8 +4,34 @@
   "public_body": "Planning Commission",
   "body_id": "531",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/531.html",
-  "scraped_at": "2026-11-30T20:55:03.913288+00:00",
+  "scraped_at": "2026-12-07T21:30:48.203509+00:00",
   "notices": [
+    {
+      "notice_id": "1127469",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html",
+      "title": "Planning Commission Meeting",
+      "event_date": "December 2, 2026 07:00 PM",
+      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "NOTICE OF A REGULAR\r\nPLANNING COMMISSION MEETING\r\nDecember 2, 2026, at 7:00 PM\r\n\t________________\t\r\nPUBLIC NOTICE is hereby given that the Vineyard Planning Commission will hold a regularly scheduled Planning Commission meeting on Wednesday, December 2, 2026, at 7:00 PM, in the City Council Chambers at City Hall, 125 South Main Street, Vineyard, UT. This meeting can also be viewed on our live stream page.\r\n\r\n\r\n1.\tCALL TO ORDER\r\n\r\n2.\tPUBLIC COMMENTS PC\r\n \tTime dedicated for public comment. Comments will be limited to three (3) minutes. No actions may be taken by the Planning Commission due to the need for proper public noticing. Public comments can be submitted ahead of time to planning@vineyardutah.gov.\r\n\r\n3.\tCONSENT ITEMS\r\n \t3.1.\tApproval of 11/10/2026 Meeting Minutes \t \t\r\n\r\n4.\tBUSINESS ITEMS\r\n \t4.2.\tConditional Use Permit - Sunlight Bilingual Preschool \t \t\r\n\r\n \t4.3.\tPLAN26-0016 Public Works Expansion - Site Plan Amendment \t \t\r\n\r\n \t4.4.\tSB 284 General Provisions \r\n\r\n5.\tWORK SESSION\r\n        5.5. Discuss parking and loading requirements for different uses throughout the city.\r\n\r\n6.\tADJOURNMENT",
+      "meeting_location": "City Council Chambers 125 South Main Street Vineyard, UT 84059 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Robin Bond",
+      "contact_email": "robinr@vineyardutah.gov",
+      "posted_on": "December 01, 2026 06:35 PM",
+      "attachments": [
+        {
+          "file_name": "12022026 Planning Commission Packet FIN.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1525549.pdf",
+          "date_added": "2026/12/02 08:46 AM",
+          "file_id": "1525549"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1119349",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1119349.html",
@@ -181,23 +207,6 @@
           "file_id": "1449591"
         }
       ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1085007",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1085007.html",
-      "title": "Planning Commission Cancellation Notice",
-      "event_date": "June 3, 2026 07:00 PM",
-      "event_date_iso": "2026-06-03T19:00:00",
-      "notice_types": [
-        "Bond"
-      ],
-      "agenda_text": "CANCELATION OF REGULAR MEETING\r\nOF THE VINEYARD PLANNING COMMISSION,\r\nWednesday, June 3, 2026, 7:00 p.m.\r\nCANCELATION NOTICE\r\n\r\nPUBLIC NOTICE is hereby given that the Vineyard City Planning Commission's regularly scheduled meeting for June 3, 2026, has been canceled. \r\n \r\nThe foregoing CANCELATION notice was posted on the Utah Public Notice Website and Vineyard Website, posted at the Vineyard City Offices and City Hall, and delivered electronically to city staff and each member of the Planning Commission.\r\n\r\n\r\nCANCELLATION NOTICING COMPLETED ON: June 1, 2026\r\n\r\nNOTICED BY:   /s/ Rachel Stevens\r\n                          Rachel Stevens, Planner",
-      "meeting_location": "125 S Main Street Vineyard , UT 89129 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Robin Bond",
-      "contact_email": "robinr@vineyardutah.gov",
-      "posted_on": "June 01, 2026 08:19 AM",
-      "attachments": [],
       "canceled": false
     }
   ]

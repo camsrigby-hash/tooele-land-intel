@@ -4,8 +4,42 @@
   "public_body": "Planning Commission",
   "body_id": "2651",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/2651.html",
-  "scraped_at": "2026-11-30T20:52:03.875587+00:00",
+  "scraped_at": "2026-12-07T21:27:46.252934+00:00",
   "notices": [
+    {
+      "notice_id": "1127047",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127047.html",
+      "title": "Lehi City Planning Commission Agenda",
+      "event_date": "December 10, 2026 07:00 PM",
+      "event_date_iso": "2026-12-10T19:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "On December 10, 2026, at 7:00 p.m. in the Lehi Civic Center Council Chambers located at 131 North 100 East, the Lehi City Planning Commission will hold a public hearing to receive public comment on the following items:\r\n  \r\nPublic hearing and consideration of Grow Development's request for approval of the Morgan Lane Preliminary Subdivision, a 4-lot residential development located at 105 S 1100 W. \r\n \r\nPublic hearing and recommendation of DR Horton's request for review of the Inverness Plat E grading permit including approximately 37 acres located at approximately Center Street and Traverse Terrace Drive. \r\n \r\nPublic hearing and consideration of Kimley-Horn's request for approval of a conditional use permit for a drive-thru for the Lehi Chase Bank, located at 3850 West Hardman Way. \r\n \r\nPublic hearing and recommendation Vaughn and Vicki Adams request for review of the Adams Zone Change on 1.099 acres located 455 North 900 East from RA-1 to R-1-Flex. \r\n \r\nPublic hearing and consideration of Milton and Alayna Finau's request for approval of Finau Plat A combing lots 62 and 63 of Vista Ridge Phase 2 located at 184 West Crest Ridge.\r\n \r\nPublic hearing and consideration of Albion Development's request for approval of a glass requirement exception for the Grow Industrial Site Plan located at 4218 W 1700 N. \r\n \r\nPublic hearing and consideration of Jim and Teresa Strickland's request for conditional use approval of a flag lot located at 1918 North 600 West in the RA-1 zone. \r\n \r\nPublic hearing and recommendation of Lehi City's request for review of a shared-use path replacing 3950 North and in lieu of the road connection to still meet connectivity requirements. \r\n \r\nPublic hearing and recommendation of Lehi's City's request for review of Chapter 37 Development Code amendment adding Electric Vehicle Charging Station Standards.\r\n \r\nPublic hearing and consideration of EA Architecture's request for approval of a glass requirement exception for the Holbrook Farms 5 Church located at 3708 West 2600 North.",
+      "meeting_location": "131 N 100 E LEHI, UT 84043 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Teisha Wilson",
+      "contact_email": "twilson@lehi-ut.gov",
+      "posted_on": "November 30, 2026 04:09 PM",
+      "attachments": [],
+      "canceled": false
+    },
+    {
+      "notice_id": "1129235",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1129235.html",
+      "title": "Lehi City Planning Commission Meeting Agenda",
+      "event_date": "December 10, 2026 07:00 PM",
+      "event_date_iso": "2026-12-10T19:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "Lehi Planning Commission Meeting\r\nAgenda\r\nDecember 10, 2026\r\n7:00 PM - Lehi City Council Chambers, (131 N. 100 E., Lehi, UT 84043)\r\n1. Call to Order\r\n2. Consent Agenda\r\n3. Regular Agenda\r\n3.1. Public hearing and recommendation of Drew Armstrong's request for review a Development\r\nCode Amendment to Section 26.111 the ADU Restricted Areas Map taking Hidden Canyon\r\nout of the restricted area.\r\nHidden Canyon 1.pdf\r\n3.2. Public hearing and consideration of Long Bridge Development's request for approval of\r\nPilgrim's Landing Plat 8, a plat amendment combining lots 2 and 4 of Pilgrim's Landing Plat\r\n6, located at approximately 4275 N Thanksgiving Way.\r\nPilgrims Landing 1.pdf\r\nPilgrims Landing 2.pdf\r\n3.3. Public hearing and consideration of Kevin Anderson's request for approval of a conditional\r\nuse permit for Shelfology to allow the proposed Warehousing & Fabrication use in the Heavy\r\nCommercial zone located at 305 S 850 E Suite 105A.\r\nShelfology 1.pdf\r\nShelfology 2.pdf\r\n3.4. Consideration of the Gardner Group's request for approval of the View 21 Site Plan\r\nRevision, requesting a minimum parking reduction of 5%, from 127 stalls to 121 stalls.\r\nView 21 1.pdf\r\nView 21 2.pdf\r\n3.5. Public hearing and consideration of Lawrence Snow's request for approval of the Duck\r\nInvestments- State Street Development Site Plan, requesting exceptions for trees, parking\r\nrequirements, and architectural requirements.\r\nDuck Investments 1.pdf\r\nDuck Investments 2.pdf\r\n3.6. Public hearing and recommendation of Lehi City's request for review of a Development\r\nCode amendment to Chapter 5 Zoning Districts and Table 05-040-A, cleaning up text and\r\nclarifying requirements for density bonus in lieu of reimbursement concept plans.\r\nChapter 5 Dev Code 1.pdf\r\n4. City Business\r\n5. Adjournment",
+      "meeting_location": "131 N 100 E LEHI, UT 84043 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Teisha Wilson",
+      "contact_email": "twilson@lehi-ut.gov",
+      "posted_on": "December 07, 2026 12:57 PM",
+      "attachments": [],
+      "canceled": false
+    },
     {
       "notice_id": "1115147",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1115147.html",
@@ -146,40 +180,6 @@
       "contact_name": "Teisha Wilson",
       "contact_email": "twilson@lehi-ut.gov",
       "posted_on": "July 08, 2026 10:02 AM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1084221",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1084221.html",
-      "title": "Public Hearings Notice",
-      "event_date": "June 11, 2026 07:00 PM",
-      "event_date_iso": "2026-06-11T19:00:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "LEHI CITY PLANNING COMMISSION NOTICE OF PUBLIC HEARING\r\n\r\n\r\nOn May 28, 2026, at 7:00 p.m. in the Lehi Civic Center Council Chambers located at 131 North 100 East, the Lehi City Planning Commission will hold a public hearing to receive public comment on the following items:\r\n\r\nPublic hearing and recommendation of TN Contracting LLC's request for review of the Prestwich Zone Change on 1.09-acres located at 2004 North 900 West changing the zoning from RA-1to R-2.   \r\n\r\nPublic hearing and consideration of Trademark Visual's request for conditional use approval of two pylon signs for The Collective commercial development located at 1050 West Sunrise Way and requesting an exception for greater height and sign area. \r\n\r\nPublic hearing and consideration of Grow Development's request for approval of the Cortese Preliminary Subdivision, an 8-lot residential development located at 1450 West 1220 North in the R-1-22 zone. \r\n\r\nPublic hearing and recommendation of Deborah Walker's request for review of the Walker Zone Change on 2.58-acres located at 915 West State Street, changing the zoning from R-1-8 to C-H (Heavy Commercial).   \r\n\r\nPublic hearing and recommendation of Lehi City's request for review of a Development Code Amendment to both Table 05.030-B and Section 12.130, updating the regulations for Automobile Sales businesses. \r\n\r\nPublic hearing and recommendation of Lehi City's request for review of a Development Code Amendment to Chapter 12, Chapter 39, Table 05.030A, and Table 05.030B adding a Neighborhood Exchange Structure Use.",
-      "meeting_location": "131 N 100 E Lehi, UT 84043 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Teisha Wilson",
-      "contact_email": "twilson@lehi-ut.gov",
-      "posted_on": "May 28, 2026 12:16 PM",
-      "attachments": [],
-      "canceled": false
-    },
-    {
-      "notice_id": "1087839",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1087839.html",
-      "title": "Planning Commission Agenda",
-      "event_date": "June 11, 2026 07:00 PM",
-      "event_date_iso": "2026-06-11T19:00:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "Lehi Planning Commission Meeting\r\n\r\nAgenda\r\n\r\nJune 11, 2026\r\n\r\n7:00 PM - Lehi City Council Chambers, (131 N. 100 E., Lehi, UT 84043)\r\n\r\n1.\tCall to Order\r\n\r\n2.\tConsent Agenda\r\n\r\n2.1. Approval of the minutes from the May 7, 2026 meeting\r\n\r\n2.2. Approval of the minutes from the May 14, 2026 meeting\r\n\r\n2.3. Approval of the minutes from the May 28, 2026 meeting\r\n\r\n3.\tRegular Agenda\r\n\r\n3.1. Public hearing and recommendation of TN Contracting LLC's request for review of the Prestwich Zone Change on 1.09-acres located at 2004 North 900 West changing the zoning from RA-1to R-2.\r\n\r\n\r\n3.2. Public hearing and consideration of Trademark Visual's request for conditional use approval of two pylon signs for The Collective commercial development located at 1050 West Sunrise Way and requesting an exception for greater height and sign area.\r\n\r\n\r\n3.3. Public hearing and consideration of Grow Development's request for approval of the Cortese\r\nPreliminary Subdivision, an 8-lot residential development located at 1450 West 1220 North in the R-1-22 zone.\r\n\r\n\r\n3.4. Public hearing and recommendation of Deborah Walker's request for review of the Walker Zone Change on 2.58-acres located at 915 West State Street, changing the zoning from R-1-8 to C-H (Heavy Commercial).\r\n\r\n\r\n3.5. Public hearing and consideration of Thanksgiving Point's request for approval of the Thanksgiving Point Science Center site plan located at 2356 West Wheatley Lane, requesting exceptions to the EIFS, glass, and setback requirements.\r\n\r\n\r\n3.6. Public hearing and recommendation of Lehi City's request for review of a Development Code Amendment to both Table 05.030-B and Section 12.130, updating the regulations for Automobile Sales businesses.\r\n\r\n3.7. Public hearing and recommendation of Lehi City's request for review of a Development Code Amendment to Chapter 12, Chapter 39, Table 05.030A, and Table 05.030B adding a Neighborhood Exchange Structure Use.\r\n\r\n\r\n4.\tCity Business\r\n\r\n5.\tAdjournment\r\n\r\n\r\n\r\nPublic is invited to attend all open meetings\r\n\r\n\r\nIn compliance with the Americans with Disabilities Act, the City of Lehi will make reasonable accommodations to participate in the meeting. Requests for assistance can be made by contacting the City Recorder at 385-201-2269 This Agenda has been posted in accordance with Utah Code §§ 63G-30-102 Agendas may be amended up to 24 hours prior to a meeting\r\n\r\nA Closed Meeting may be called to order pursuant to Utah Code §§ 52-4-204 & 52-4-205\r\n\r\n\r\nThe order of agenda items may change to accommodate the needs of the legislative body, staff, or the public Electronic participation may be permitted for one or more members of the legislative body and staff",
-      "meeting_location": "131 N 100 E Lehi, UT 84043 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Teisha Wilson",
-      "contact_email": "twilson@lehi-ut.gov",
-      "posted_on": "June 10, 2026 10:08 AM",
       "attachments": [],
       "canceled": false
     }

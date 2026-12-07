@@ -4,8 +4,34 @@
   "public_body": "City Council",
   "body_id": "530",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/530.html",
-  "scraped_at": "2026-11-30T20:54:55.328278+00:00",
+  "scraped_at": "2026-12-07T21:30:39.481570+00:00",
   "notices": [
+    {
+      "notice_id": "1129275",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1129275.html",
+      "title": "City Council Meeting",
+      "event_date": "December 8, 2026 06:00 PM",
+      "event_date_iso": "2026-12-08T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "NOTICE OF A REGULAR CITY COUNCIL MEETING\r\nDecember 8, 2026, at 6:00 PM\r\n\r\n\r\nPUBLIC NOTICE is hereby given that the Vineyard City Council will hold a regularly scheduled City Council meeting on Tuesday, December 8, 2026, at 6:00 PM, in the City Council Chambers at City Hall, 125 South Main Street, Vineyard, UT. This meeting can also be viewed on our live stream page.\r\nAGENDA\r\n\r\n1.\tCALL TO ORDER\r\n\r\n2.\tINVOCATION AND PLEDGE OF ALLEGIANCE (BY INVITATION)\r\n\r\n3.\tPUBLIC HEARING\r\n        3.1.\tPublic Hearing for Amending the 2026-2027 FY Budget for Executive Salaries (Evan Smith)\r\n        3.2.\tPublic Hearing for Municipal Code Amendments for the Vineyard Library Code (Brian Vawdrey)\r\n        3.3.\tPublic Hearing for Amending the Consolidated Fee Schedule for Utilities, Red Curb Request Applications, and Library Fees (Evan Smith, Naseem Ghandour, and Brian Vawdrey)\r\n\r\n4.\tWORK SESSION\r\n        4.1  Discussion about Lakeside Park (Council Member Holdaway - 5 mins)\r\n        4.2. Parking Requirements for Entertainment Venues (Paul Douglass - 5 mins) Discussion of potential amendments to Chapter 15.38 of the Vineyard Zoning Code regarding parking requirements for indoor and outdoor places of public assembly.\r\n        4.3. Vineyard CARES (Communities That Care) Presentation (David Pearce - 5 mins)\r\n\r\n5.\tPUBLIC COMMENTS (3 MINUTES PER PERSON)\r\n'Public Comments' is defined as time set aside for citizens to express their views. Public comments can be submitted ahead of time to robinr@vineyardutah.gov.\r\n\r\n6.\tBUSINESS ITEMS\r\n        6.1.\tApprove ORD 2026-17 Amending the 2026-2027 FY Budget / Amendment #2 Including Executive Officer Salaries\r\n        6.2.\tApprove ORD 2026-16 Library Code Update\r\nApprove ORD 2026-16 Library Code Update\r\n        6.3.\tAccept Agreement No. 2026-01 Christmas Village\r\n\r\n7.\tCONSENT ITEMS\r\n        7.1.\tApproval of the November 10, 2026, City Council Meeting Minutes\r\n        7.2.\tApproval of the November 17, 2026, Joint City Council Meeting Minutes\r\n        7.3.\tAppoint Two New Library Board Members (Andrew Proctor & Naomi Jenkins)\r\nAppoint Two New Library Board Members (Andrew Proctor & Naomi Jenkins)\r\n        7.4.\tAppoint Five Commission Members to the Pedestrian Safety Commission (Heather Andrews, Barbara Porter, Chris Fox, Savannah Westover, and Jamie Sarmiento) and Two Alternates (Catherine Eslinger and Kristal Price).\r\n\r\n8.\tCOMMUNICATION ITEMS (5 mins)\r\n\r\n9.\tADJOURNMENT",
+      "meeting_location": "City Council Chambers 125 South Main Street Vineyard, UT 84059 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Robin Bond",
+      "contact_email": "robinr@vineyardutah.gov",
+      "posted_on": "December 07, 2026 02:14 PM",
+      "attachments": [
+        {
+          "file_name": "12.08.26 CC Packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1528735.pdf",
+          "date_added": "2026/12/07 02:14 PM",
+          "file_id": "1528735"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1122957",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1122957.html",
@@ -240,32 +266,6 @@
           "url": "https://www.utah.gov/pmn/files/1479335.pdf",
           "date_added": "2026/08/25 08:14 AM",
           "file_id": "1479335"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1102489",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1102489.html",
-      "title": "City Council Work Meeting",
-      "event_date": "August 18, 2026 04:00 PM",
-      "event_date_iso": "2026-08-18T16:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "NOTICE OF A REGULAR CITY COUNCIL MEETING\r\nAugust 18, 2026, at 4:00 PM\r\n\r\n\r\nPUBLIC NOTICE is hereby given that the Vineyard City Council will hold a regularly scheduled City Council meeting on Tuesday, August 18, 2026, at 4:00 PM, in the City Council Chambers at City Hall, 125 South Main Street, Vineyard, UT. This meeting can also be viewed on our live stream page.\r\nAGENDA\r\n\r\n1.\tCALL TO ORDER\r\n\r\n2.\tINVOCATION AND PLEDGE OF ALLEGIANCE (BY INVITATION)\r\n\r\n3.\tWORK SESSION\r\n        3.1.\tDiscuss 400 South Road Design Proposals\r\n        3.2.\tDiscuss ALPR Cameras (Automatic License Plate Reading)\r\n        3.3.\tDiscuss Vineyard City Fiscal Year 2026-2027 Budget\r\n\r\n4.\tPUBLIC COMMENTS (3 MINUTES)\r\n'Public Comments' is defined as time set aside for citizens to express their views. Public comments can be submitted ahead of time to robinr@vineyardutah.gov.\r\n\r\n5.\tADJOURNMENT",
-      "meeting_location": "125 South Main Street Vineyard, UT 84059 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Robin Bond",
-      "contact_email": "robinr@vineyardutah.gov",
-      "posted_on": "August 17, 2026 01:41 PM",
-      "attachments": [
-        {
-          "file_name": "8.18.26 CC Minutes - APPROVED W SIG.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1480091.pdf",
-          "date_added": "2026/08/26 01:23 PM",
-          "file_id": "1480091"
         }
       ],
       "canceled": false

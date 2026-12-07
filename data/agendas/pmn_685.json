@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "685",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/685.html",
-  "scraped_at": "2026-11-30T20:51:27.326318+00:00",
+  "scraped_at": "2026-12-07T21:27:09.284604+00:00",
   "notices": [
     {
       "notice_id": "1126523",
@@ -23,6 +23,13 @@
       "posted_on": "November 25, 2026 02:06 PM",
       "attachments": [
         {
+          "file_name": "12.02.2026_CCAudio.mp3",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1527411.mp3",
+          "date_added": "2026/12/04 08:13 AM",
+          "file_id": "1527411"
+        },
+        {
           "file_name": "12.02.2026_CCAgenda.pdf",
           "category": "Public Information Handout",
           "url": "https://www.utah.gov/pmn/files/1523631.pdf",
@@ -35,6 +42,13 @@
           "url": "https://www.utah.gov/pmn/files/1523633.pdf",
           "date_added": "2026/11/25 02:06 PM",
           "file_id": "1523633"
+        },
+        {
+          "file_name": "12.02.2026_Public Materials Distributed-Presented at CC Meeting.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1527451.pdf",
+          "date_added": "2026/12/04 09:12 AM",
+          "file_id": "1527451"
         }
       ],
       "canceled": false
@@ -65,6 +79,32 @@
       "canceled": false
     },
     {
+      "notice_id": "1127411",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127411.html",
+      "title": "Public Notice of City Council Vacancy",
+      "event_date": "December 1, 2026 04:30 PM",
+      "event_date_iso": "2026-12-01T16:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "TOOELE CITY\r\n2026 CITY COUNCIL MIDTERM VACANCY\r\nPUBLIC NOTICE\r\n\r\nNOTICE IS HEREBY GIVEN that Tooele City Councilmember Justin Brady has submitted a letter of resignation, with an effective date of December 31, 2026.  This notice is provided to inform the public of the upcoming vacancy and the process for filling the vacant City Council seat.\r\n\r\nIn accordance with Utah Code § 20A-1-510, the Tooele City Council will appoint a qualified individual to serve an interim term ending December 31, 2027.  Councilmember Justin Brady has reserved his statutory right to participate in the interview and appointment process, including voting on the appointment, pursuant to Utah Code § 20A-1-510(9)(a).\r\n\r\nAPPLICATION REQUIREMENTS\r\n\r\nIndividuals interested in being considered for appointment must submit the following documents in person to the Tooele City Recorder's Office, 90 North Main Street, Tooele, Utah, no later than 5:00 p.m. on Friday, December 11, 2026:\r\n\r\n-\t2026 Declaration of Candidacy - Midterm Vacancy\r\n-\tLetter of Interest and Resume\r\n-\tConflict of Interest Disclosure Form\r\n-\tCampaign Finance Disclosure Report\r\n\r\nApplicant materials and more information are available on the City's website tooelecity.gov/elections.  Applicant materials may be submitted Monday through Friday, between 8:00 a.m. and 5:00 p.m.\r\n\r\nPUBLIC MEETING AND INTERVIEWS\r\n\r\nAll qualified applicants will be interviewed during an open public meeting of the Tooele City Council. The Council will also conduct the appointment process and vote to fill the vacancy during this meeting.\r\n\r\nWednesday, December 16, 2026\r\n5:30 p.m.\r\nTooele City Hall - Council Chambers, 90 North Main Street, Tooele, Utah 84074\r\n\r\nApplicant information will be made available to the public as submitted.  Additional information and application materials are available at tooelecity.gov/elections.\r\n\r\nThe complete public notice is posted on the Utah Public Notice Website (www.utah.gov/pmn), the Tooele City website (www.tooelecity.gov), and at Tooele City Hall.  For a copy of this notice or additional information, please contact Shilo Baker, Tooele City Recorder, at (435) 843-2111 or shilob@tooelecity.gov.\r\n\r\nPursuant to the Americans with Disabilities Act, individuals needing special accommodations for this meeting should notify Shilo Baker, Tooele City Recorder, at (435) 843-2111 or shilob@tooelecity.gov, prior to the meeting.",
+      "meeting_location": "90 North Main Street Tooele, UT 84074 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Clarissa Pankratz",
+      "contact_email": "clarissap@tooelecity.gov",
+      "posted_on": "December 01, 2026 04:32 PM",
+      "attachments": [
+        {
+          "file_name": "Public Notice 2026 Midterm Vacancy.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1525291.pdf",
+          "date_added": "2026/12/01 04:32 PM",
+          "file_id": "1525291"
+        }
+      ],
+      "canceled": false
+    },
+    {
       "notice_id": "1123362",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1123362.html",
       "title": "Tooele City Council Business Meeting",
@@ -87,6 +127,13 @@
           "url": "https://www.utah.gov/pmn/files/1520177.mp3",
           "date_added": "2026/11/19 12:15 PM",
           "file_id": "1520177"
+        },
+        {
+          "file_name": "11.18.2026_CCMinutes.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1527427.pdf",
+          "date_added": "2026/12/04 08:29 AM",
+          "file_id": "1527427"
         },
         {
           "file_name": "11.18.2026_CCAgenda.pdf",
@@ -134,6 +181,13 @@
           "url": "https://www.utah.gov/pmn/files/1520183.mp3",
           "date_added": "2026/11/19 12:17 PM",
           "file_id": "1520183"
+        },
+        {
+          "file_name": "11.18.2026_WKMinutes.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1527425.pdf",
+          "date_added": "2026/12/04 08:26 AM",
+          "file_id": "1527425"
         },
         {
           "file_name": "11.18.2026_WKAgenda.pdf",
@@ -348,60 +402,6 @@
           "url": "https://www.utah.gov/pmn/files/1494457.pdf",
           "date_added": "2026/09/29 03:32 PM",
           "file_id": "1494457"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1112603",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1112603.html",
-      "title": "Tooele City Council Work Meeting",
-      "event_date": "October 7, 2026 05:30 PM",
-      "event_date_iso": "2026-10-07T17:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "PUBLIC NOTICE\r\n\r\nNotice is hereby given that the Tooele City Council will meet in a Work Meeting on Wednesday, October 7, 2026 at 5:30 p.m.  The meeting will be held in the Tooele City Hall Council Chambers, located at 90 North Main Street, Tooele, Utah. The complete public notice is posted on the Utah Public Notice Website www.utah.gov, the Tooele City Website www.tooelecity.gov, and at Tooele City Hall. To request a copy of the public notice or for additional inquiries please contact Shilo Baker, City Recorder at (435) 843-2111 or shilob@tooelecity.gov. \r\n\r\nTooele City public meetings may be recorded and transcribed for documentation and quality assurance purposes.  By attending this meeting, you consent to being recorded.  If you do not consent, we encourage you to join the City Council meeting electronically by visiting the Tooele City YouTube Channel, at https://www.youtube.com/@tooelecity or by going to YouTube.com and searching 'Tooele City Channel'.\r\n\r\nAGENDA\r\n1.\tOpen City Council Meeting\r\n\r\n2.\tRoll Call\r\n\r\n3.\tMayor's Report\r\n\r\n4.\tCouncil Members' Report \r\n\r\n5.\tDiscussion Items\r\na.\tSeptic Systems - Sewer Connection Enforcement and Fee Schedules\r\nPresented by Matt Johnson, City Attorney\r\nb.\tParks Department Purchase Discussion - Articulating Lift\t\r\nPresented by Darwin Cook\r\n\r\n6.\tClosed Meeting\r\n~ Litigation, Property Acquisition, and/or Personnel\r\n\r\n7.\tAdjourn\r\n\r\n\t\t\t\t\t\r\nShilo Baker, Tooele City Recorder\r\n\r\nPursuant to the Americans with Disabilities Act, individuals needing special accommodations should notify Shilo Baker, Tooele City Recorder, at (435) 843-2111 or shilob@tooelecity.gov, prior to the meeting.",
-      "meeting_location": "90 North Main Street Tooele, UT 84074 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Clarissa Pankratz",
-      "contact_email": "clarissap@tooelecity.gov",
-      "posted_on": "October 02, 2026 05:06 PM",
-      "attachments": [
-        {
-          "file_name": "10.07.2026_WKAudio.mp3",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1498591.mp3",
-          "date_added": "2026/10/08 10:54 AM",
-          "file_id": "1498591"
-        },
-        {
-          "file_name": "10.07.2026_WKMinutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1511447.pdf",
-          "date_added": "2026/11/05 09:35 AM",
-          "file_id": "1511447"
-        },
-        {
-          "file_name": "10.07.2026_WKAgenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1496253.pdf",
-          "date_added": "2026/10/02 05:06 PM",
-          "file_id": "1496253"
-        },
-        {
-          "file_name": "10.07.2026_WKPacket.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1496255.pdf",
-          "date_added": "2026/10/02 05:06 PM",
-          "file_id": "1496255"
-        },
-        {
-          "file_name": "10.07.2026_Public Materials Distributed-Presented at WK Meeting.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1498597.pdf",
-          "date_added": "2026/10/08 11:06 AM",
-          "file_id": "1498597"
         }
       ],
       "canceled": false

@@ -4,7 +4,7 @@
   "public_body": "Planning Commission",
   "body_id": "536",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/536.html",
-  "scraped_at": "2026-11-30T20:52:52.596119+00:00",
+  "scraped_at": "2026-12-07T21:28:35.664925+00:00",
   "notices": [
     {
       "notice_id": "1126411",
@@ -28,6 +28,39 @@
           "url": "https://www.utah.gov/pmn/files/1523447.pdf",
           "date_added": "2026/11/25 11:48 AM",
           "file_id": "1523447"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1128103",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128103.html",
+      "title": "Public Meeting",
+      "event_date": "December 8, 2026 05:30 PM",
+      "event_date_iso": "2026-12-08T17:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "EAGLE MOUNTAIN\r\nPLANNING COMMISSION MEETING\r\n\r\nDECEMBER 8, 2026, 5:30 PM\r\nEAGLE MOUNTAIN CITY COUNCIL CHAMBERS\r\n1650 EAST STAGECOACH RUN, EAGLE MOUNTAIN, UTAH 84005\r\n5:30 PM - PLANNING COMMISSION WORK SESSION\r\n\r\n1.\tDISCUSSION ITEMS\r\n\r\n\t1.A.\tCONCEPT PLAN - Garcia Warehouse\r\n\r\n6:30 PM PLANNING COMMISSION POLICY SESSION\r\n\r\n2.\tCALL TO ORDER\r\n\r\n3.\tPLEDGE OF ALLEGIANCE\r\n\r\n4.\tDECLARATION OF CONFLICTS OF INTEREST\r\n\r\n5.\tMINUTES\r\n\r\n\t5.A.\tNovember 11, 2026 Planning Commission Minutes\r\n\r\n6.\tSTATUS REPORT\r\n\r\n7.\tACTION AND ADVISORY ITEMS\r\n\r\n\t7.A.\tMOTION - 2027 Planning Commission Meeting Dates\r\n\r\n\t7.B.\tPUBLIC HEARING / ACTION ITEM - An Ordinance of Eagle Mountain City, Utah, Amending the Eagle Mountain Municipal Code 17.64 Alternative Energy Overlay Zone\r\n\r\nBACKGROUND: (Presented by Legislative and Strategic Services Director, Evan Berrett) Eagle Mountain City is proposing amendments to an overlay zone known as the Alternative Energy Overlay Zone (AEOZ) which allows for the development of a variety of types of power generation facilities at approved locations. The AEOZ is not currently applied to any property and would generally be contemplated for use on request. The AEOZ contains a number of requirements and restrictions regarding power generation facility development, including demonstration of approval from state and federal entities as applicable. Amendments will generally add restrictions, improve clarity, and make minor modifications to processes. \r\n\r\n\t7.C.\tPUBLIC HEARING / ACTION ITEM - Triumph Property Split\r\n\r\nBACKGROUND: (Presented by Senior Planner, Robert Hobbs) A request by Caden Hazard for Lot Split Approval to divide an original lot of record (County Parcel 59:019:0033 within Sec. 19, T6S, R1W) zoned Foothill Residential into two parcels of ground (having thereafter 126.28 and 10 acres of ground respectively).\r\n\r\n\t7.D.\tPUBLIC HEARING / ACTION ITEM - An Ordinance of Eagle Mountain City, Utah adopting the 2026 Storm Water Master Plan\r\n\r\nBACKGROUND: (Presented by City Engineer, Vince Hogge) The last update to the Storm Water Master Plan was done in 2020. The newly proposed Master Plan addresses developed areas of the City that have been prone to flooding and creates an overall plan for areas that have not been developed yet. It also includes updated cost estimates for future projects based on the rising costs of current construction\r\n\r\n\t7.E.\tPUBLIC HEARING / ACTION ITEM - An Ordinance of Eagle Mountain City, Utah, Amending EMMC Chapter 17.60.130 - Retaining Wall Construction Standards\r\n\r\nBACKGROUND: (Presented by City Engineer, Vince Hogge) Consideration of an amendment to Eagle Mountain Municipal Code Chapter 17.60.130. The amendment adds clarifications to the measurement of retaining walls and adds a minimum terrace width for engineered retaining walls.\r\n\r\n\t7.F.\tPUBLIC HEARING / ACTION ITEM: An Ordinance Of Eagle Mountain City, Utah, Amending the Eagle Mountain Municipal Code Chapter 13, 16, and 17 Water Rights Code.  \r\n\r\nBACKGROUND: (Presented by Community Development Director, Brandon Larsen) A proposal to codify Eagle Mountain City's procedures for reviewing, banking, dedicating, and accepting water rights, as well as other requirements related to water, water rights and infrastructure, and land use and building approvals.\r\n\r\n\t7.G.\tDevelopment Agreement - ENYO\r\n\r\nBACKGROUND: (Presented by City Attorney, Marcus Draper) This First Amendment to the ENYO Development Agreement would amend the existing Agreement by removing approximately 246 acres from the ENYO Development Agreement that is currently under contract with Stadion LLC.\r\n\r\n\r\n\r\n\t7.H.\tDevelopment Agreement - Stadion\r\n\r\nBACKGROUND: (Presented by City Attorney, Marcus Draper) The Second Amendment to the Stadion Development Agreement entered into in October 2025. The Amendment adds additional adjacent property that is currently owned by Lake Mountain Land Company to the Stadion Agreement and pulls it out of the ENYO Development Agreement.________________________________________\r\n\r\n\r\n8.\tDISCUSSION ITEMS\r\n\r\n9.\tAGENDA REVIEW\r\n\r\n10.\tNEXT SCHEDULED MEETING\r\n\r\n11.\tADJOURNMENT\r\n\r\n \r\n\r\nTHE PUBLIC IS INVITED TO PARTICIPATE IN PUBLIC MEETINGS FOR ALL AGENDAS.\r\nIn accordance with the Americans with Disabilities Act, Eagle Mountain City will make reasonable accommodations for participation in all Public Meetings and Work Sessions. Please call the City Recorder's Office at least 3 working days prior to the meeting at 801-789-6611. This meeting may be held telephonically to allow a member of the public body to participate. This agenda is subject to change with a minimum 24-hour notice.",
+      "meeting_location": "1650 Stage Coach Run Eagle Mountain, UT 84005 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Robert Hobbs",
+      "contact_email": "rhobbs@emcity.org",
+      "posted_on": "December 03, 2026 11:58 AM",
+      "attachments": [
+        {
+          "file_name": "Agenda (4).docx",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526881.docx",
+          "date_added": "2026/12/03 11:57 AM",
+          "file_id": "1526881"
+        },
+        {
+          "file_name": "Packet (5).pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1526883.pdf",
+          "date_added": "2026/12/03 11:58 AM",
+          "file_id": "1526883"
         }
       ],
       "canceled": false
@@ -270,46 +303,6 @@
           "url": "https://www.utah.gov/pmn/files/1487089.pdf",
           "date_added": "2026/09/11 09:03 AM",
           "file_id": "1487089"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1109515",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1109515.html",
-      "title": "Planning Commission Public Meeting",
-      "event_date": "September 22, 2026 05:30 PM",
-      "event_date_iso": "2026-09-22T17:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "EAGLE MOUNTAIN\r\nPLANNING COMMISSION MEETING\r\n\r\nSEPTEMBER 22, 2026, 5:30 PM\r\nEAGLE MOUNTAIN CITY COUNCIL CHAMBERS\r\n1650 EAST STAGECOACH RUN, EAGLE MOUNTAIN, UTAH 84005\r\n5:30 PM - PLANNING COMMISSION WORK SESSION\r\n\r\n1.\tDISCUSSION ITEMS\r\n\r\n\t1.A.\tDISCUSSION / TRAINING - Sports and Recreation Planning\r\n\r\n\t1.B.\tAGENDA REVIEW\r\n\r\n6:30 PM PLANNING COMMISSION POLICY SESSION\r\n\r\n2.\tCALL TO ORDER\r\n\r\n3.\tPLEDGE OF ALLEGIANCE\r\n\r\n4.\tDECLARATION OF CONFLICTS OF INTEREST\r\n\r\n5.\tMINUTES\r\n\r\n\t5.A.\tSeptember 8, 2026 Planning Commission Minutes\r\n\r\n6.\tSTATUS REPORT\r\n\r\n7.\tACTION AND ADVISORY ITEMS\r\n\r\n\t7.A.\tPUBLIC HEARING / ACTION ITEM - An Ordinance of Eagle Mountain City, Utah, amending Eagle Mountain Municipal Code Section 16.25.040 Application, 17.10.030 Definitions, and 17.60.040 General Landscape Provisions. \r\n\r\nBACKGROUND: (Presented by Long Range Planner, Elizabeth Fewkes) A proposal to identify wildland urban interface (WUI) lots on final plats, permit vegetation removal allowances required by Utah Code, and add associated definitions.\r\n\r\n\t7.B.\tPUBLIC HEARING / ACTION ITEM - An Ordinance of Eagle Mountain City, Utah, Amending the Eagle Mountain Municipal Code Section 9.10 and 17.47 Regarding Archery Use Within the City.\r\n\r\nBACKGROUND: (Presented by Natalie Winterton) An Ordinance of Eagle Mountain City, Utah, Amending the Eagle Mountain Municipal Code Section 9.10 and 17.47 Regarding Archery Use Within the City. \r\n\r\n\t7.C.\tPUBLIC HEARING / ACTION ITEM - An Ordinance of Eagle Mountain City, Utah, Rezoning Certain Lands Known as Corrigan Farms.\r\n\r\nBACKGROUND: (Presented by Senior Planner, David Stroud) Corrigan Farms LLC is looking to rezone parcel number 59:068:0006 to add the RTI overlay zone to the property to allow it to develop a data center project with a natural gas powerplant.\r\n\r\n\t7.D.\tCorrigan Farms Development Agreement\r\n\r\n8.\tDISCUSSION ITEMS\r\n\r\n9.\tAGENDA REVIEW\r\n\r\n10.\tNEXT SCHEDULED MEETING\r\n\r\n11.\tADJOURNMENT\r\n\r\n \r\n\r\nTHE PUBLIC IS INVITED TO PARTICIPATE IN PUBLIC MEETINGS FOR ALL AGENDAS.\r\nIn accordance with the Americans with Disabilities Act, Eagle Mountain City will make reasonable accommodations for participation in all Public Meetings and Work Sessions. Please call the City Recorder's Office at least 3 working days prior to the meeting at 801-789-6611. This meeting may be held telephonically to allow a member of the public body to participate. This agenda is subject to change with a minimum 24-hour notice.",
-      "meeting_location": "1650 Stage Coach Run Eagle Mountain, UT 84005 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Robert Hobbs",
-      "contact_email": "rhobbs@emcity.org",
-      "posted_on": "September 17, 2026 10:16 AM",
-      "attachments": [
-        {
-          "file_name": "9.22.2026 Aproved PC Meeting Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1501295.pdf",
-          "date_added": "2026/10/14 12:35 PM",
-          "file_id": "1501295"
-        },
-        {
-          "file_name": "Agenda.docx",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1489781.docx",
-          "date_added": "2026/09/17 10:13 AM",
-          "file_id": "1489781"
-        },
-        {
-          "file_name": "Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1489783.pdf",
-          "date_added": "2026/09/17 10:16 AM",
-          "file_id": "1489783"
         }
       ],
       "canceled": false

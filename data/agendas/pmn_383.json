@@ -4,8 +4,41 @@
   "public_body": "Planning Commission",
   "body_id": "383",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/383.html",
-  "scraped_at": "2026-11-30T20:54:18.085797+00:00",
+  "scraped_at": "2026-12-07T21:30:02.304895+00:00",
   "notices": [
+    {
+      "notice_id": "1128823",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128823.html",
+      "title": "Planning Commission Agenda",
+      "event_date": "December 10, 2026 06:30 PM",
+      "event_date_iso": "2026-12-10T18:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "PLANNING COMMISSION AGENDA\r\n\r\n\r\nThursday, December 10, 2026, 6:30 PM\r\n\r\n1020 East Pioneer Road\r\n\r\nDraper, UT 84020\r\n\r\nCouncil Chambers\r\n\r\n6:30 PM BUSINESS MEETING\r\n\r\n1.\tItems for Commission Consideration\r\n\r\n1.a Action Item: Approve Planning Commission Meeting Minutes for October 8, 2026 (Administrative Action)\r\n\r\nApproval of Planning Commission Meeting Minutes for October 8, 2026.\r\n\r\n1.b Action Item: Approve Planning Commission Meeting Minutes for October 22, 2026 (Administrative Action)\r\n\r\nApproval of Planning Commission Meeting Minutes for October 22, 2026.\r\n\r\n1.c Action Item: Approve Planning Commission Meeting Minutes for November 12, 2026 (Administrative Action)\r\n\r\nApproval of the Planning Commission Meeting Minutes for November 12, 2026.\r\n\r\n1.d Public Hearing: Loa's Piano Studio Home Occupation Conditional Use Permit (Administrative Item)\r\n\r\nOn the request of Loa Cyr, business owner, a Home Occupation Conditional Use Permit for approximately 0.24 acres located at approximately 13881 S. Vestry Road. Staff contact: Maryann DeHaven, (801) 576-6391, maryann.dehaven@draperutah.gov.\r\n\r\n1.e Public Hearing: Goodrich Pointe 2 Zoning Map Amendment (Legislative Item)\r\n\r\nOn the request of Alan Prince, representing the Crescent Irrevocable Trust and Kalani White, a request for a Zoning Map Amendment for approximately 8.75 acres located at approximately 11775 S. 700 West. Staff contact: Maryann DeHaven, (801) 576-6391, maryann.dehaven@draperutah.gov.\r\n \r\n1.f Public Hearing: Draper Moto Land Use and Zoning Map Amendments (Legislative Item)\r\n\r\nOn the request of Colby Anderson of CIR, representing Draper Rhino, LLC, Corner Creek Properties, LLC and Hunt LLC, a request for a Land Use and Zoning Map Amendment for development of a future motorsports dealership on approximately 13.10 acres located at approximately 132 W. 13490 South. Staff contact: Maryann DeHaven, (801) 576-6391, maryann.dehaven@draperutah.gov.\r\n\r\n1.g Public Hearing: Draper Ramada Flex Zoning Map Amendment (Legislative Item)\r\n\r\nOn the request of Joey Nelson of KDK Construction representing the property owner, a Zoning Map Amendment request for approximately 0.43 acres located at approximately 12605 S. Minuteman Drive. Staff contact: Maryann DeHaven, (801) 576-6391, maryann.dehaven@draperutah.gov.\r\n\r\n1.h Public Hearing: City Initiated 2026 Legislative Bulk Zoning Text Amendment Request (Legislative Item)\r\n\r\nOn the request of Draper City seeking approval of Zoning Text Amendments to several sections of Draper City Municipal Code, Title 9, Land Use and Development Code, in order to address recent changes to Utah State Code. Known as application 2026-0283-TA. Staff Contact: Todd Taylor, 801-576-6510, todd.taylor@draperutah.gov.\r\n\r\n2.\tOther Business\r\n\r\n2.a Discussion Item: Zoning and Subdivision Code Update (Work Session)\r\n\r\n2.b Coordination between City Staff and Planning Commission (as needed)\r\n\r\n3.\tAdjournment\r\n \r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper Planning Commission meeting to be held December 10, 2026, were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\n\r\n\r\nNicole Smedley, CMC, City Recorder Draper City, State of Utah",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Lori Stout",
+      "contact_email": "lori.stout@draperutah.gov",
+      "posted_on": "December 04, 2026 04:11 PM",
+      "attachments": [
+        {
+          "file_name": "PC Agenda 121026.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1528127.pdf",
+          "date_added": "2026/12/04 04:08 PM",
+          "file_id": "1528127"
+        },
+        {
+          "file_name": "PC Agenda Packet 121026.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1528129.pdf",
+          "date_added": "2026/12/04 04:09 PM",
+          "file_id": "1528129"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1126172",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126172.html",
@@ -28,58 +61,6 @@
           "url": "https://www.utah.gov/pmn/files/1523094.pdf",
           "date_added": "2026/11/24 04:33 PM",
           "file_id": "1523094"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1126146",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126146.html",
-      "title": "Notice of Public Hearing: City Initiated 2026 Legislative Bulk Zoning Text Amendment Request",
-      "event_date": "December 10, 2026 06:30 PM",
-      "event_date_iso": "2026-12-10T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "Posted on November 24, 2026, on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: City Initiated 2026 Legislative Bulk Zoning Text Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the Planning Commission to consider the above listed request. The purpose of the request is to amend the text of several sections of Draper City Municipal Code (DCMC) Title 9, Land Use and Development Code, to address changes to Utah State Code related to detached accessory dwelling units (D-ADUs), political signs, and home-based microshools and micro-education entities.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers, on December 10, 2026 at 6:30 p.m. The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Todd Taylor at (801) 576-6510 or todd.taylor@draperutah.gov. \r\n\r\nDated this 24th Day of November, 2026\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Lori Stout",
-      "contact_email": "lori.stout@draperutah.gov",
-      "posted_on": "November 24, 2026 04:17 PM",
-      "attachments": [
-        {
-          "file_name": "PC 12.10 City Initiated 2026 Legislative Bulk Zoning Text Amendment Request.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523068.pdf",
-          "date_added": "2026/11/24 04:16 PM",
-          "file_id": "1523068"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1126156",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126156.html",
-      "title": "Notice of Public Hearing: Draper Moto United Zoning Map and Land Use Map Amendment Request",
-      "event_date": "December 10, 2026 06:30 PM",
-      "event_date_iso": "2026-12-10T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "Posted on November 24, 2026 on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: Draper Moto United Zoning Map and Land Use Map Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the Planning Commission to consider the above listed requests.  The property is located at approximately 132 W. 13490 South.  The purpose of the request is for a: 1) a Land Use Amendment from Destination Commercial to Business Light Manufacturing, and 2) a Zoning Map Amendment from DC (Destination Commercial) to CBP (Commercial Business Park.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers on December 10, 2026, at 6:30 p.m.  The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Maryann DeHaven at (801) 576-6391 or maryann.dehaven@draperutah.gov.\r\n\r\nDated this 24th Day of November, 2026\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Lori Stout",
-      "contact_email": "lori.stout@draperutah.gov",
-      "posted_on": "November 24, 2026 04:23 PM",
-      "attachments": [
-        {
-          "file_name": "PC 12.10 Draper Moto United Zoning Map and Land Use Map Amendment Request.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523076.pdf",
-          "date_added": "2026/11/24 04:23 PM",
-          "file_id": "1523076"
         }
       ],
       "canceled": false
@@ -132,6 +113,58 @@
           "url": "https://www.utah.gov/pmn/files/1523086.pdf",
           "date_added": "2026/11/24 04:31 PM",
           "file_id": "1523086"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126156",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126156.html",
+      "title": "Notice of Public Hearing: Draper Moto United Zoning Map and Land Use Map Amendment Request",
+      "event_date": "December 10, 2026 06:30 PM",
+      "event_date_iso": "2026-12-10T18:30:00",
+      "notice_types": [
+        "Notice",
+        "Hearing"
+      ],
+      "agenda_text": "Posted on November 24, 2026 on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: Draper Moto United Zoning Map and Land Use Map Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the Planning Commission to consider the above listed requests.  The property is located at approximately 132 W. 13490 South.  The purpose of the request is for a: 1) a Land Use Amendment from Destination Commercial to Business Light Manufacturing, and 2) a Zoning Map Amendment from DC (Destination Commercial) to CBP (Commercial Business Park.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers on December 10, 2026, at 6:30 p.m.  The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Maryann DeHaven at (801) 576-6391 or maryann.dehaven@draperutah.gov.\r\n\r\nDated this 24th Day of November, 2026\r\nAttest: Nicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Lori Stout",
+      "contact_email": "lori.stout@draperutah.gov",
+      "posted_on": "November 24, 2026 04:23 PM",
+      "attachments": [
+        {
+          "file_name": "PC 12.10 Draper Moto United Zoning Map and Land Use Map Amendment Request.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523076.pdf",
+          "date_added": "2026/11/24 04:23 PM",
+          "file_id": "1523076"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126146",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126146.html",
+      "title": "Notice of Public Hearing: City Initiated 2026 Legislative Bulk Zoning Text Amendment Request",
+      "event_date": "December 10, 2026 06:30 PM",
+      "event_date_iso": "2026-12-10T18:30:00",
+      "notice_types": [
+        "Notice",
+        "Hearing"
+      ],
+      "agenda_text": "Posted on November 24, 2026, on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: City Initiated 2026 Legislative Bulk Zoning Text Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the Planning Commission to consider the above listed request. The purpose of the request is to amend the text of several sections of Draper City Municipal Code (DCMC) Title 9, Land Use and Development Code, to address changes to Utah State Code related to detached accessory dwelling units (D-ADUs), political signs, and home-based microshools and micro-education entities.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers, on December 10, 2026 at 6:30 p.m. The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Todd Taylor at (801) 576-6510 or todd.taylor@draperutah.gov. \r\n\r\nDated this 24th Day of November, 2026\r\nAttest: Nicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Lori Stout",
+      "contact_email": "lori.stout@draperutah.gov",
+      "posted_on": "November 24, 2026 04:17 PM",
+      "attachments": [
+        {
+          "file_name": "PC 12.10 City Initiated 2026 Legislative Bulk Zoning Text Amendment Request.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523068.pdf",
+          "date_added": "2026/11/24 04:16 PM",
+          "file_id": "1523068"
         }
       ],
       "canceled": false
@@ -196,6 +229,32 @@
       "canceled": false
     },
     {
+      "notice_id": "1119105",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1119105.html",
+      "title": "Notice of Public Hearing: 136 Center CSD, Text Amendment Request",
+      "event_date": "November 12, 2026 06:30 PM",
+      "event_date_iso": "2026-11-12T18:30:00",
+      "notice_types": [
+        "Notice",
+        "Hearing"
+      ],
+      "agenda_text": "Posted on October 29, 2026, on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: 136 Center CSD, Text Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the Planning Commission to consider the above listed request. The property is located at approximately 13697 S. 200 W. The purpose of the request is to amend DCMC 9-18-010, article L. 136 Center Commercial Special District.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers, on November 12, 2026, at 6:30 p.m. The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Nick Whittaker at (801) 576-6522 or Nick.Whittaker@draperutah.gov  \r\n\r\nDated this 29th Day of October, 2026\r\n\r\nAttest: Nicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Lori Stout",
+      "contact_email": "lori.stout@draperutah.gov",
+      "posted_on": "October 29, 2026 03:12 PM",
+      "attachments": [
+        {
+          "file_name": "PC 11.12 136 Center CSD, Text Amendment Request.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1508431.pdf",
+          "date_added": "2026/10/29 03:11 PM",
+          "file_id": "1508431"
+        }
+      ],
+      "canceled": false
+    },
+    {
       "notice_id": "1119051",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1119051.html",
       "title": "Notice of Public Hearing: 12430 S. 700 East Zoning Map Amendment and Development Agreement Requests",
@@ -217,65 +276,6 @@
           "url": "https://www.utah.gov/pmn/files/1508335.pdf",
           "date_added": "2026/10/29 01:02 PM",
           "file_id": "1508335"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1121171",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121171.html",
-      "title": "Planning Commission Agenda",
-      "event_date": "November 12, 2026 06:30 PM",
-      "event_date_iso": "2026-11-12T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "PLANNING COMMISSION AGENDA\r\n\r\nThursday, November 12, 2026, 6:30 PM\r\n\r\n1020 East Pioneer Road\r\n\r\nDraper, UT 84020\r\n\r\nCouncil Chambers\r\n\r\n6:30 PM BUSINESS MEETING\r\n\r\n1.\tItems for Commission Consideration\r\n\r\n1.a Public Hearing: 12430 S. 700 East Development Agreement and Zoning Map Amendment (Legislative Item)\r\n\r\nOn the request of Peter Gamvroulas of Ivory Homes, representing JDAWS Rentals, LLC, property owner, a request for approval of a Zoning Map Amendment and Development Agreement on 1.67 acres located at approximately 12430 S. 700 East. Staff contact: Maryann DeHaven, (801) 576-6391, maryann.dehaven@draperutah.gov.\r\n\r\n1.b Public Hearing: Remi Lane Zoning Map Amendment (Legislative Item) On the behalf of Braxton Roth of Tri-City Construction and Alex Short of Short, LLC a Zoning Map Amendment request for approximately 2.06 acres of property at approximately 999 E. 13200 S. Known as application 2026-0220-MA, Staff Contact: Todd Draper, (801) 576-6335, todd.draper@draperutah.gov.\r\n\r\n1.c Public Hearing: Concord Farm Lane Addition Zoning Map, Land Use Map and Development Agreement Amendments Requests (Legislative Item)\r\n\r\nOn the request of Greg Wall of Landex Development, representing Circular Services Group LLC, property owner a request for Zoning Map, Land Use Map and Development Agreement Amendments on 0.61 acres located at approximately 13720 S. 300 East. Staff contact: Maryann DeHaven, (801) 576-6391, maryann.dehaven@draperutah.gov.\r\n\r\n1.d Public Hearing: 136 Center CSD Text Amendment Request (Legislative Item)\r\n\r\nOn the request of John Bankhead, representing AREP III DD Land Owner, LLC. A Text Amendment request for 3.46 acres located at approximately 13697 S. 200 W. Known as Application 2024-0397-TA. Staff Contact: Nick Whittaker, 801-576-6522, Nick.Whittaker@draperutah.gov.\r\n \r\n2.\tOther Business\r\n\r\n2.a Coordination between City Staff and Planning Commission (as needed)\r\n\r\n3.\tAdjournment\r\n\r\nI, the City Recorder of Draper City, certify that copies of this agenda for the Draper Planning Commission meeting to be held November 12, 2026, were posted at Draper City Hall, Draper City website www.draperutah.gov, and the Utah Public Notice website at www.utah.gov/pmn.\r\n\r\n\r\n\r\n\r\nNicole Smedley, CMC, City Recorder Draper City, State of Utah",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Lori Stout",
-      "contact_email": "lori.stout@draperutah.gov",
-      "posted_on": "November 05, 2026 04:55 PM",
-      "attachments": [
-        {
-          "file_name": "PC Agenda 111226.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1512057.pdf",
-          "date_added": "2026/11/05 04:55 PM",
-          "file_id": "1512057"
-        },
-        {
-          "file_name": "PC Agenda Packet 111226.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1512059.pdf",
-          "date_added": "2026/11/05 04:55 PM",
-          "file_id": "1512059"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1119053",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1119053.html",
-      "title": "Notice of Public Hearing: Concord Farm Lane Zoning Map, Land Use Map and Development Agreement Amendment Requests",
-      "event_date": "November 12, 2026 06:30 PM",
-      "event_date_iso": "2026-11-12T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "Posted on October 29, 2026 on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: Concord Farm Lane Zoning Map, Land Use Map and Development Agreement Amendment Requests\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the Planning Commission to consider the above listed requests.  The property is located at approximately 13720 S. 300 East.  The purpose of the request is for a: 1) a Zoning Map Amendment from the RA1 (Residential Agricultural, 40,000 square foot lot minimum) to the RM1 (Multi-family Residential, up to 8 dwelling units per acre), 2) a Land Use Map Amendment from the Residential Low/Medium Density designation to the Residential Medium/High Density designation, and 3) a Development Agreement Amendment to incorporate the four proposed lots into the existing Concord Farm Lane subdivision.\r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers on November 12, 2026, at 6:30 p.m.  The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Maryann DeHaven at (801) 576-6391 or maryann.dehaven@draperutah.gov.\r\n\r\nDated this 29th Day of October, 2026\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Lori Stout",
-      "contact_email": "lori.stout@draperutah.gov",
-      "posted_on": "October 29, 2026 01:09 PM",
-      "attachments": [
-        {
-          "file_name": "PC 11.12 Concord Farm Lane Zoning Map, Land Use Map and Development Agreement Amendment Requests.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1508339.pdf",
-          "date_added": "2026/10/29 01:08 PM",
-          "file_id": "1508339"
         }
       ],
       "canceled": false

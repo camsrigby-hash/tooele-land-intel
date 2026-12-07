@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "180",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/180.html",
-  "scraped_at": "2026-11-30T20:54:30.285824+00:00",
+  "scraped_at": "2026-12-07T21:30:14.559225+00:00",
   "notices": [
     {
       "notice_id": "1072153",
@@ -37,6 +37,23 @@
           "file_id": "1522299"
         }
       ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1127013",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127013.html",
+      "title": "12.01.26 City Council Special Session agenda",
+      "event_date": "December 1, 2026 04:00 PM",
+      "event_date_iso": "2026-12-01T16:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "AMERICAN FORK CITY COUNCIL\r\nDECEMBER 1, 2026\r\n\t\tSPECIAL SESSION AGENDA\r\n\r\n\r\n\r\n\r\n*Notice of Electronic Meeting*\r\nOne or more City Council members may be physically absent from this meeting but may participate electronically.\r\n\r\nNotice is hereby given that the American Fork City Council will hold a special session on Tuesday, December 1, 2026, in the American Fork Administration Conference room, located at 51 E. Main Street, commencing at end of the 4:00 p.m. work session. The agenda shall be as follows:\r\n\r\nSPECIAL SESSION\r\n1.\tConsideration and action on entering into a closed session to discuss purchase, sale, exchange, or lease of real property as described in Utah State Code 52-4-204 and 52-4-205. \r\n2.\tAdjournment.\r\n\r\nDated the 30th day of November 2026.\r\n\r\n/s/Terilyn Lurker\r\nCity Recorder\r\n\r\n-\tIn accordance with the Americans with Disabilities Act, the City of American Fork will make reasonable accommodations to participate in the meeting. Requests for assistance can be made by contacting the City Recorder at 801-763-3000 at least 48 hours in advance of the meeting.\r\n-\tThe order of agenda items may be changed to accommodate the needs of the City Council, staff, and the public.",
+      "meeting_location": "51 East Main Street American Fork, UT 84003 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Terilyn Lurker",
+      "contact_email": "tlurker@americanfork.gov",
+      "posted_on": "November 30, 2026 03:21 PM",
+      "attachments": [],
       "canceled": false
     },
     {
@@ -91,45 +108,6 @@
       "canceled": false
     },
     {
-      "notice_id": "1121195",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121195.html",
-      "title": "11.10.26 City Council Agenda",
-      "event_date": "November 10, 2026 07:00 PM",
-      "event_date_iso": "2026-11-10T19:00:00",
-      "notice_types": [
-        "Meeting"
-      ],
-      "agenda_text": "AMERICAN FORK CITY COUNCIL NOVEMBER 10, 2026\r\nREGULAR SESSION AGENDA\r\n\r\n\r\n\r\n*Notice of Electronic Meeting*\r\nOne or more City Council members may be physically absent from this meeting but may participate\r\nelectronically.\r\n\r\nThe American Fork City Council will meet in a regular session on November 10, 2026, in the American Fork City Hall, 31 North Church Street, commencing at 7:00 PM. The agenda shall be as follows:\r\n\r\nPUBLIC HEARING\r\n1.\tReceiving public comments on the vacation of a partial right-of-way located at approximately 10 West 1200 South related to the Timpview Logistics development.\r\n2.\tReceiving public comments on fiscal year ending June 30, 2027, budget amendments.\r\n\r\nREGULAR SESSION\r\n1.\tPledge of Allegiance; Invocation by Council Member Hunter; roll call.\r\n2.\tTwenty-minute public comment period - limited to two minutes per person.\r\n3.\tCity Administrator's report.\r\n4.\tCouncil reports.\r\n5.\tMayor's report.\r\n\r\nCOMMON CONSENT AGENDA\r\n(Common Consent is that class of Council action that requires no further discussion or which is routine in nature. All items on the Common Consent Agenda are adopted by a single motion unless removed from the Common Consent Agenda.)\r\n1.\tApproval of the October 27, 2026, city council minutes.\r\n2.\tConsideration regarding authorization to release the Improvements Durability Retainer of $1,015,547.34 for Storrs Court, located 162 West 400 South.\r\n3.\tRatification of city payments (October 21, 2026, to November 3, 2026) and approval of purchase requests over $50,000.\r\n\r\nACTION ITEMS\r\n1.\tReview and action on a resolution approving adjustments to the fiscal year ending June 30, 2027, budget.\r\n2.\tReview and action on approval of the reallocation of 2025 PARC Tax funding.\r\n3.\tReview and action on an ordinance approving the vacation of a partial right-of-way located at approximately 10 West 1200 South related to the Timpview Logistics Center development.\r\n4.\tReview and Action on Dixie Well Drilling Project Change Order Funds Request.\r\n5.\tReview and action on a resolution approving the disposition of lost or mislaid property or seized property.\r\n\r\nADJOURNMENT\r\n\r\nDated the 5th day of November 2026.\r\n\r\n/s/Terilyn Lurker, City Recorder\r\n\r\n-\tIn accordance with the Americans with Disabilities Act, the City of American Fork will make reasonable accommodations to participate in the meeting. Requests for assistance can be made by contacting the City Recorder at 801-763-3000 at least 48 hours in advance of the meeting.\r\n-\tThe order of agenda items may be changed to accommodate the needs of the City Council, staff, and the public.\r\n-\tPersons addressing the Council during public comment may submit written materials to the City Recorder. When practicable, the Recorder shall distribute copies to the Council or provide them electronically after the meeting. Submission of written materials does not require the Council to review, discuss, or respond to the materials during the meeting. The presiding officer may impose reasonable, content-neutral limitations regarding the format, number of copies, or method of submission to ensure the orderly conduct of the meeting.",
-      "meeting_location": "31 N. Church Street American Fork, UT 84003 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Terilyn Lurker",
-      "contact_email": "tlurker@americanfork.gov",
-      "posted_on": "November 05, 2026 05:50 PM",
-      "attachments": [
-        {
-          "file_name": "10.27.26 CC Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1516185.pdf",
-          "date_added": "2026/11/13 09:19 AM",
-          "file_id": "1516185"
-        },
-        {
-          "file_name": "11.10.26 CC Agenda and packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1512109.pdf",
-          "date_added": "2026/11/05 05:50 PM",
-          "file_id": "1512109"
-        },
-        {
-          "file_name": "11.10.26 CC Agenda and packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1513001.pdf",
-          "date_added": "2026/11/09 10:25 AM",
-          "file_id": "1513001"
-        }
-      ],
-      "canceled": false
-    },
-    {
       "notice_id": "1120091",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120091.html",
       "title": "11.10.26 Public Hearing - FYE 2027 Budget amendments",
@@ -170,6 +148,45 @@
           "url": "https://www.utah.gov/pmn/files/1508611.pdf",
           "date_added": "2026/10/29 08:46 PM",
           "file_id": "1508611"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1121195",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121195.html",
+      "title": "11.10.26 City Council Agenda",
+      "event_date": "November 10, 2026 07:00 PM",
+      "event_date_iso": "2026-11-10T19:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "AMERICAN FORK CITY COUNCIL NOVEMBER 10, 2026\r\nREGULAR SESSION AGENDA\r\n\r\n\r\n\r\n*Notice of Electronic Meeting*\r\nOne or more City Council members may be physically absent from this meeting but may participate\r\nelectronically.\r\n\r\nThe American Fork City Council will meet in a regular session on November 10, 2026, in the American Fork City Hall, 31 North Church Street, commencing at 7:00 PM. The agenda shall be as follows:\r\n\r\nPUBLIC HEARING\r\n1.\tReceiving public comments on the vacation of a partial right-of-way located at approximately 10 West 1200 South related to the Timpview Logistics development.\r\n2.\tReceiving public comments on fiscal year ending June 30, 2027, budget amendments.\r\n\r\nREGULAR SESSION\r\n1.\tPledge of Allegiance; Invocation by Council Member Hunter; roll call.\r\n2.\tTwenty-minute public comment period - limited to two minutes per person.\r\n3.\tCity Administrator's report.\r\n4.\tCouncil reports.\r\n5.\tMayor's report.\r\n\r\nCOMMON CONSENT AGENDA\r\n(Common Consent is that class of Council action that requires no further discussion or which is routine in nature. All items on the Common Consent Agenda are adopted by a single motion unless removed from the Common Consent Agenda.)\r\n1.\tApproval of the October 27, 2026, city council minutes.\r\n2.\tConsideration regarding authorization to release the Improvements Durability Retainer of $1,015,547.34 for Storrs Court, located 162 West 400 South.\r\n3.\tRatification of city payments (October 21, 2026, to November 3, 2026) and approval of purchase requests over $50,000.\r\n\r\nACTION ITEMS\r\n1.\tReview and action on a resolution approving adjustments to the fiscal year ending June 30, 2027, budget.\r\n2.\tReview and action on approval of the reallocation of 2025 PARC Tax funding.\r\n3.\tReview and action on an ordinance approving the vacation of a partial right-of-way located at approximately 10 West 1200 South related to the Timpview Logistics Center development.\r\n4.\tReview and Action on Dixie Well Drilling Project Change Order Funds Request.\r\n5.\tReview and action on a resolution approving the disposition of lost or mislaid property or seized property.\r\n\r\nADJOURNMENT\r\n\r\nDated the 5th day of November 2026.\r\n\r\n/s/Terilyn Lurker, City Recorder\r\n\r\n-\tIn accordance with the Americans with Disabilities Act, the City of American Fork will make reasonable accommodations to participate in the meeting. Requests for assistance can be made by contacting the City Recorder at 801-763-3000 at least 48 hours in advance of the meeting.\r\n-\tThe order of agenda items may be changed to accommodate the needs of the City Council, staff, and the public.\r\n-\tPersons addressing the Council during public comment may submit written materials to the City Recorder. When practicable, the Recorder shall distribute copies to the Council or provide them electronically after the meeting. Submission of written materials does not require the Council to review, discuss, or respond to the materials during the meeting. The presiding officer may impose reasonable, content-neutral limitations regarding the format, number of copies, or method of submission to ensure the orderly conduct of the meeting.",
+      "meeting_location": "31 N. Church Street American Fork, UT 84003 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Terilyn Lurker",
+      "contact_email": "tlurker@americanfork.gov",
+      "posted_on": "November 05, 2026 05:50 PM",
+      "attachments": [
+        {
+          "file_name": "10.27.26 CC Minutes.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1516185.pdf",
+          "date_added": "2026/11/13 09:19 AM",
+          "file_id": "1516185"
+        },
+        {
+          "file_name": "11.10.26 CC Agenda and packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1512109.pdf",
+          "date_added": "2026/11/05 05:50 PM",
+          "file_id": "1512109"
+        },
+        {
+          "file_name": "11.10.26 CC Agenda and packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1513001.pdf",
+          "date_added": "2026/11/09 10:25 AM",
+          "file_id": "1513001"
         }
       ],
       "canceled": false
@@ -222,39 +239,6 @@
           "url": "https://www.utah.gov/pmn/files/1502225.pdf",
           "date_added": "2026/10/15 04:13 PM",
           "file_id": "1502225"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1117967",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1117967.html",
-      "title": "10.27.26 City Council agenda",
-      "event_date": "October 27, 2026 07:00 PM",
-      "event_date_iso": "2026-10-27T19:00:00",
-      "notice_types": [
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "AMERICAN FORK CITY COUNCIL \r\nOCTOBER 27, 2026 \r\nREGULAR SESSION AGENDA\r\n\t\r\n\r\n\r\n*Notice of Electronic Meeting*\r\n\r\nOne or more City Council members may be physically absent from this meeting but may participate electronically.\r\n\r\nThe American Fork City Council will meet in a regular session on October 27, 2026, in the American Fork City Hall, 31 North Church Street, commencing at 7:00 PM. The agenda shall be as follows:\r\n\r\nPUBLIC HEARING\r\n1.\tReceiving public comments on the declaration of vehicles to be surplus.\r\n\r\nREGULAR SESSION\r\n1.\tPledge of Allegiance; Invocation by Council Member Carroll; roll call.\r\n2.\tTwenty-minute public comment period - limited to two minutes per person.\r\n3.\tCity Administrator's report.\r\n4.\tCouncil reports.\r\n5.\tMayor's report.\r\n\r\nCOMMON CONSENT AGENDA\r\n(Common Consent is that class of Council action that requires no further discussion or which is routine in nature. All items on the Common Consent Agenda are adopted by a single motion unless removed from the Common Consent Agenda.)\r\n1.\tApproval of the October 13, 2026, city council minutes.\r\n2.\tRatification of city payments (October 7, 2026, to October 20, 2026) and approval of purchase requests over $50,000.\r\n\r\nACTION ITEMS\r\n1.\tReview and action on a resolution accepting the petition for the American Heritage Plat B Annexation, located at approximately 1200 East 700 North and consisting of approximately 0.91 acres.\r\n2.\tReview and action on a resolution accepting the petition for the Christensen-Harbor Road Plat A Annexation, located at approximately 800 South 100 West and consisting of approximately 9.6 acres.\r\n3.\tReview and action on approval of a reimbursement agreement with Rockport Industrial for sidewalk improvements on Storrs Avenue.\r\n4.\tReview and action on the first amendment to the interlocal cooperation agreement 2024-385 between Utah County and American Fork City for the American Fork 200 South 300 West Intersection Project.\r\n5.\tReview and action on an ordinance approving a Code Text Amendment, amending Section 17.7.602 - Planned Shopping Center Projects - of the American Fork City Municipal Code. The Code Text Amendment plans to propose Veterinary Clinics as a permitted use with the SC-1 Zone.\r\n6.\tReview and action on an ordinance approving a Code Text Amendment, amending Section 17.21.030 Landscaping Requirements. The Code Text Amendment plans to increase the lawn areas for Institutional Uses (churches, schools, etc.).\r\n7.\tReview and action on an ordinance to amend Section 17.6.101 of the American Fork City Municipal Code. Amending Section 17.6.101, the Code Text Amendment plans to amend the Site Plan Approval Process.\r\n8.\tReview and action on a resolution approving the declaration of property to be surplus and disposed of.\r\n9.\tReview and action on approval of an ordinance amending Chapter 2.43 of the American Fork City Code titled 'Policies and Procedures Manual.'\r\n10.\tReview and action on approval of updates to the American Fork City Policies and Procedures Manual.\r\n11.\tReview and action on approval of a resolution revising the pressurized irrigation shareholders discount agreement.\r\n12.\tConsideration and action on entering into a closed session to discussion pending or reasonably imminent litigation as described in Utah State Code 52-4-204 and 52-4-205. \r\n\r\nADJOURNMENT\r\n\r\nDated this 23rd day of October 2026.\r\n\r\n/s/Terilyn Lurker, City Recorder\r\n\r\n-\tIn accordance with the Americans with Disabilities Act, the City of American Fork will make reasonable accommodations to participate in the meeting. Requests for assistance can be made by contacting the City Recorder at 801-763-3000 at least 48 hours in advance of the meeting.\r\n-\tThe order of agenda items may be changed to accommodate the needs of the City Council, staff, and the public.\r\n-\tPersons addressing the Council during public comment may submit written materials to the City Recorder. When practicable, the Recorder shall distribute copies to the Council or provide them electronically after the meeting. Submission of written materials does not require the Council to review, discuss, or respond to the materials during the meeting. The presiding officer may impose reasonable, content-neutral limitations regarding the format, number of copies, or method of submission to ensure the orderly conduct of the meeting.",
-      "meeting_location": "31 North Church Sstreet American Fork, UT 84003 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Terilyn Lurker",
-      "contact_email": "tlurker@americanfork.gov",
-      "posted_on": "October 23, 2026 01:39 PM",
-      "attachments": [
-        {
-          "file_name": "10.27.26 CC Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1519075.pdf",
-          "date_added": "2026/11/18 10:21 AM",
-          "file_id": "1519075"
-        },
-        {
-          "file_name": "10.27.26 CC Agenda and packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1506239.pdf",
-          "date_added": "2026/10/23 01:39 PM",
-          "file_id": "1506239"
         }
       ],
       "canceled": false
