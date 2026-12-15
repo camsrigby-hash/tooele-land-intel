@@ -1,8 +1,8 @@
 {
   "workflow_name": "extract-parcels",
-  "ran_at": "2026-12-07T22:10:52.993532+00:00",
+  "ran_at": "2026-12-15T05:38:40.626150+00:00",
   "status": "partial",
-  "duration_ms": 8718,
+  "duration_ms": 7026,
   "items_processed": 0,
   "notes": "0 Haiku calls, 0/0 resolved"
 }
