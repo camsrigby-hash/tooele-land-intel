@@ -4,8 +4,106 @@
   "public_body": "Erda City Council",
   "body_id": "7509",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/7509.html",
-  "scraped_at": "2026-12-07T21:26:44.392378+00:00",
+  "scraped_at": "2026-12-15T04:31:16.521914+00:00",
   "notices": [
+    {
+      "notice_id": "1129415",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1129415.html",
+      "title": "Erda City Council Meeting",
+      "event_date": "December 10, 2026 05:30 PM",
+      "event_date_iso": "2026-12-10T17:30:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "Notice is hereby given that the Erda City Council will hold an Open meeting on Thursday, December 10, 2026 at 5:30pm. Their regular meeting will be held at 7:00pm. Both meetings will be held at the Erda City Fire Station/Office, located at 2163 West Erda Way, Erda, Utah\r\n\r\nYou may join in person or via Google Meet link: https://meet.google.com/mcs-ggaa-yme\r\nOr dial:  (US) +1 413-338-0323  PIN:  182 983 620 #\r\n\r\nCall to Order: 5:30\r\nRoll Call\r\nPledge\r\nIntroduction of Candidates and Procedure\r\nInterview of Candidates\r\nClosing Statement by Candidates\r\nVoting\r\nAcknowledgement of New Councilman\r\nAdjournment\r\n\r\n\r\nYou may join in person or via Google Meet link: https://meet.google.com/pks-frhj-hhg\r\nOr dial:  (US) +1 352-612-1025  PIN:  232 532 245 #\r\n\r\nCall to Order: 7:00\r\nRoll Call\r\nPledge\r\nPublic Comment\r\nApprove meeting minutes from \r\nTreasurer Report\r\nSheriff's Report\r\nNTFD Report\r\nAnnual Audit Report -Larson and Company\r\nConsideration of Enbridge Gas Franchise Agreement\r\nConsideration of All West Fiber Franchise Agreement\r\nRE-Consideration of Ordinance 26-13 Amending the Official Zoning Map of Erda to Rezone Property Located at Approximately 704 East Bates Canyon Road from RR-5 (Rural Residential 5 Acre) to RR-1 (Rural Residential 1 Acre)\r\nDiscussion of Amendments to Copper Cove DA (Derald Anderson)\r\nCouncil Representative Reports\r\nAdjournment \r\n\r\n\r\n**All handouts for this meeting can be found on the city's website erda.gov under the calendar section**\r\n\r\nPursuant to the Americans with Disabilities Act, Individuals needing special accommodations should contact Erda City Office at either jpoole@erda.gov jstagg@erda.gov or 435-243-5577",
+      "meeting_location": "2163 W Erda Way Erda, UT 84074 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Sheldon Birch",
+      "contact_email": "sbirch@erda.gov",
+      "posted_on": "December 07, 2026 09:10 PM",
+      "attachments": [
+        {
+          "file_name": "12-10-26 Audio of City Council Meeting.mp3",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1532343.mp3",
+          "date_added": "2026/12/11 02:20 PM",
+          "file_id": "1532343"
+        },
+        {
+          "file_name": "12-10-26 Special Open Meeting Filling City Council Vacancy.mp3",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1532345.mp3",
+          "date_added": "2026/12/11 02:23 PM",
+          "file_id": "1532345"
+        },
+        {
+          "file_name": "Ordinance 26-14 Franchise Agreement form Utah (Brems final. 11-16-2026) - EGU Review[58].docx",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529109.docx",
+          "date_added": "2026/12/07 09:07 PM",
+          "file_id": "1529109"
+        },
+        {
+          "file_name": "November 26 Financial Report _Redacted (1).pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529111.pdf",
+          "date_added": "2026/12/07 09:08 PM",
+          "file_id": "1529111"
+        },
+        {
+          "file_name": "Salt rezone staff report 12-10-26.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529113.pdf",
+          "date_added": "2026/12/07 09:08 PM",
+          "file_id": "1529113"
+        },
+        {
+          "file_name": "Ordinance 26-13 Rezone 704 EAST BATES CANYON ROAD  (1).docx",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529115.docx",
+          "date_added": "2026/12/07 09:08 PM",
+          "file_id": "1529115"
+        },
+        {
+          "file_name": "FY2026 Communication with governance - Erda.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529117.pdf",
+          "date_added": "2026/12/07 09:09 PM",
+          "file_id": "1529117"
+        },
+        {
+          "file_name": "Copper Cove MDA Amendments.docx",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529119.docx",
+          "date_added": "2026/12/07 09:09 PM",
+          "file_id": "1529119"
+        },
+        {
+          "file_name": "Copper Cove Site Plan_2026Updated.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529121.pdf",
+          "date_added": "2026/12/07 09:10 PM",
+          "file_id": "1529121"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1130209",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130209.html",
+      "title": "City Council Meeting: Clarification of Vacancy Interview and Appointment Start Time",
+      "event_date": "December 10, 2026 05:30 PM",
+      "event_date_iso": "2026-12-10T17:30:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "Erda City would like to clarify that the candidate interviews and appointment process to fill the City Council vacancy will begin at 5:30 p.m. on Thursday, December 10, 2026, rather than 6:00 p.m. as stated in the original vacancy announcement.\r\n\r\nThe 5:30 p.m. start time was reflected in the originally published meeting agenda. No changes have been made to the agenda or scheduled meeting times.\r\n\r\nThe regular City Council meeting will follow the appointment process, as originally scheduled.\r\n\r\nThe public is invited to attend.",
+      "meeting_location": "2163 W. Erda Way Erda, UT 84074 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Sheldon Birch",
+      "contact_email": "sbirch@erda.gov",
+      "posted_on": "December 10, 2026 12:26 PM",
+      "attachments": [],
+      "canceled": false
+    },
     {
       "notice_id": "1125795",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125795.html",
@@ -83,6 +181,13 @@
           "url": "https://www.utah.gov/pmn/files/1518605.mp3",
           "date_added": "2026/11/17 03:00 PM",
           "file_id": "1518605"
+        },
+        {
+          "file_name": "11-12-26 Signed Meeting Minutes City Council.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1532349.pdf",
+          "date_added": "2026/12/11 02:24 PM",
+          "file_id": "1532349"
         },
         {
           "file_name": "11-12-26 Agenda for City Council (1).docx",
@@ -265,95 +370,6 @@
       "posted_on": "August 21, 2026 09:48 AM",
       "attachments": [],
       "canceled": true
-    },
-    {
-      "notice_id": "1102641",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1102641.html",
-      "title": "Erda City Council Meeting (Rescheduled from 8-13-26)",
-      "event_date": "August 19, 2026 07:00 PM",
-      "event_date_iso": "2026-08-19T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "Notice is hereby given that the Erda City Council will hold a meeting on Wednesday, August 19, 2026 at 7:00pm. The meeting will be held at the Erda City Fire Station/Office, located at 2163 West Erda Way, Erda, Utah\r\n\r\nYou may join in person or via Google Meet link: https://meet.google.com/hoq-iufc-osz\r\nOr dial:  (US) +1 916-750-3005  PIN:  523 721 951 #\r\n\r\n\r\nCall to Order\r\nRoll Call\r\nPledge\r\nPublic Comment\r\nApprove meeting minutes from 7-9-26\r\nTreasurer Report\r\nSheriff's Report\r\nNTFD Report\r\nConsideration of Disconnect request of Parcel #01-441-0-0001\r\nDiscussion and Direction on Water Wise Standards\r\nCouncil Representative Reports\r\nA CLOSED SESSION  Will be held which will not be open to the public pursuant to Utah Code Ann. §52-4-205(1)(c).\r\nAdjournment \r\n\r\n\r\n\r\nA CLOSED SESSION  Will be held which will not be open to the public pursuant to Utah Code Ann. §52-4-205(1)(c).\r\n\r\n\r\n**All handouts for this meeting can be found on the city's website erda.gov under the calendar section**\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPursuant to the Americans with Disabilities Act, Individuals needing special accommodations should contact Erda City Office at either jpoole@erda.gov jstagg@erda.gov or 435-243-5577",
-      "meeting_location": "2163 W Erda Way Erda, UT 84074 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Sheldon Birch",
-      "contact_email": "sbirch@erda.gov",
-      "posted_on": "August 17, 2026 06:45 PM",
-      "attachments": [
-        {
-          "file_name": "8-19-26 Audio of City Council Meeting.mp3",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1478223.mp3",
-          "date_added": "2026/08/21 10:07 AM",
-          "file_id": "1478223"
-        },
-        {
-          "file_name": "8-19-26 Signed Meeting Minutes City Council.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1487273.pdf",
-          "date_added": "2026/09/11 11:25 AM",
-          "file_id": "1487273"
-        },
-        {
-          "file_name": "Chapter 36 Water Efficiency Standards.docx",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1476083.docx",
-          "date_added": "2026/08/17 06:45 PM",
-          "file_id": "1476083"
-        },
-        {
-          "file_name": "Parcel 01-441-0-0001_Petition for Disconnection from Erda (5).pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1476085.pdf",
-          "date_added": "2026/08/17 06:45 PM",
-          "file_id": "1476085"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1096777",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1096777.html",
-      "title": "Notice of Public Hearing on Request to Disconnect from Erda City",
-      "event_date": "August 13, 2026 07:00 PM",
-      "event_date_iso": "2026-08-13T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\nERDA CITY\r\nPROPOSED DISCONNECTION PETITION\r\nNOTICE IS HEREBY GIVEN as required by Utah Code Ann. §10-2-501 that the Erda City Council will hold a public hearing to consider a petition for the disconnection of certain real property (Parcel # 01-441-0-0001) from the corporate limits of Erda City.\r\nThe public hearing will be held on August 13, 2026, at 7:00 p.m., at the Erda City Offices/Fire Station, 2163 W. Erda Way, Erda, UT, 84074.\r\nIn the public hearing, any person may speak and submit documents regarding the disconnection proposal.\r\nWritten comments/documents may be submitted to:\r\nJennifer Poole, Erda City Recorder\r\njpoole@erda.gov\r\n(435) 243-5577\r\nA copy of the disconnection petition is available for public inspection during regular business hours at the Erda City Fire Station, 2163 W Erda Way, Erda, Utah 84074 and on the Erda City Website at erda.gov \r\nDATED this 20th day of July, 2026.\r\n/s/ Jennifer Poole\r\nErda City Recorder",
-      "meeting_location": "2163 W Erda Way Erda, UT 84074 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Sheldon Birch",
-      "contact_email": "sbirch@erda.gov",
-      "posted_on": "July 20, 2026 02:12 PM",
-      "attachments": [
-        {
-          "file_name": "Parcel 01-441-0-0001_Petition for Disconnection from Erda (4).pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1464401.pdf",
-          "date_added": "2026/07/20 02:11 PM",
-          "file_id": "1464401"
-        },
-        {
-          "file_name": "Parcel # 01-441-0-0001 Disconnect Legal Notice  (2).docx",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1464403.docx",
-          "date_added": "2026/07/20 02:12 PM",
-          "file_id": "1464403"
-        },
-        {
-          "file_name": "Parcel 01-441-0-0001_Petition for Disconnection Exhibit A.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1464405.pdf",
-          "date_added": "2026/07/20 02:12 PM",
-          "file_id": "1464405"
-        }
-      ],
-      "canceled": false
     }
   ]
 }

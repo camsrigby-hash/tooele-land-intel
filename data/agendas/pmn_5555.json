@@ -4,8 +4,33 @@
   "public_body": "City Council",
   "body_id": "5555",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/5555.html",
-  "scraped_at": "2026-12-07T21:29:50.083088+00:00",
+  "scraped_at": "2026-12-15T04:34:23.104898+00:00",
   "notices": [
+    {
+      "notice_id": "1130703",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130703.html",
+      "title": "Public Notice: Temporary Land Use Regulation and Moratorium",
+      "event_date": "January 5, 2027 07:00 PM",
+      "event_date_iso": "2027-01-05T19:00:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "DRAPER CITY, UTAH\r\nDRAPER CITY COUNCIL\r\n\r\nPUBLIC NOTICE - TEMPORARY LAND USE REGULATION AND MORATORIUM\r\n\r\nPosted on December 11, 2026 on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nThe Draper City Council will consider action at their regularly-scheduled meeting on Tuesday, January 5, 2027 at 7:00 PM at Draper City Hall located at 1020 E Pioneer Rd, Draper Utah, 84020.\r\nThe Draper City Council will consider an ordinance, pursuant to Utah Code 10-20-504 and Draper Municipal Code 9-5-060(B), enacting a temporary land use regulation and imposing a 180-day moratorium on land use applications, building permits, zoning administrator interpretations, and other related approvals associated with data centers, data center power plants, and digital infrastructure, as those terms are defined below.\r\nAll interested persons are invited to attend. Persons having questions or comments regarding this item may contact the Draper City Community Development Department at 801-576-6399. Written comments may also be submitted to the Draper City Community Development Department at:\r\n\r\ncommunity.development@draperutah.gov\r\n\r\nor addressed to the Draper City Community Development Department, 1020 E Pioneer Rd, Draper UT, 84020.\r\nIn compliance with the Americans with Disabilities Act, individuals needing special accommodations (including auxiliary communicative aids and services) during this meeting should notify the Draper City Community Development Department.\r\n\r\nDefined Terms\r\nA. 'DATA CENTER' means real and personal property consisting of a building or group of buildings or structures specifically designed or modified to house networked computers, data, data processing equipment, transaction processing equipment, and related infrastructure support equipment, including (but not limited to) any of the following:  \r\n   1. High-density power distribution;  \r\n   2. Cooling and thermal management systems;  \r\n   3. Emergency backup power generation and fuel storage; and  \r\n   4. Electrical substations.  \r\n\tB. 'DATA CENTER POWER PLANT' means a utility-scale facility that generates electric power for consumption by one or more data centers, which facility may store, transmit, and/or distribute electric power by any combination of energy storage, solar energy, thermal energy, or other power conversion technology (including, but not limited to, hydrocarbon-based fuels, geothermal, wind, or other systems) for the primary purpose of supplying power to such data center(s).  \r\n\tC. 'DIGITAL INFRASTRUCTURE' means any electrical, energy, fuel, transmission, or distribution infrastructure supporting data center development, including but not limited to fiber optic cable conduits, high-voltage transmission lines, substations, and/or fuel transmission and distribution lines supportive of a data center and/or a data center power plant.\r\n\r\nDated this 11th Day of December, 2026\r\nAttest: Nicole Smedley, City Recorder",
+      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Nicole Smedley",
+      "contact_email": "nicole.smedley@draperutah.gov",
+      "posted_on": "December 11, 2026 05:06 PM",
+      "attachments": [
+        {
+          "file_name": "CC 1.05 TEMPORARY LAND USE REGULATION AND MORATORIUM.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1532515.pdf",
+          "date_added": "2026/12/11 05:05 PM",
+          "file_id": "1532515"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1128563",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128563.html",
@@ -229,32 +254,6 @@
           "url": "https://www.utah.gov/pmn/files/1521491.pdf",
           "date_added": "2026/11/20 03:13 PM",
           "file_id": "1521491"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1125389",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125389.html",
-      "title": "Notice of Public Hearing: Remi Lane Zoning Map Amendment Request",
-      "event_date": "December 1, 2026 07:00 PM",
-      "event_date_iso": "2026-12-01T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Hearing"
-      ],
-      "agenda_text": "Posted on November 20, 2026 on the Utah Public Notice Website www.utah.gov/pmn/ Draper City Website www.draperutah.gov/news/ and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT\r\n\r\nNOTICE OF PUBLIC HEARING: Remi Lane Zoning Map Amendment Request\r\n\r\nNotice is hereby given that Draper City will hold a public hearing before the City Council consider the above listed request. The property is located at approximately 999 E 13200 S The purpose of the request is to rearrange the existing split zoning of the property, currently zoned both RA1 (Residential Agricultural) and RA2 (Residential Agricultural), to accommodate a future planned subdivision of the property. \r\n\r\nThe hearing will be held at Draper City Hall in the City Council Chambers, on December 1, 2026 at 7:00 p.m.  The complete notice is posted on the Utah Public Notice Website; www.utah.gov/pmn/, Draper City Website; www.draperutah.gov/news/, and at Draper City Hall. \r\n\r\nTo request a copy of the public notice or for additional inquiries contact Todd Draper at (801) 576-6335 or todd.draper@draperutah.gov.  \r\n\r\nDated this 20th day of November, 2026.\r\n\r\nAttest: Nicole Smedley, City Recorder",
-      "meeting_location": "1020 E Pioneer Rd Draper, UT 84020 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Nicole Smedley",
-      "contact_email": "nicole.smedley@draperutah.gov",
-      "posted_on": "November 20, 2026 03:11 PM",
-      "attachments": [
-        {
-          "file_name": "CC 12.1 Remi Lane Zoning Map Amendment Request.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1521487.pdf",
-          "date_added": "2026/11/20 03:11 PM",
-          "file_id": "1521487"
         }
       ],
       "canceled": false

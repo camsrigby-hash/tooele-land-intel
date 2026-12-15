@@ -4,8 +4,34 @@
   "public_body": "City Council",
   "body_id": "1031",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1031.html",
-  "scraped_at": "2026-12-07T21:28:48.288822+00:00",
+  "scraped_at": "2026-12-15T04:33:20.880617+00:00",
   "notices": [
+    {
+      "notice_id": "1129445",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1129445.html",
+      "title": "2027 City of South Jordan City Council Meeting Schedule",
+      "event_date": "January 5, 2027 04:30 PM",
+      "event_date_iso": "2027-01-05T16:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "City Council Study Meetings begin at 4:30 p.m. on the first and third Tuesday of each month. The Study meetings are generally held in the South Jordan City Hall Council Work Room located at 1600 W. Towne Center Drive, South Jordan, Utah. \r\n\r\nRegular City Council Meetings begin at 6:30 p.m. on the first and third Tuesday of each month. Meetings are held at South Jordan City Hall in the Council Chambers located at 1600 West Towne Center Drive, South Jordan, Utah. \r\n\r\nAll meetings are subject to change. Any changes will be noticed as required by law.\r\n\r\nSouth Jordan City\r\nAnna Crookston, CMC\r\nCity Recorder\r\nacrookston@sjc.utah.gov\r\n\r\nTuesday, January 5, 2027\r\nTuesday, January 19, 2027\r\nTuesday, February 2, 2027\r\nTuesday, February 16, 2027\r\nTuesday, March 2, 2027\r\nTuesday, March 16, 2027\r\nTuesday, April 6, 2027\r\nTuesday, April 20, 2026\r\nTuesday, May 4, 2027  \r\nTuesday, May 18, 2027\r\nTuesday, June 1, 2027\r\nTuesday, June 15, 2027\r\nTuesday, July 20, 2027\r\nTuesday, August 3, 2027  \r\nTuesday, August 17, 2027 \r\nTuesday, September 7, 2027\r\nTuesday, September 21, 2027\r\nTuesday, October 5, 2027\r\nTuesday, October 19, 2027\r\nTuesday, November 16, 2027\r\nTuesday, December 7, 2027",
+      "meeting_location": "1600 W. Towne Center Drive South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Anna Crookston",
+      "contact_email": "acrookston@sjc.utah.gov",
+      "posted_on": "December 08, 2026 08:37 AM",
+      "attachments": [
+        {
+          "file_name": "2027 CITY COUNCIL MEETING SCHEDULE_FINAL.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1529175.pdf",
+          "date_added": "2026/12/08 08:36 AM",
+          "file_id": "1529175"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1126757",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126757.html",
@@ -257,39 +283,6 @@
           "url": "https://www.utah.gov/pmn/files/1516546.pdf",
           "date_added": "2026/11/13 12:53 PM",
           "file_id": "1516546"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1121635",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121635.html",
-      "title": "City of South Jordan City Council Budget Meeting",
-      "event_date": "November 10, 2026 07:00 PM",
-      "event_date_iso": "2026-11-10T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "CITY OF SOUTH JORDAN \r\nCITY COUNCIL BUDGET MEETING AGENDA \t\r\nCOUNCIL WORK ROOM\t\r\nTUESDAY, NOVEMBER 10, 2026 at 7:00 p.m. \t\r\n\r\nNotice is hereby given that the South Jordan City Council will hold a Budget Meeting on Tuesday, November 10, 2026, at South Jordan City Hall, in the Council Work Room located at 1600 W. Towne Center Drive, South Jordan, Utah. Individuals with disabilities requesting assistance should contact the City Recorder at least 24 hours prior to the meeting. \r\n\r\nDinner: 6:15 p.m.\r\nBudget Meeting Agenda: 7:00 p.m.\r\nA.\tWelcome, Roll Call, and Introduction: By Mayor, Dawn R. Ramsey\r\nB.\tInvocation: By Director of City Commerce, Brian Preece\r\nC.\tDiscussion Item:\r\nC.1. Fiscal Year 2027-28 Budget. (By City Manager, Dustin Lewis) \r\nADJOURNMENT\r\n\r\nCERTIFICATE OF POSTING\r\nSTATE OF UTAH\t)\r\nCOUNTY OF SALT LAKE\t)\r\nI, Anna Crookston, the duly appointed City Recorder of South Jordan City, Utah, certify that the foregoing City Council Agenda was emailed to at least one newspaper of general circulation within the geographic jurisdiction of the public body. The agenda was also posted at the principal office of the public body and also posted on the Utah State Public Notice Website http://www.utah.gov/pmn/index.html and on South Jordan City's website at www.sjc.utah.gov. Published and posted November 9, 2026.",
-      "meeting_location": "1600 W. Towne Center Drive South Jordan City Hall Council Work Room South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Anna Crookston",
-      "contact_email": "acrookston@sjc.utah.gov",
-      "posted_on": "November 09, 2026 09:11 AM",
-      "attachments": [
-        {
-          "file_name": "11-10-2026 South Jordan City Council Budget Meeting Minutes_FINAL.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1525361.pdf",
-          "date_added": "2026/12/01 07:59 PM",
-          "file_id": "1525361"
-        },
-        {
-          "file_name": "11-10-2026 City Council Budget Meeting Agenda_FINAL.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1512923.pdf",
-          "date_added": "2026/11/09 09:10 AM",
-          "file_id": "1512923"
         }
       ],
       "canceled": false

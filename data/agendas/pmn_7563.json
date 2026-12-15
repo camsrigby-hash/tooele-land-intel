@@ -4,8 +4,25 @@
   "public_body": "Erda Planning Commission",
   "body_id": "7563",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/7563.html",
-  "scraped_at": "2026-12-07T21:26:56.973162+00:00",
+  "scraped_at": "2026-12-15T04:31:29.020215+00:00",
   "notices": [
+    {
+      "notice_id": "1129307",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1129307.html",
+      "title": "**CANCELED*** Erda Planning Commission Meeting",
+      "event_date": "December 8, 2026 07:00 PM",
+      "event_date_iso": "2026-12-08T19:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "****CANCELED Due to Holiday*****\r\nNotice is hereby given that the Planning Commission's Scheduled Meetings on Tuesday December 8th, 2026, and December 22nd, 2026 have been canceled. The Planning Commission will hold their next regularly scheduled meeting on Tuesday January 12th, 2026 at 7:00pm. At the Erda City Office, Erda Fire Station, 2163 W. Erda Way, Erda UT",
+      "meeting_location": "2163 W Erda Way Erda, UT 84074 Show in Apple Maps Show in Google Maps",
+      "contact_name": null,
+      "contact_email": null,
+      "posted_on": "December 07, 2026 03:07 PM",
+      "attachments": [],
+      "canceled": true
+    },
     {
       "notice_id": "1125789",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125789.html",
@@ -320,23 +337,6 @@
         }
       ],
       "canceled": false
-    },
-    {
-      "notice_id": "1097749",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1097749.html",
-      "title": "**CANCELED*** Erda City Planning Commission Meeting",
-      "event_date": "July 28, 2026 07:00 PM",
-      "event_date_iso": "2026-07-28T19:00:00",
-      "notice_types": [
-        "Meeting"
-      ],
-      "agenda_text": "****CANCELED*****Notice is hereby given that the Planning Commission's Scheduled Meeting on Tuesday July 28th, 2026 has been canceled. The Planning Commission will hold their next regularly scheduled meeting on Tuesday August 11th, 2026 at 7:00pm. At the Erda City Office, Erda Fire Station, 2163 W. Erda Way, Erda UT.",
-      "meeting_location": "2361 N 290 W Erda, UT 84074 Show in Apple Maps Show in Google Maps",
-      "contact_name": null,
-      "contact_email": null,
-      "posted_on": "July 27, 2026 10:43 AM",
-      "attachments": [],
-      "canceled": true
     }
   ]
 }

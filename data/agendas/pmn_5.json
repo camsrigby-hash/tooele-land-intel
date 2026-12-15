@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "5",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/5.html",
-  "scraped_at": "2026-12-07T21:31:00.572344+00:00",
+  "scraped_at": "2026-12-15T04:35:33.690719+00:00",
   "notices": [
     {
       "notice_id": "1128405",
@@ -22,7 +22,71 @@
       "contact_name": "Tara Silver",
       "contact_email": "tsilver@spanishfork.org",
       "posted_on": "December 03, 2026 04:58 PM",
-      "attachments": [],
+      "attachments": [
+        {
+          "file_name": "Adopted 11 City Council Minutes 11-17-2026.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1531349.pdf",
+          "date_added": "2026/12/10 01:51 PM",
+          "file_id": "1531349"
+        },
+        {
+          "file_name": "ORD CERTS Dec 8, 2026.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531351.pdf",
+          "date_added": "2026/12/10 01:52 PM",
+          "file_id": "1531351"
+        },
+        {
+          "file_name": "PRESENTATION 2026 Fairgrounds Rates Worksession - Google Slides.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531353.pdf",
+          "date_added": "2026/12/10 01:52 PM",
+          "file_id": "1531353"
+        },
+        {
+          "file_name": "PRESENTATION Community Development.cc.12-8-2026.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531355.pdf",
+          "date_added": "2026/12/10 01:52 PM",
+          "file_id": "1531355"
+        },
+        {
+          "file_name": "PRESENTATION December 8th Transportation Utility Fee (TUF) Presentation - Google Slides.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531357.pdf",
+          "date_added": "2026/12/10 01:52 PM",
+          "file_id": "1531357"
+        },
+        {
+          "file_name": "PRESENTATION Larson Park Zone Change and Preliminary Plat.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531359.pdf",
+          "date_added": "2026/12/10 01:53 PM",
+          "file_id": "1531359"
+        },
+        {
+          "file_name": "PRESENTATION Microsoft Word - SF TUF Study FINAL 10-05-2026.docx.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531361.pdf",
+          "date_added": "2026/12/10 01:53 PM",
+          "file_id": "1531361"
+        },
+        {
+          "file_name": "PRESENTATION Public Works Building - CC Update 12-8-2026 - Google Slides.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531363.pdf",
+          "date_added": "2026/12/10 01:53 PM",
+          "file_id": "1531363"
+        },
+        {
+          "file_name": "PRESENTATION SF 101 Waterwise Council Nov 2026.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531365.pdf",
+          "date_added": "2026/12/10 01:53 PM",
+          "file_id": "1531365"
+        }
+      ],
       "canceled": false
     },
     {

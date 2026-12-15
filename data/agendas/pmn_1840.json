@@ -4,8 +4,103 @@
   "public_body": "Grantsville City Council",
   "body_id": "1840",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1840.html",
-  "scraped_at": "2026-12-07T21:26:19.709009+00:00",
+  "scraped_at": "2026-12-15T04:30:51.632019+00:00",
   "notices": [
+    {
+      "notice_id": "1130723",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130723.html",
+      "title": "Grantsville City Council Regular Meeting and Public Hearing",
+      "event_date": "December 16, 2026 07:00 PM",
+      "event_date_iso": "2026-12-16T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, December 16, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 p.m. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n\r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the November 18, 2026 City Council Regular Meeting\r\n     b.\tApproval of Minutes from the December 2, 2026 City Council Regular Meeting\r\n     c.\tApproval of bills\r\n3.\tConsideration of Ordinance 2026-37 amending Chapter 8-5 of the Grantsville City Code Regarding the Historic Preservation Commission\r\n4.\tPublic Hearing Item: Consideration of Resolution 2026-86 approving amendments to the Fiscal Year 2027 Budget\r\n5.\tConsideration of Ordinance 2026-36 amending Section 5-1-1 of the Grantsville Municipal Code regarding adoption of the International Fire Code and future editions\r\n6.\tCouncil Reports\r\n7.\tClosed Session - (Imminent Litigation, Real Estate Negotiations, Personnel) as needed\r\n8.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "December 11, 2026 07:51 PM",
+      "attachments": [
+        {
+          "file_name": "12.16.2026 City Council Meeting Agenda v1.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1532549.pdf",
+          "date_added": "2026/12/11 07:50 PM",
+          "file_id": "1532549"
+        },
+        {
+          "file_name": "12.16.2026 City Council Packet v1.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1532551.pdf",
+          "date_added": "2026/12/11 07:51 PM",
+          "file_id": "1532551"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1130083",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130083.html",
+      "title": "Notice of Public Hearing",
+      "event_date": "December 16, 2026 07:00 PM",
+      "event_date_iso": "2026-12-16T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "GRANTSVILLE CITY\r\nNOTICE OF PUBLIC HEARING\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENT\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 16, 2026, at 7:00 p.m., or as soon thereafter as the matter may be heard, in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding proposed amendments to the Fiscal Year 2027 budget for the fiscal period beginning July 1, 2026, and ending June 30, 2027, pursuant to Utah Code Sections 10-6-113, 10-6-114, and 10-6-127.\r\n\r\nThe proposed amendments include the following increases in appropriations:\r\n- Youth City Council: An increase of $1,000, from $1,030 to $2,030, for Day on the Hill expenses.\r\n- Veterans Park: An appropriation of $78,000 to restore funding for unexpended Fiscal Year 2026 project amounts.\r\n- Fire Department capital equipment: An increase of $72,411.50 for Jaws of Life rescue equipment, bringing the capital equipment appropriation, including the previously budgeted ladder truck, to $1,755,980.50.\r\n- Parks improvements: An increase of $1,000,000, from $2,614,000 to $3,614,000.\r\n- Grant matching: An appropriation of $2,000,000.\r\n\r\nThe proposed amendments provide $3,151,411.50 in additional program appropriations and include corresponding adjustments to budgeted revenues, use of fund balance, and interfund transfers, including transfers from the General Fund to the Capital Projects Fund. The Jaws of Life, parks improvements, and grant matching appropriations reflect allocations approved by the City Council on December 2, 2026, from water credit proceeds.\r\n\r\nThe proposed amendment schedule is available for public inspection at the Grantsville City Recorder's Office, located at 429 East Main Street, Grantsville, Utah, during regular business hours.\r\n\r\nAll interested persons are invited to attend and will be given an opportunity to speak for or against the proposed amendments or any affected revenue or expenditure item. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov before the hearing.\r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendment.\r\n\r\nIndividuals requiring special accommodations to participate should contact Grantsville City at 435-884-3411 at least 48 hours before the meeting.\r\n\r\nDated this 9th day of December, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "December 09, 2026 07:55 PM",
+      "attachments": [
+        {
+          "file_name": "12.16.2026 Budget Amendment Public Hearing Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1530697.pdf",
+          "date_added": "2026/12/09 07:54 PM",
+          "file_id": "1530697"
+        },
+        {
+          "file_name": "A FY2027 Working Budget - 12.08.2026.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1530699.pdf",
+          "date_added": "2026/12/09 07:54 PM",
+          "file_id": "1530699"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1126483",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126483.html",
+      "title": "Notice of Public Hearing Proposed Water Enterprise Fund Transfer - Fiscal Year 2027",
+      "event_date": "December 2, 2026 07:00 PM",
+      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "GRANTSVILLE CITY\r\n\r\nNOTICE OF PUBLIC HEARING\r\n\r\nPROPOSED WATER ENTERPRISE FUND TRANSFER - FISCAL YEAR 2027\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 2, 2026, at 7:00 p.m. in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding a proposed transfer of funds from the Water Enterprise Fund to the General Fund, pursuant to Utah Code § 10-6-135.5.\r\n\r\nAn interfund transfer is the movement of cash or other financial resources from one fund to another. Grantsville City proposes a one-time transfer of proceeds received from the developer of the Deseret Development for the purchase of Water Credits pursuant to the Master Water Services Agreement approved by Resolution 2025-81.\r\n\r\nThe proposed transfer is intended to provide funding for public safety equipment, grant matching opportunities, wastewater treatment infrastructure, and parks and recreation improvements.\r\n\r\nProposed FY2027 Enterprise Fund Transfer\r\n\r\nDescription\t                                                                                                Amount\r\nOriginating Fund\t                                                                                        Water Enterprise Fund\r\nReceiving Fund\t                                                                                        General Fund\r\nExisting Budgeted Water Fund Expenditures\t                                        $4,256,945.00\r\nProposed Transfer\t                                                                                $18,461,458.25\r\nTotal Proposed Expenditures, Including Transfer\t                                $22,718,403.25\r\nTransfer as a Percentage of Total Enterprise Fund Expenditures\t81.26%\r\n\r\nThe proposed transfer represents 100% of the Water Credit proceeds and approximately 89.28% of the Water Enterprise Fund's combined cash balance as of October 31, 2026.\r\n\r\nProposed Allocation of Transferred Funds\r\n\r\nIntended Use\t                                                          Amount\r\nGrant Matching Funds\t                                          $1,643,535.52\r\nFire Department - Ladder Truck\t                          $1,683,569.00\r\nFire Department - Jaws of Life (2 Sets)\t                  $72,411.50\r\nWastewater Treatment Plant Solar Project\t          $4,450,000.00\r\nParks and Recreation Improvements\t                  $10,611,942.23\r\nTotal Proposed Transfer\t                                          $18,461,458.25\r\n\r\nOf the proposed transfer, $1,683,569.00 is intended to be appropriated for the purchase of a ladder truck for the Grantsville City Fire Department through the proposed FY2027 budget amendment. The remaining $16,777,889.25 is intended to be retained for future appropriations associated with the identified projects.\r\n\r\nApproval of the proposed transfer does not constitute immediate authorization to expend the entire transferred balance. Future expenditures remain subject to applicable budget appropriations and City Council approval.\r\n\r\nEnterprise fund accounting data will be presented during the public hearing. All interested persons are invited to attend and provide comments regarding the proposed transfer and the supporting enterprise fund accounting data.\r\n\r\nThis public hearing will be conducted separately and independently from the public hearing regarding the proposed FY2027 budget amendment.\r\n\r\nWritten comments may be submitted to the City Recorder at afairbourne@grantsvilleut.gov prior to the public hearing.\r\n\r\nIndividuals requiring special accommodations to participate in the public hearing should contact Grantsville City at 435-884-3411 at least 48 hours prior to the meeting.\r\n\r\nDated this 25th day of November, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 25, 2026 01:10 PM",
+      "attachments": [
+        {
+          "file_name": "12.02.2026 Water Credit Money Transfer Public Hearing Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523549.pdf",
+          "date_added": "2026/11/25 01:13 PM",
+          "file_id": "1523549"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1126633",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126633.html",
@@ -75,28 +170,28 @@
       "canceled": false
     },
     {
-      "notice_id": "1126483",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126483.html",
-      "title": "Notice of Public Hearing Proposed Water Enterprise Fund Transfer - Fiscal Year 2027",
-      "event_date": "December 2, 2026 07:00 PM",
-      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_id": "1125609",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125609.html",
+      "title": "Community Development Block Grant (CDBG) First Public Hearing Notice",
+      "event_date": "December 2, 2026 06:45 PM",
+      "event_date_iso": "2026-12-02T18:45:00",
       "notice_types": [
         "Notice",
         "Meeting",
         "Hearing"
       ],
-      "agenda_text": "GRANTSVILLE CITY\r\n\r\nNOTICE OF PUBLIC HEARING\r\n\r\nPROPOSED WATER ENTERPRISE FUND TRANSFER - FISCAL YEAR 2027\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 2, 2026, at 7:00 p.m. in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding a proposed transfer of funds from the Water Enterprise Fund to the General Fund, pursuant to Utah Code § 10-6-135.5.\r\n\r\nAn interfund transfer is the movement of cash or other financial resources from one fund to another. Grantsville City proposes a one-time transfer of proceeds received from the developer of the Deseret Development for the purchase of Water Credits pursuant to the Master Water Services Agreement approved by Resolution 2025-81.\r\n\r\nThe proposed transfer is intended to provide funding for public safety equipment, grant matching opportunities, wastewater treatment infrastructure, and parks and recreation improvements.\r\n\r\nProposed FY2027 Enterprise Fund Transfer\r\n\r\nDescription\t                                                                                                Amount\r\nOriginating Fund\t                                                                                        Water Enterprise Fund\r\nReceiving Fund\t                                                                                        General Fund\r\nExisting Budgeted Water Fund Expenditures\t                                        $4,256,945.00\r\nProposed Transfer\t                                                                                $18,461,458.25\r\nTotal Proposed Expenditures, Including Transfer\t                                $22,718,403.25\r\nTransfer as a Percentage of Total Enterprise Fund Expenditures\t81.26%\r\n\r\nThe proposed transfer represents 100% of the Water Credit proceeds and approximately 89.28% of the Water Enterprise Fund's combined cash balance as of October 31, 2026.\r\n\r\nProposed Allocation of Transferred Funds\r\n\r\nIntended Use\t                                                          Amount\r\nGrant Matching Funds\t                                          $1,643,535.52\r\nFire Department - Ladder Truck\t                          $1,683,569.00\r\nFire Department - Jaws of Life (2 Sets)\t                  $72,411.50\r\nWastewater Treatment Plant Solar Project\t          $4,450,000.00\r\nParks and Recreation Improvements\t                  $10,611,942.23\r\nTotal Proposed Transfer\t                                          $18,461,458.25\r\n\r\nOf the proposed transfer, $1,683,569.00 is intended to be appropriated for the purchase of a ladder truck for the Grantsville City Fire Department through the proposed FY2027 budget amendment. The remaining $16,777,889.25 is intended to be retained for future appropriations associated with the identified projects.\r\n\r\nApproval of the proposed transfer does not constitute immediate authorization to expend the entire transferred balance. Future expenditures remain subject to applicable budget appropriations and City Council approval.\r\n\r\nEnterprise fund accounting data will be presented during the public hearing. All interested persons are invited to attend and provide comments regarding the proposed transfer and the supporting enterprise fund accounting data.\r\n\r\nThis public hearing will be conducted separately and independently from the public hearing regarding the proposed FY2027 budget amendment.\r\n\r\nWritten comments may be submitted to the City Recorder at afairbourne@grantsvilleut.gov prior to the public hearing.\r\n\r\nIndividuals requiring special accommodations to participate in the public hearing should contact Grantsville City at 435-884-3411 at least 48 hours prior to the meeting.\r\n\r\nDated this 25th day of November, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
+      "agenda_text": "COMMUNITY DEVELOPMENT BLOCK GRANT (CDBG)\r\nFIRST PUBLIC HEARING NOTICE\r\n\r\nNotice is hereby given that Grantsville City will hold a public hearing on December 2, 2026 at Grantsville City Hall, located at 429 E Main St., Grantsville Utah, as well as electronically via Zoom at 6:45 p.m. Grantsville City is eligible to apply for funding under the Community Development Block Grant (CDBG) Small Cities Program, a federally funded program administered by the State of Utah, Division of Housing and Community Development (HCD).\r\n\r\nGrantsville City is eligible to apply for CDBG funding provided Grantsville City meets the applicable program requirements.\r\n\r\nThe purpose of the public hearing is to provide citizens with pertinent information about the\r\nCommunity Development Block Grant program and to allow for discussion of possible projects. This public hearing will cover eligible activities, program requirements, and expected funding allocations in the region. The CDBG Program can fund a broad range of activities, including, but not limited to: construction of public works and facilities, e.g., water and sewer lines, fire stations, acquisition of real property, and provision of public services such as food banks or homeless shelters. In the event that Grantsville City chooses to apply for CDBG funding, a second public hearing will be held at a later time to discuss the project. Further information can be obtained by contacting Alexis Stewart at 435-884-4600 or by email at astewart@grantsvilleut.gov.  \r\n\r\nIn compliance with the Americans with Disabilities Act, individuals needing special accommodations (including auxiliary communicative aids and services) during this hearing should notify Alicia Fairbourne at 435-884-4603 or by email at afairbourne@grantsvilleut.gov at 429 E Main St., Grantsville, Utah, 84029 at least three days prior to the hearing. Individuals with speech and/or hearing impairments may call the Relay Utah by dialing 711.\r\nSpanish Relay Utah: 1-888-346-3162.\r\n\r\nPublished on State of Utah's Public Meeting Notice Website - www.utah.gov/pmn on 11/23/2026",
       "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
       "contact_name": "Alicia Fairbourne",
       "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "November 25, 2026 01:10 PM",
+      "posted_on": "November 23, 2026 10:48 AM",
       "attachments": [
         {
-          "file_name": "12.02.2026 Water Credit Money Transfer Public Hearing Notice.pdf",
+          "file_name": "2026 COMMUNITY DEVELOPMENT BLOCK GRANT First Public Hearing Notice.pdf",
           "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523549.pdf",
-          "date_added": "2026/11/25 01:13 PM",
-          "file_id": "1523549"
+          "url": "https://www.utah.gov/pmn/files/1521875.pdf",
+          "date_added": "2026/11/23 10:48 AM",
+          "file_id": "1521875"
         }
       ],
       "canceled": false
@@ -131,33 +226,6 @@
           "url": "https://www.utah.gov/pmn/files/1523807.pdf",
           "date_added": "2026/11/25 05:49 PM",
           "file_id": "1523807"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1125609",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125609.html",
-      "title": "Community Development Block Grant (CDBG) First Public Hearing Notice",
-      "event_date": "December 2, 2026 06:45 PM",
-      "event_date_iso": "2026-12-02T18:45:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "COMMUNITY DEVELOPMENT BLOCK GRANT (CDBG)\r\nFIRST PUBLIC HEARING NOTICE\r\n\r\nNotice is hereby given that Grantsville City will hold a public hearing on December 2, 2026 at Grantsville City Hall, located at 429 E Main St., Grantsville Utah, as well as electronically via Zoom at 6:45 p.m. Grantsville City is eligible to apply for funding under the Community Development Block Grant (CDBG) Small Cities Program, a federally funded program administered by the State of Utah, Division of Housing and Community Development (HCD).\r\n\r\nGrantsville City is eligible to apply for CDBG funding provided Grantsville City meets the applicable program requirements.\r\n\r\nThe purpose of the public hearing is to provide citizens with pertinent information about the\r\nCommunity Development Block Grant program and to allow for discussion of possible projects. This public hearing will cover eligible activities, program requirements, and expected funding allocations in the region. The CDBG Program can fund a broad range of activities, including, but not limited to: construction of public works and facilities, e.g., water and sewer lines, fire stations, acquisition of real property, and provision of public services such as food banks or homeless shelters. In the event that Grantsville City chooses to apply for CDBG funding, a second public hearing will be held at a later time to discuss the project. Further information can be obtained by contacting Alexis Stewart at 435-884-4600 or by email at astewart@grantsvilleut.gov.  \r\n\r\nIn compliance with the Americans with Disabilities Act, individuals needing special accommodations (including auxiliary communicative aids and services) during this hearing should notify Alicia Fairbourne at 435-884-4603 or by email at afairbourne@grantsvilleut.gov at 429 E Main St., Grantsville, Utah, 84029 at least three days prior to the hearing. Individuals with speech and/or hearing impairments may call the Relay Utah by dialing 711.\r\nSpanish Relay Utah: 1-888-346-3162.\r\n\r\nPublished on State of Utah's Public Meeting Notice Website - www.utah.gov/pmn on 11/23/2026",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "November 23, 2026 10:48 AM",
-      "attachments": [
-        {
-          "file_name": "2026 COMMUNITY DEVELOPMENT BLOCK GRANT First Public Hearing Notice.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1521875.pdf",
-          "date_added": "2026/11/23 10:48 AM",
-          "file_id": "1521875"
         }
       ],
       "canceled": false
@@ -286,65 +354,6 @@
           "url": "https://www.utah.gov/pmn/files/1502961.pdf",
           "date_added": "2026/10/16 10:24 PM",
           "file_id": "1502961"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1115709",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1115709.html",
-      "title": "Notice of Public Hearing",
-      "event_date": "October 21, 2026 07:00 PM",
-      "event_date_iso": "2026-10-21T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "GRANTSVILLE CITY\r\nNOTICE OF PUBLIC HEARING\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENTS\r\n\r\nNOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, October 21, 2026, at 7:00 p.m., or as soon thereafter as the matter may be heard, at the Council Chambers of Grantsville City Hall, located at 429 E. Main Street, Grantsville, Utah and electronically via Zoom, to receive public comment regarding proposed amendments to the City's Fiscal Year 2027 budget, covering July 1, 2026, through June 30, 2027.\r\n\r\nThe public hearing will be conducted pursuant to Utah Code Sections 10-6-127, 10-6-113, and 10-6-114.\r\n\r\nThe proposed amendments include increased appropriations for general government professional services, dues and fees; library employee appreciation and grant expenditures; rodeo expenses; Building Department computer software; Community Development grant expenses; and Planning Commission stipends. The amendments also include reductions to Parks and Recreation and Cemetery salary appropriations, increases to Water and Sewer salary appropriations, a corresponding reduction to the Water capital water line project appropriation, and a reduction to the Sewer contribution to fund balance.\r\n\r\nThe proposed budget increases the amount budgeted for use of General Fund balance from $1,593,698 to $1,665,104, an increase of $71,406. The total Water and Sewer fund budgets remain unchanged, with adjustments to appropriations within those funds.\r\n\r\nCopies of the proposed budget amendments will be available for public inspection before the hearing at Grantsville City Hall, located at 429 E. Main Street, Grantsville, Utah and on the City's website at www.grantsvilleut.gov.\r\n\r\nAll interested persons are invited to attend the public hearing and will be given an opportunity to speak for or against the proposed amendments, including any affected revenue or expenditure item. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov before the hearing. Written comments must be received prior to 12:00 p.m. on the day of the meeting. \r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendments.\r\n\r\n\r\nDated this 14th day of October, 2026.\r\nAlicia Fairbourne\r\nGrantsville City Recorder",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "October 14, 2026 06:32 PM",
-      "attachments": [
-        {
-          "file_name": "10.21.2026 Public Hearing Notice Budget Amendment.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1501539.pdf",
-          "date_added": "2026/10/14 06:30 PM",
-          "file_id": "1501539"
-        },
-        {
-          "file_name": "A FY2027 Working Budget - 10.14.2026.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1501541.pdf",
-          "date_added": "2026/10/14 06:30 PM",
-          "file_id": "1501541"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1114105",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1114105.html",
-      "title": "Notice of Possible Quorum",
-      "event_date": "October 9, 2026 03:00 PM",
-      "event_date_iso": "2026-10-09T15:00:00",
-      "notice_types": [
-        "Notice"
-      ],
-      "agenda_text": "PUBLIC NOTICE\r\nMural Dedication - Possible Quorum of City Council\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that a mural dedication is scheduled on Friday, October 9, 2026 at 3:00 PM at Interstate 80 - Exit 84 (Grantsville / Tooele).\r\n\r\nMembers of the City Council are invited to attend this event, and a quorum of the City Council may be present. No formal meeting would be convened, and no city business will be acted upon during the dedication.\r\n\r\n\r\nAlicia Fairbourne\r\nGrantsville City Recorder\r\n\r\nPosted on October 8, 2026 in accordance with the Utah Open and Public Meetings Act.",
-      "meeting_location": "I-80 / Exit 84 Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "October 08, 2026 04:03 PM",
-      "attachments": [
-        {
-          "file_name": "Possible Quorum Present - Salt and Pepper Mural Dedication.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1499027.pdf",
-          "date_added": "2026/10/08 04:02 PM",
-          "file_id": "1499027"
         }
       ],
       "canceled": false

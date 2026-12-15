@@ -4,8 +4,33 @@
   "public_body": "Planning Commission",
   "body_id": "1151",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1151.html",
-  "scraped_at": "2026-12-07T21:29:25.205167+00:00",
+  "scraped_at": "2026-12-15T04:33:58.337534+00:00",
   "notices": [
+    {
+      "notice_id": "1130319",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130319.html",
+      "title": "Planning Commision Meeting",
+      "event_date": "December 16, 2026 06:00 PM",
+      "event_date_iso": "2026-12-16T18:00:00",
+      "notice_types": [
+        "Meeting"
+      ],
+      "agenda_text": "PLANNING COMMISSION AGENDA\r\nWednesday, December 16, 2026\r\n\r\nNOTICE IS HEREBY GIVEN that the Herriman Planning Commission shall assemble for a\r\nmeeting in the City Council Chambers, located at\r\n5355 WEST HERRIMAN MAIN STREET, HERRIMAN, UTAH\r\n\r\n6:00 PM WORK MEETING (Fort Herriman Conference Room)\r\n1.\tCommission Business\r\n\r\n1.1.\tReview of City Council Decisions \r\n\r\n1.2.\tReview of Agenda Items - Planning Staff\r\n\r\n1.3.\tReview and discuss ethical standards, conflict of interest requirements, and disclosure responsibilities for Planning Commission members. - Rulon Hopkins, City Attorney\r\n\r\n2.\tAdjournment\r\n7:00 PM REGULAR PLANNING COMMISSION MEETING (Council Chambers)\r\n3.\tCall to Order\r\n\r\n3.1.\tInvocation, Thought, Reading and/or Pledge of Allegiance\r\n\r\n3.2.\tRoll Call\r\n\r\n3.3.\tConflicts of Interest\r\n\r\n3.4.\tApproval of Minutes for the November 04, 2026, Planning Commission Meeting\r\n\r\n4.\tLegislative Items \r\nLegislative items are recommendations to the City Council. Broad public input will be taken and considered on each item. All legislative items recommended at this meeting will be scheduled for a decision at the next available City Council meeting. \r\n4.1.\tReview and consider a request to amend Chapter 10-24 and 10-36 to address I-ADU minimum lot standards and correct conflicting code items. (Public Hearing)\r\nCity File No: Z2026-157\r\n\r\n4.2.\tReview and consider a request to amend the amended and restated master development agreement (ARMDA) for the South Hills master planned community to include (2) bank and financial institutions. (Public Hearing)\r\nApplicant: Craig Martin and Alex Dahlstrom\r\nCity File No: M2026-143\r\n\r\n5.\tChair and Commission Comments\r\n\r\n6.\tFuture Meetings\r\n\r\n6.1.\tNext Planning Commission Meeting: January 6, 2027\r\n\r\n6.2.\tNext City Council Meeting: January 13, 2027\r\n\r\n7.\tAdjournment\r\n\r\nIn accordance with the Americans with Disabilities Act, Herriman City will make reasonable accommodation for participation in the meeting. Request assistance by contacting Herriman City at (801) 446-5323 and provide at least 48 hours advance notice of the meeting.\r\nELECTRONIC PARTICIPATION: Members of the City Council may participate electronically via telephone, Skype, or other electronic means during this meeting.\r\nPUBLIC COMMENT POLICY AND PROCEDURE: The purpose of public comment is to allow citizens to address items on the agenda. Citizens requesting to address the Commission will be asked to complete a written comment form and present it to the City Recorder. In general, the chair will allow an individual three minutes to address the Commission. A spokesperson, recognized as representing a group in attendance, may be allowed up to five minutes. This policy also applies to all public hearings. \r\nI, Angela Hansen, certify the foregoing agenda was emailed to at least one newspaper of general circulation within the geographic jurisdiction of the public body, at the principal office of the public body, on the Utah State Public Notice website www.utah.gov/pmn/index.html and on Herriman City's website at www.herriman.gov  Posted and dated this 10th day of December, 2026 Angela Hansen, Deputy City Recorder",
+      "meeting_location": "5355 W Herriman Main Street Herriman City, UT 84096-5635 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Angela Hansen",
+      "contact_email": "anhansen@herriman.gov",
+      "posted_on": "December 10, 2026 02:34 PM",
+      "attachments": [
+        {
+          "file_name": "2026_12_16 PC Packet.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1531407.pdf",
+          "date_added": "2026/12/10 02:34 PM",
+          "file_id": "1531407"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1126016",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126016.html",
@@ -303,52 +328,6 @@
           "url": "https://www.utah.gov/pmn/files/1474121.pdf",
           "date_added": "2026/08/13 10:19 AM",
           "file_id": "1474121"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1098495",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1098495.html",
-      "title": "Planning Commision Meeting",
-      "event_date": "August 5, 2026 06:00 PM",
-      "event_date_iso": "2026-08-05T18:00:00",
-      "notice_types": [
-        "Meeting"
-      ],
-      "agenda_text": "PLANNING COMMISSION AGENDA\r\nWednesday, August 05, 2026\r\n\r\nNOTICE IS HEREBY GIVEN that the Herriman Planning Commission shall assemble for a\r\nmeeting in the City Council Chambers, located at\r\n5355 WEST HERRIMAN MAIN STREET, HERRIMAN, UTAH \r\n\r\n6:00 PM WORK MEETING (Fort Herriman Conference Room)\r\n1.\tCommission Business\r\n\r\n1.1.\tAnnual Election of Planning Commission Chair and Vice-Chair for One-Year Term\r\n\r\n1.2.\tReview of City Council Decisions - Michael Maloy, Planning Director\r\n\r\n1.3.\tReview of Agenda Items - Planning Staff\r\n\r\n1.4.\tReview and discuss pending amendments to the Herriman Land Development Code (Title 10) to ensure compliance with Utah Code and implementation of the Herriman City General Plan - Michael Maloy, AICP, Planning Director\r\n\r\n2.\tAdjournment\r\n\r\n7:00 PM REGULAR PLANNING COMMISSION MEETING (Council Chambers)\r\n3.\tCall to Order\r\n\r\n3.1.\tInvocation, Thought, Reading and/or Pledge of Allegiance\r\n\r\n3.2.\tRoll Call\r\n\r\n3.3.\tConflicts of Interest\r\n\r\n3.4.\tApproval of Minutes for the July 01, 2026 Planning Commission Meeting\r\nhttps://herrimancity-meeting-files-pc.s3.us-west-1.amazonaws.com/2026-8-5/Item+3.4+-+2026_07_01+PC+Minutes+Draft.pdf\r\n\r\n4.\tAdministrative Items \r\nAdministrative items are reviewed based on standards outlined in the ordinance. Public comment may be taken on relevant and credible evidence regarding the application compliance with the ordinance.\r\n\r\n4.1.\tReview and consider approval of a Conditional Use Permit for a 'Conference and Reception Center' (i.e., Haven Event Center) at 6087 W 11800 South in the C-2 Commercial Zone.\r\nApplicant: Swen Nielsen, Real Estate Essentials (authorized agent)\r\nAcreage: (+/-)1.46 (5,824 sf lease)\r\nFile No: C2026-079\r\nhttps://herrimancity-meeting-files-pc.s3.us-west-1.amazonaws.com/2026-8-5/Item+4.1+-+Staff+Report.pdf\r\n\r\n4.2.\t Review and consider approval of a Conditional Use Permit for a 'Medical Service' (i.e., Intermountain Health Bingham Canyon Clinic) located at 5121 W Denali Park Drive in the C-2 Commercial Zone.\r\nApplicant: Alex Booth (project architect, authorized agent)\r\nAcreage: (+/-)5.33 acres\r\nFile No: C2026-071\r\nhttps://herrimancity-meeting-files-pc.s3.us-west-1.amazonaws.com/2026-8-5/Item+4.2+-+Staff+Report.pdf\r\n\r\n4.3.\tReview and consider approval of a Conditional Use Permit for a 'Daycare/Preschool Center' (i.e., Sneaker Club Preschool) at 6089 W 11800 South, Suite 3, in the C-2 Commercial Zone.\r\nApplicant: Jenny Ellermeier (authorized agent)\r\nAcres: (+/-)1.46\r\nFile No: C2026-103\r\nhttps://herrimancity-meeting-files-pc.s3.us-west-1.amazonaws.com/2026-8-5/Item+4.3+-+Staff+Report.pdf\r\n\r\n5.\tChair and Commission Comments\r\n\r\n6.\tFuture Meetings\r\n\r\n6.1.\tNext City Council Meeting: August 12, 2026\r\n\r\n6.2.\tNext Planning Commission Meeting: August 19, 2026\r\n\r\n7.\tAdjournment\r\nIn accordance with the Americans with Disabilities Act, Herriman City will make reasonable accommodation for participation in the meeting. Request assistance by contacting Herriman City at (801) 446-5323 and provide at least 48 hours advance notice of the meeting.\r\nELECTRONIC PARTICIPATION: Members of the City Council may participate electronically via telephone, Skype, or other electronic means during this meeting.\r\nPUBLIC COMMENT POLICY AND PROCEDURE: The purpose of public comment is to allow citizens to address items on the agenda. Citizens requesting to address the Commission will be asked to complete a written comment form and present it to the City Recorder. In general, the chair will allow an individual three minutes to address the Commission. A spokesperson, recognized as representing a group in attendance, may be allowed up to five minutes. This policy also applies to all public hearings. \r\nI, Angela Hansen, certify the foregoing agenda was emailed to at least one newspaper of general circulation within the geographic jurisdiction of the public body, at the principal office of the public body, on the Utah State Public Notice website www.utah.gov/pmn/index.html and on Herriman City's website at www.herriman.gov  Posted and dated this 30th day of July 2026 Angela Hansen, Deputy City Recorder",
-      "meeting_location": "5355 W Herriman Main Street Herriman City, UT 84096 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Angela Hansen",
-      "contact_email": "anhansen@herriman.gov",
-      "posted_on": "July 30, 2026 03:42 PM",
-      "attachments": [
-        {
-          "file_name": "2026_08_05 PCM.MP3",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1472043.MP3",
-          "date_added": "2026/08/10 09:26 AM",
-          "file_id": "1472043"
-        },
-        {
-          "file_name": "2026_08_05 PCWM.MP3",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1472045.MP3",
-          "date_added": "2026/08/10 09:26 AM",
-          "file_id": "1472045"
-        },
-        {
-          "file_name": "2026_08_05 PC Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1483473.pdf",
-          "date_added": "2026/09/03 07:54 AM",
-          "file_id": "1483473"
-        },
-        {
-          "file_name": "2026_08_05 PC Agenda Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1467909.pdf",
-          "date_added": "2026/07/30 03:42 PM",
-          "file_id": "1467909"
         }
       ],
       "canceled": false

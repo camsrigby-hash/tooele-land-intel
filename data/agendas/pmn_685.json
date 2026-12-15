@@ -4,8 +4,66 @@
   "public_body": "City Council",
   "body_id": "685",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/685.html",
-  "scraped_at": "2026-12-07T21:27:09.284604+00:00",
+  "scraped_at": "2026-12-15T04:31:41.431387+00:00",
   "notices": [
+    {
+      "notice_id": "1130685",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130685.html",
+      "title": "Tooele City Council Business Meeting",
+      "event_date": "December 16, 2026 05:30 PM",
+      "event_date_iso": "2026-12-16T17:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting"
+      ],
+      "agenda_text": "PUBLIC NOTICE\r\n\r\nNotice is hereby given that the Tooele City Council will meet in a Business Meeting on Wednesday, December 16, 2026 at the hour of 5:30 p.m. The meeting will be held in the Tooele City Hall Council Chambers, located at 90 North Main Street, Tooele, Utah. The complete public notice is posted on the Utah Public Notice Website www.utah.gov, the Tooele City Website www.tooelecity.gov, and at Tooele City Hall. To request a copy of the public notice or for additional inquiries please contact Shilo Baker, City Recorder at (435) 843-2111 or shilob@tooelecity.gov. \r\n\r\nTooele City public meetings may be recorded and transcribed for documentation and quality assurance purposes. By attending this meeting, you consent to being recorded.  If you do not consent, we encourage you to join the City Council meeting electronically by visiting the Tooele City YouTube Channel, at https://www.youtube.com/@tooelecity or by going to YouTube.com and searching 'Tooele City Channel'. If you are attending electronically and would like to submit a written comment for the public comment period or for a public hearing item, please email cmpubliccomment@tooelecity.gov.  If submission by email is not an option, written comments may be submitted to the City Recorder.  Written comments must be submitted no later than the day prior to the meeting.  Written comments will be addressed at the designated points in the meeting.\r\n\r\nAGENDA\r\n\r\n1.\tPledge of Allegiance\r\n\r\n2.\tRoll Call\r\n\r\n3.\tRecognition of Justin Brady's Service on the Tooele City Council\r\n\r\n4.\tPublic Comment Period\r\nThe Public Comment Period is an opportunity for residents to address the City Council. Comments will be limited to no more than three (3) minutes per person unless additional time is authorized by the Governing Body.\r\n\r\n5.\tAudit Presentation\r\nPresented by Larson and Company, Certified Public Accountants\r\n\r\n6.\tState Funded Grant for Court Victim Advocates\r\nPresented by Velynn Matson, Tooele Victim Advocate\r\n\r\n7.\tOrdinance 2026-35 An Ordinance of the Tooele City Council Establishing the Dates, Times, and Places of its Public Meetings in 2027.\r\nPresented by Shilo Baker, City Recorder\r\n\r\n8.\tResolution 2026-91 A Resolution of the Tooele City Council Authorizing a Change of Workers' Compensation Insurance Provider to the Utah Local Governments Trust and Authorizing the Mayor to Execute a Binding Agreement and Payment for Coverage Effective January 1, 2027, and Thereafter if Renewed. \r\nPresented by Kami Perkins, Human Resources Director\r\n\r\n9.\tInvoices & Purchase Orders\r\nPresented by Shilo Baker, City Recorder\r\n\r\n10.\tMinutes\r\n~December 2, 2026 Business Meeting Minutes\r\n\r\n11.\tCity Council Midterm Vacancy Interviews\r\n\r\n12.\tVote on City Council Appointment\r\n\r\n13.\tAdjourn\r\n\r\n\t\t\t\t\t \r\nShilo Baker, Tooele City Recorder\r\n\r\nPursuant to the Americans with Disabilities Act, individuals needing special accommodations should notify Shilo Baker, Tooele City Recorder, at (435) 843-2111 or shilob@tooelecity.gov, prior to the meeting.",
+      "meeting_location": "90 North Main Street Tooele, UT 84074 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Clarissa Pankratz",
+      "contact_email": "clarissap@tooelecity.gov",
+      "posted_on": "December 11, 2026 04:25 PM",
+      "attachments": [
+        {
+          "file_name": "12.16.2026_CCAgenda.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1532483.pdf",
+          "date_added": "2026/12/11 04:24 PM",
+          "file_id": "1532483"
+        },
+        {
+          "file_name": "12.16.2026_CCPacket.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1532485.pdf",
+          "date_added": "2026/12/11 04:25 PM",
+          "file_id": "1532485"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1130673",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130673.html",
+      "title": "City Council Work Meeting Cancelled",
+      "event_date": "December 16, 2026 05:30 PM",
+      "event_date_iso": "2026-12-16T17:30:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "PUBLIC NOTICE\r\n\r\nNotice is Hereby Given that the Tooele City Council Work Meeting Scheduled for Wednesday, December 16, 2026 at 5:30 p.m., has been Cancelled. The Tooele City Council Business Meeting will be held on December 16, 2026 at 5:30 p.m.",
+      "meeting_location": "90 North Main Street Tooele, UT 84074 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Clarissa Pankratz",
+      "contact_email": "clarissap@tooelecity.gov",
+      "posted_on": "December 11, 2026 03:48 PM",
+      "attachments": [
+        {
+          "file_name": "12.16.2026_WKAgenda_Cancelled.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1532465.pdf",
+          "date_added": "2026/12/11 03:47 PM",
+          "file_id": "1532465"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1126523",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126523.html",
@@ -320,88 +378,6 @@
           "url": "https://www.utah.gov/pmn/files/1502731.pdf",
           "date_added": "2026/10/16 01:12 PM",
           "file_id": "1502731"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1112601",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1112601.html",
-      "title": "Tooele City Council Business Meeting",
-      "event_date": "October 7, 2026 07:00 PM",
-      "event_date_iso": "2026-10-07T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "PUBLIC NOTICE\r\n\r\nNotice is hereby given that the Tooele City Council will meet in a Business Meeting on Wednesday, October 7, 2026 at 7:00 p.m.  The meeting will be held in the Tooele City Hall Council Chambers, located at 90 North Main Street, Tooele, Utah. The complete public notice is posted on the Utah Public Notice Website www.utah.gov, the Tooele City Website www.tooelecity.gov, and at Tooele City Hall. To request a copy of the public notice or for additional inquiries please contact Shilo Baker, City Recorder at (435) 843-2111 or shilob@tooelecity.gov. \r\n\r\nTooele City public meetings may be recorded and transcribed for documentation and quality assurance purposes. By attending this meeting, you consent to being recorded.  If you do not consent, we encourage you to join the City Council meeting electronically by visiting the Tooele City YouTube Channel, at https://www.youtube.com/@tooelecity or by going to YouTube.com and searching 'Tooele City Channel'. If you are attending electronically and would like to submit a written comment for the public comment period or for a public hearing item, please email cmpubliccomment@tooelecity.gov.  If submission by email is not an option, written comments may be submitted to the City Recorder.  Written comments must be submitted no later than the day prior to the meeting.  Written comments will be addressed at the designated points in the meeting.\r\n\r\nAGENDA\r\n\r\n1.\tPledge of Allegiance\r\n\r\n2.\tRoll Call\r\n\r\n3.\tAmerica250 Tribute - Tooele County Quilters\r\n\r\n4.\tDomestic Violence Awareness Month Proclamation 2026\r\nPresented by Mayor Manzione\r\n\r\n5.\tPublic Comment Period\r\nThe Public Comment Period is an opportunity for residents to address the City Council. Comments will be limited to no more than three (3) minutes per person unless additional time is authorized by the Governing Body.\r\n\r\n6.\tPublic Hearing and Motion on Resolution 2026-74 A Resolution of the Tooele City Council Approving Budget Amendments for Fiscal Year 2026-2027.\r\nPresented by Shannon Wimmer, Finance Director\r\n\r\n7.\tPublic Hearing and Motion on Ordinance 2026-26 An Ordinance of Tooele City Amending Tooele City Code Section 7-26-2(3)(a) Regarding Water Rights Conveyance Requirements and Depletion Rates for Interior Uses for New Development. \r\nPresented by Paul Hansen, City Engineer\r\n\r\n8.\tOrdinance 2026-28 An Ordinance of Tooele City Amending the Tooele City Policies and Procedures Manual.\r\nPresented by Kami Perkins, Human Resources Director\r\n\r\n9.\tResolution 2026-75 A Resolution of the Tooele City Council Approving a $500,000.00 Contingency Amount for the Agreement with COP Construction, LLC, for the Water Reclamation Facility Upgrades Construction Project.\r\nPresented by Nathan Farrer, Public Works Director\r\n\r\n10.\tResolution 2026-76 A Resolution of the Tooele City Council Approving Change Order No. 2 to the Agreement with Black Forest Paving, LLC, for the 2026 Roadway Maintenance Project, Schedule C, for Road Repairs Involving Waterline Patches\r\nPresented by Nathan Farrer, Public Works Director\r\n\r\n11.\tInvoices & Purchase Orders\r\nPresented by Shilo Baker, City Recorder\r\n\r\n12.\tMinutes\r\n~ September 16, 2026 City Council Work Meeting Minutes\r\n~ September 16, 2026 City Council Business Meeting Minutes\r\n\r\n13.\tAdjourn\r\n\t\t\t\t\t \r\nShilo Baker, Tooele City Recorder\r\n\r\nPursuant to the Americans with Disabilities Act, individuals needing special accommodations should notify Shilo Baker, Tooele City Recorder, at (435) 843-2111 or shilob@tooelecity.gov, prior to the meeting.",
-      "meeting_location": "90 North Main Street Tooele, UT 84074 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Clarissa Pankratz",
-      "contact_email": "clarissap@tooelecity.gov",
-      "posted_on": "October 02, 2026 05:03 PM",
-      "attachments": [
-        {
-          "file_name": "10.07.2026_CCAudio.mp3",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1498593.mp3",
-          "date_added": "2026/10/08 10:55 AM",
-          "file_id": "1498593"
-        },
-        {
-          "file_name": "10.07.2026_CCMinutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1511461.pdf",
-          "date_added": "2026/11/05 09:40 AM",
-          "file_id": "1511461"
-        },
-        {
-          "file_name": "10.07.2026_CCAgenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1496249.pdf",
-          "date_added": "2026/10/02 05:02 PM",
-          "file_id": "1496249"
-        },
-        {
-          "file_name": "10.07.2026_CCPacket.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1496251.pdf",
-          "date_added": "2026/10/02 05:02 PM",
-          "file_id": "1496251"
-        },
-        {
-          "file_name": "10.07.2026_Public Materials Distributed-Presented at CC Meeting.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1500917.pdf",
-          "date_added": "2026/10/13 07:08 PM",
-          "file_id": "1500917"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1111711",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1111711.html",
-      "title": "Notice of Public Hearing to Consider FY27 Budget Amendments",
-      "event_date": "October 7, 2026 07:00 PM",
-      "event_date_iso": "2026-10-07T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "Public Notice\r\n\r\nNotice is hereby given that the Tooele Council of Tooele City, Utah, will hold a Public Hearing to consider approving budget amendments for fiscal year 2026-2027. The hearing will be held on Wednesday, October 7, 2026, at 7:00 p.m. The meeting will be held at the Tooele City Hall Council Chambers, located at 90 North Main Street, Tooele, Utah.\r\n\r\nTooele City public meetings may be recorded and transcribed for documentation and quality assurance purposes. By attending this meeting, you consent to being recorded. If you do not consent, we encourage you to join the City Council meeting electronically by visiting the Tooele City YouTube Channel, at https://www.youtube.com/@tooelecity or by going to YouTube.com and searching 'Tooele City Channel'. If you are attending electronically and would like to submit a written comment for the public comment period or for a public hearing item, please email cmpubliccomment@tooelecity.gov. If submission by email is not an option, written comments may be submitted to the City Recorder. Written comments must be submitted by 11:59 p.m. the day before the hearing. Written comments will be addressed at the designated points in the meeting.\r\n\r\nPursuant to the Americans with Disabilities Act, individuals needing special accommodations should notify Shilo Baker, Tooele City Recorder, at 435-843-2113 or shilob@tooelecity.gov, prior to the meeting.",
-      "meeting_location": "90 North Main Street Tooele, UT 84074 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Clarissa Pankratz",
-      "contact_email": "clarissap@tooelecity.gov",
-      "posted_on": "September 29, 2026 03:34 PM",
-      "attachments": [
-        {
-          "file_name": "10.07.2026 Public Notice to Consider FY 2026–2027 Budget Amendments 09292026.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1494457.pdf",
-          "date_added": "2026/09/29 03:32 PM",
-          "file_id": "1494457"
         }
       ],
       "canceled": false
