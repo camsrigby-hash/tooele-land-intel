@@ -1,6 +1,6 @@
 {
   "workflow_name": "geocode",
-  "ran_at": "2026-12-07T22:09:09Z",
+  "ran_at": "2026-12-15T05:37:06Z",
   "status": "success",
   "items_processed": null,
   "notes": "geocode_items.py 4-strategy pass"
