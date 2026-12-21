@@ -4,8 +4,67 @@
   "public_body": "Grantsville City Planning Commission",
   "body_id": "1841",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1841.html",
-  "scraped_at": "2026-12-15T04:31:03.989937+00:00",
+  "scraped_at": "2026-12-21T17:36:36.971923+00:00",
   "notices": [
+    {
+      "notice_id": "1132135",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1132135.html",
+      "title": "Planning Commission Regular Meeting January 5, 2027",
+      "event_date": "January 5, 2027 06:00 PM",
+      "event_date_iso": "2027-01-05T18:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "PUBLIC NOTICE\r\nJanuary 5, 2027\r\nThe Grantsville City Planning Commission will hold a Regular Meeting at 7:00 p.m. on Tuesday, January 5, 2027 at 429 East Main Street, Grantsville, UT 84029. The agenda is as follows:\r\nROLL CALL\r\nPLEDGE OF ALLEGIANCE AGENDA\r\n1. Nomination and election of the Planning Commission Chair for the 2027 calendar year.\r\n2. Nomination and election of the Planning Commission Vice Chair for the 2027 calendar year.\r\n3. Training presented by the Utah Office of the Property Rights Ombudsman.\r\n4. Presentation, Discussion and Consideration: Consideration of a request for a Plat Extension for the Wells Crossing Phase 6 Subdivision.\r\n5. Approval of the minutes from the November 17, 2026, and December 1, 2026, Planning Commission\r\nRegular meetings.\r\n6. Report from City Staff\r\n7. Open Forum for Planning Commissioners.\r\n8. Report from City Council.\r\n9. Adjourn.\r\nShelby Moore\r\nPlanning and Zoning Administrator\r\nELECTRONIC PARTICIPATION\r\nJoin Zoom Meeting https://us02web.zoom.us/j/4358843411 By Phone: 1-253-215-8782\r\nMeeting ID: 435 884 3411\r\nScan to join the Zoom meeting.\r\nCERTIFICATE OF POSTING: This agenda was posted on the Grantsville City Hall Notice Boards, the State Public Notice website at https://www.utah.gov/pmn/index.html, and the Grantsville City website at www.grantsvilleut.gov.\r\n429 East Main Street, Grantsville, UT 84029 Phone: (435) 884-1674 - Fax: (435) 884-0426\r\nwww.Grantsvilleut.gov",
+      "meeting_location": "429 E Main Street Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Shelby Moore",
+      "contact_email": "smoore@grantsvilleut.gov",
+      "posted_on": "December 18, 2026 02:08 PM",
+      "attachments": [
+        {
+          "file_name": "2027.01.05 - PC Agenda...pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1535897.pdf",
+          "date_added": "2026/12/18 02:07 PM",
+          "file_id": "1535897"
+        },
+        {
+          "file_name": "2027.01.05 - Public Notice - Wells Crossing Plat Extension.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1535899.pdf",
+          "date_added": "2026/12/18 02:08 PM",
+          "file_id": "1535899"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1132139",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1132139.html",
+      "title": "2027 Planning Commission Annual Meeting Schedule",
+      "event_date": "January 1, 2027 07:00 PM",
+      "event_date_iso": "2027-01-01T19:00:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "GRANTSVILLE CITY PLANNING COMMISSION \r\nNOTICE OF ANNUAL MEETING SCHEDULE - 2027 \r\nThe public is hereby given notice that, in accordance with the Utah Open and Public Meetings \r\nAct, the Grantsville City Planning Commission will hold its regular meetings on the first and \r\nthird Tuesday of each month during the 2027 calendar year. \r\nMEETING LOCATION & TIME \r\nGrantsville City Hall \r\n429 East Main Street \r\nGrantsville, Utah 84029 \r\n7:00 p.m. \r\n2027 MEETING SCHEDULE \r\nMonth \r\nMeeting Dates \r\nJanuary \r\nFebruary \r\nJanuary 5 & 19 \r\nFebruary 2 & 16 \r\nMarch \r\nApril \r\nMarch 2 & 16 \r\nApril 6 & 20 \r\nMay \r\nJune \r\nMay 4 & 18 \r\nJune 1 & 15 \r\nJuly \r\nAugust \r\nJuly 6 & 20 \r\nAugust 3 & 17 \r\nSeptember \r\nOctober \r\nSeptember 7 & 21 \r\nOctober 5 & 19 \r\nNovember \r\nDecember \r\nNovember 2 & 16 \r\nDecember 7 & 21 \r\nMeeting dates, times, and locations are subject to change. Notice of any changes, cancellations, \r\nor special meetings will be provided in accordance with Utah State Code.  \r\nMeeting agendas and public notices will be available on the Grantsville City website and the \r\nUtah Public Notice Website. \r\nDATED this 15th day of December, 2026. \r\nShelby Moore \r\nGrantsville City Planning and Zoning Administrator",
+      "meeting_location": "429 E Main Street Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Shelby Moore",
+      "contact_email": "smoore@grantsvilleut.gov",
+      "posted_on": "December 18, 2026 02:16 PM",
+      "attachments": [
+        {
+          "file_name": "2027 Planning Commission Meeting Schedule Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1535905.pdf",
+          "date_added": "2026/12/18 02:16 PM",
+          "file_id": "1535905"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1128067",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1128067.html",
@@ -23,6 +82,13 @@
       "contact_email": "smoore@grantsvilleut.gov",
       "posted_on": "December 03, 2026 11:25 AM",
       "attachments": [
+        {
+          "file_name": "2026.12.15 - PC Regular Meeting - Audio.mp3",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1535861.mp3",
+          "date_added": "2026/12/18 12:52 PM",
+          "file_id": "1535861"
+        },
         {
           "file_name": "2026.12.15 - PC Agenda.pdf",
           "category": "Public Information Handout",
@@ -524,151 +590,6 @@
           "url": "https://www.utah.gov/pmn/files/1488945.pdf",
           "date_added": "2026/09/15 06:37 PM",
           "file_id": "1488945"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1103555",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1103555.html",
-      "title": "Planning Commission Regular Meeting September 1, 2026",
-      "event_date": "September 1, 2026 07:00 PM",
-      "event_date_iso": "2026-09-01T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "CERTIFICATE OF POSTING: This agenda was posted on the Grantsville City Hall Notice Boards, the State Public Notice website at\r\nwww.utah.gov/pmn/index.html, and the Grantsville City website at www.grantsvilleut.gov. Notification was sent to the Tooele\r\nTranscript Bulletin.\r\nPUBLIC NOTICE\r\nThe Grantsville City Planning Commission will hold a Regular Meeting at 7:00 p.m. on\r\nTuesday, September 1, 2026 at 429 East Main Street, Grantsville, UT 84029. The agenda is as\r\nfollows:\r\nROLL CALL\r\nAGENDA\r\n1. Presentation, Public Hearing, Discussion and Consideration: Consideration of a request for\r\na Plat Extension for the Matthews Meadows Phase 2 Subdivision.\r\n2. Presentation and Discussion: Discussion of a proposed new use for an Animal Encounters\r\nFacility within the Chapters 2, 8, and 15.\r\n3. Presentation, Public Hearing, Discussion and Recommendation: Recommendation of\r\nproposed amendments to Chapter 9 of the Grantsville Land Use Ordinance.\r\n4. Approval of the minutes from the August 18, 2026 Planning Commission Regular Meeting.\r\n5. Report from City Staff.\r\n6. Open Forum for Planning Commissioners.\r\n7. Report from City Council.\r\n8. Adjourn.\r\nShelby Moore\r\nZoning Administrator\r\nGrantsville City Community & Economic Development\r\nJoin Zoom Meeting\r\nJoin Zoom Meeting: https://us02web.zoom.us/j/4358843411\r\nBy Phone, Dial: 1-253-215-8782\r\nMeeting ID: 435 884 3411\r\nScan QR code\r\nto join Zoom\r\nmeeting.",
-      "meeting_location": "429 E Main Street Grantsville , UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Shelby Moore",
-      "contact_email": "smoore@grantsvilleut.gov",
-      "posted_on": "August 21, 2026 10:16 AM",
-      "attachments": [
-        {
-          "file_name": "09.01.2026 Planning Commission Meeting Audio.m4a",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1483287.m4a",
-          "date_added": "2026/09/02 03:40 PM",
-          "file_id": "1483287"
-        },
-        {
-          "file_name": "2026.09.01 - Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1478241.pdf",
-          "date_added": "2026/08/21 10:15 AM",
-          "file_id": "1478241"
-        },
-        {
-          "file_name": "2026.09.01 - Public Notice - Animal Encounters Facilities.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1478243.pdf",
-          "date_added": "2026/08/21 10:15 AM",
-          "file_id": "1478243"
-        },
-        {
-          "file_name": "2026.09.01 - Public Notice - Ch. 9 Amendments.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1478245.pdf",
-          "date_added": "2026/08/21 10:16 AM",
-          "file_id": "1478245"
-        },
-        {
-          "file_name": "2026.09.01 - Public Notice - Plat Extension.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1478247.pdf",
-          "date_added": "2026/08/21 10:16 AM",
-          "file_id": "1478247"
-        },
-        {
-          "file_name": "2026.09.01 - Updated Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1480905.pdf",
-          "date_added": "2026/08/27 04:42 PM",
-          "file_id": "1480905"
-        },
-        {
-          "file_name": "2026.09.01 - Combined Planning Commission Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1480907.pdf",
-          "date_added": "2026/08/27 04:42 PM",
-          "file_id": "1480907"
-        },
-        {
-          "file_name": "2026.09.01 - PC Regular Meeting Minutes.docx.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1498479.pdf",
-          "date_added": "2026/10/08 09:20 AM",
-          "file_id": "1498479"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1100175",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1100175.html",
-      "title": "Planning Commission Regular Meeting August 18, 2026",
-      "event_date": "August 18, 2026 07:00 PM",
-      "event_date_iso": "2026-08-18T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "PUBLIC NOTICE \r\nThe Grantsville City Planning Commission will hold a Regular Meeting at 7:00 p.m. on Tuesday, August 18, 2026 at 429 East Main Street, Grantsville, UT 84029. The agenda is as follows: \r\nROLL CALL \r\nAGENDA \r\n1.\tPresentation, Public Hearing, Discussion, and Recommendation: Recommendation of proposed amendments to Chapter 9 of the Grantsville Land Use Ordinance.\r\n2.\tPresentation and Discussion: Discussion of a proposed new use for an Animal Encounters Facility within the R-1-21 zoning designation.\r\n3.\tPresentation, Public Hearing, Discussion, and Consideration: Consideration of an Order to Show Cause regarding the Conditional Use Permit for Green Wheel Tire Recycling, located at 167 Old Lincoln Highway.\r\n4.\tPresentation and Discussion: Discussion of a proposed use for Advanced Technology and Data Infrastructure Center.\r\n5.\tApproval of the minutes from the August 4, 2026 Planning Commission Regular Meeting.\r\n6.\tReport from City Staff.\r\n7.\tOpen Forum for Planning Commissioners.\r\n8.\tReport from City Council.\r\n9.\tAdjourn.\r\n\r\nShelby Moore \r\nZoning Administrator  \r\nGrantsville City Community & Economic Development\r\n\r\n\r\nCERTIFICATE OF POSTING: This agenda was posted on the Grantsville City Hall Notice Boards, the State Public Notice website at www.utah.gov/pmn/index.html, and the Grantsville City website at www.grantsvilleut.gov. Notification was sent to the Tooele",
-      "meeting_location": "429 E Main Street Grantsville , UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Shelby Moore",
-      "contact_email": "smoore@grantsvilleut.gov",
-      "posted_on": "August 07, 2026 08:59 AM",
-      "attachments": [
-        {
-          "file_name": "08.18.2026 Planning Commission Meeting Audio - Compressed.mp3",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1477127.mp3",
-          "date_added": "2026/08/19 01:27 PM",
-          "file_id": "1477127"
-        },
-        {
-          "file_name": "2026.08.18 - PC Regular Meeting Minutes.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1483289.pdf",
-          "date_added": "2026/09/02 03:44 PM",
-          "file_id": "1483289"
-        },
-        {
-          "file_name": "2026.08.18 - Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1471417.pdf",
-          "date_added": "2026/08/07 08:58 AM",
-          "file_id": "1471417"
-        },
-        {
-          "file_name": "2026.08.18 - Ch. 9 Amendments.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1471419.pdf",
-          "date_added": "2026/08/07 08:59 AM",
-          "file_id": "1471419"
-        },
-        {
-          "file_name": "2026.08.18 - Order to Show Cause.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1471421.pdf",
-          "date_added": "2026/08/07 08:59 AM",
-          "file_id": "1471421"
-        },
-        {
-          "file_name": "08.18.2026 - Combined Planning Commission Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1475315.pdf",
-          "date_added": "2026/08/14 02:29 PM",
-          "file_id": "1475315"
-        },
-        {
-          "file_name": "2026.08.18 -  Revised Agenda.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1475317.pdf",
-          "date_added": "2026/08/14 02:30 PM",
-          "file_id": "1475317"
         }
       ],
       "canceled": false

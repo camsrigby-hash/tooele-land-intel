@@ -4,7 +4,7 @@
   "public_body": "Planning Commission",
   "body_id": "531",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/531.html",
-  "scraped_at": "2026-12-15T04:35:21.372060+00:00",
+  "scraped_at": "2026-12-21T17:40:35.077914+00:00",
   "notices": [
     {
       "notice_id": "1127469",
@@ -179,32 +179,6 @@
           "url": "https://www.utah.gov/pmn/files/1468031.pdf",
           "date_added": "2026/07/30 06:26 PM",
           "file_id": "1468031"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1089445",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1089445.html",
-      "title": "Planning Commission Cancellation Notice 6.17.26 Meeting",
-      "event_date": "June 17, 2026 07:00 PM",
-      "event_date_iso": "2026-06-17T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "CANCELATION OF REGULAR MEETING\r\nOF THE VINEYARD PLANNING COMMISSION,\r\nWednesday, June 17, 2026, 7:00 p.m.\r\n\r\n\r\nCANCELATION NOTICE\r\n\r\nPUBLIC NOTICE is hereby given that the Vineyard City Planning Commission's regularly scheduled meeting for June 17, 2026, has been canceled. \r\nThe next scheduled meeting is on July 15, 2026.\r\n\r\n\r\nThe foregoing CANCELATION notice was posted on the Utah Public Notice Website and Vineyard Website, posted at the Vineyard City Offices and City Hall, and delivered electronically to city staff and each member of the Planning Commission.\r\n\r\n\r\nCANCELLATION NOTICING COMPLETED ON: June 15, 2026\r\n\r\nNOTICED BY:   /s/ Anthony Fletcher\r\n                          Anthony Fletcher, Long Range Planner",
-      "meeting_location": "125 S. Main Street Vineyard, UT 84059 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Robin Bond",
-      "contact_email": "robinr@vineyardutah.gov",
-      "posted_on": "June 16, 2026 10:41 AM",
-      "attachments": [
-        {
-          "file_name": "Planning Commission Cancellation Notice 06.17.2026.pdf",
-          "category": "Other",
-          "url": "https://www.utah.gov/pmn/files/1449591.pdf",
-          "date_added": "2026/06/16 10:41 AM",
-          "file_id": "1449591"
         }
       ],
       "canceled": false

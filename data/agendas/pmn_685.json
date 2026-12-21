@@ -4,7 +4,7 @@
   "public_body": "City Council",
   "body_id": "685",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/685.html",
-  "scraped_at": "2026-12-15T04:31:41.431387+00:00",
+  "scraped_at": "2026-12-21T17:37:11.379447+00:00",
   "notices": [
     {
       "notice_id": "1130685",
@@ -23,6 +23,13 @@
       "posted_on": "December 11, 2026 04:25 PM",
       "attachments": [
         {
+          "file_name": "12.16.2026_CCAudio.mp3",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1535787.mp3",
+          "date_added": "2026/12/18 11:52 AM",
+          "file_id": "1535787"
+        },
+        {
           "file_name": "12.16.2026_CCAgenda.pdf",
           "category": "Public Information Handout",
           "url": "https://www.utah.gov/pmn/files/1532483.pdf",
@@ -35,6 +42,13 @@
           "url": "https://www.utah.gov/pmn/files/1532485.pdf",
           "date_added": "2026/12/11 04:25 PM",
           "file_id": "1532485"
+        },
+        {
+          "file_name": "12.16.2026_Public Materials Distributed-Presented at CC Meeting.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1535983.pdf",
+          "date_added": "2026/12/18 04:02 PM",
+          "file_id": "1535983"
         }
       ],
       "canceled": false
@@ -86,6 +100,13 @@
           "url": "https://www.utah.gov/pmn/files/1527411.mp3",
           "date_added": "2026/12/04 08:13 AM",
           "file_id": "1527411"
+        },
+        {
+          "file_name": "12.02.2026_CCMinutes.pdf",
+          "category": "Meeting Minutes",
+          "url": "https://www.utah.gov/pmn/files/1535981.pdf",
+          "date_added": "2026/12/18 03:46 PM",
+          "file_id": "1535981"
         },
         {
           "file_name": "12.02.2026_CCAgenda.pdf",

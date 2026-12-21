@@ -4,12 +4,12 @@
   "public_body": "Grantsville City Council",
   "body_id": "1840",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1840.html",
-  "scraped_at": "2026-12-15T04:30:51.632019+00:00",
+  "scraped_at": "2026-12-21T17:36:25.416665+00:00",
   "notices": [
     {
       "notice_id": "1130723",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130723.html",
-      "title": "Grantsville City Council Regular Meeting and Public Hearing",
+      "title": "Grantsville City Council Regular Meeting and Public Hearing AMENDED AGENDA",
       "event_date": "December 16, 2026 07:00 PM",
       "event_date_iso": "2026-12-16T19:00:00",
       "notice_types": [
@@ -17,7 +17,7 @@
         "Meeting",
         "Hearing"
       ],
-      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, December 16, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 p.m. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n\r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the November 18, 2026 City Council Regular Meeting\r\n     b.\tApproval of Minutes from the December 2, 2026 City Council Regular Meeting\r\n     c.\tApproval of bills\r\n3.\tConsideration of Ordinance 2026-37 amending Chapter 8-5 of the Grantsville City Code Regarding the Historic Preservation Commission\r\n4.\tPublic Hearing Item: Consideration of Resolution 2026-86 approving amendments to the Fiscal Year 2027 Budget\r\n5.\tConsideration of Ordinance 2026-36 amending Section 5-1-1 of the Grantsville Municipal Code regarding adoption of the International Fire Code and future editions\r\n6.\tCouncil Reports\r\n7.\tClosed Session - (Imminent Litigation, Real Estate Negotiations, Personnel) as needed\r\n8.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
+      "agenda_text": "PUBLIC NOTICE:\r\nAMENDED AGENDA 12/15/2026 5:15 PM\r\n\r\nThe Grantsville City Council will hold a Regular Meeting and Public Hearing on Wednesday, December 16, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 p.m. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the November 18, 2026 City Council Regular Meeting\r\n     b.\tApproval of Minutes from the December 2, 2026 CDBG First Public Hearing Meeting\r\n     c.\tApproval of Minutes from the December 2, 2026 City Council Regular Meeting\r\n     d.\tApproval of bills\r\n3.\tConsideration of Ordinance 2026-37 amending Chapter 8-5 of the Grantsville City Code Regarding the Historic Preservation Commission\r\n4.\tPublic Hearing Item: Consideration of Resolution 2026-86 approving amendments to the Fiscal Year 2027 Budget\r\n5.\tConsideration of Ordinance 2026-36 amending Section 5-1-1 of the Grantsville Municipal Code regarding adoption of the International Fire Code and future editions\r\n6.\tCouncil Reports\r\n7.\tClosed Session - (Imminent Litigation, Real Estate Negotiations, Personnel) as needed\r\n8.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
       "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
       "contact_name": "Alicia Fairbourne",
       "contact_email": "afairbourne@grantsvilleut.gov",
@@ -31,11 +31,18 @@
           "file_id": "1532549"
         },
         {
-          "file_name": "12.16.2026 City Council Packet v1.pdf",
+          "file_name": "12.16.2026 City Council Meeting Agenda v2.pdf",
           "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1532551.pdf",
-          "date_added": "2026/12/11 07:51 PM",
-          "file_id": "1532551"
+          "url": "https://www.utah.gov/pmn/files/1534153.pdf",
+          "date_added": "2026/12/15 05:11 PM",
+          "file_id": "1534153"
+        },
+        {
+          "file_name": "12.16.2026 City Council Packet v2.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1534847.pdf",
+          "date_added": "2026/12/16 05:51 PM",
+          "file_id": "1534847"
         }
       ],
       "canceled": false
@@ -102,6 +109,33 @@
       "canceled": false
     },
     {
+      "notice_id": "1126493",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126493.html",
+      "title": "Notice of Public Hearing Proposed Fiscal Year 2027 Budget Amendment",
+      "event_date": "December 2, 2026 07:00 PM",
+      "event_date_iso": "2026-12-02T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "GRANTSVILLE CITY\r\n\r\nNOTICE OF PUBLIC HEARING\r\n\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENT\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 2, 2026, at 7:00 p.m. in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding proposed amendments to the Fiscal Year 2027 budget for the fiscal period beginning July 1, 2026, and ending June 30, 2027, pursuant to Utah Code §§ 10-6-113, 10-6-114, and 10-6-127.\r\n\r\nThe proposed budget amendment includes adjustments to anticipated revenues, expenditures, interfund transfers, and fund balances, including the proposed transfer of $18,461,458.25 from the Water Enterprise Fund to the General Fund and the appropriation of $1,683,569.00 for the purchase of a ladder truck for the Grantsville City Fire Department.\r\n\r\nThe proposed budget amendment and supporting financial documentation are available for public inspection at the Grantsville City Recorder's Office, located at 429 East Main Street, Grantsville, Utah, during regular business hours.\r\n\r\nAll interested persons are invited to attend the public hearing and provide comments regarding the proposed budget amendment. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov prior to the public hearing.\r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendment.\r\n\r\nIndividuals requiring special accommodations to participate in the public hearing should contact Grantsville City at 435-884-3411 at least 48 hours prior to the meeting.\r\n\r\nDated this 25th day of November, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 25, 2026 01:15 PM",
+      "attachments": [
+        {
+          "file_name": "12.02.2026 FY27 Budget Amendment and Fire Truck Purchase Public Hearing Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1523563.pdf",
+          "date_added": "2026/11/25 01:15 PM",
+          "file_id": "1523563"
+        }
+      ],
+      "canceled": false
+    },
+    {
       "notice_id": "1126633",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126633.html",
       "title": "Grantsville City Council Regular Meeting and Public Hearing",
@@ -143,60 +177,6 @@
       "canceled": false
     },
     {
-      "notice_id": "1126493",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126493.html",
-      "title": "Notice of Public Hearing Proposed Fiscal Year 2027 Budget Amendment",
-      "event_date": "December 2, 2026 07:00 PM",
-      "event_date_iso": "2026-12-02T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "GRANTSVILLE CITY\r\n\r\nNOTICE OF PUBLIC HEARING\r\n\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENT\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, December 2, 2026, at 7:00 p.m. in the Grantsville City Council Chambers, located at 429 East Main Street, Grantsville, Utah, to receive public comment regarding proposed amendments to the Fiscal Year 2027 budget for the fiscal period beginning July 1, 2026, and ending June 30, 2027, pursuant to Utah Code §§ 10-6-113, 10-6-114, and 10-6-127.\r\n\r\nThe proposed budget amendment includes adjustments to anticipated revenues, expenditures, interfund transfers, and fund balances, including the proposed transfer of $18,461,458.25 from the Water Enterprise Fund to the General Fund and the appropriation of $1,683,569.00 for the purchase of a ladder truck for the Grantsville City Fire Department.\r\n\r\nThe proposed budget amendment and supporting financial documentation are available for public inspection at the Grantsville City Recorder's Office, located at 429 East Main Street, Grantsville, Utah, during regular business hours.\r\n\r\nAll interested persons are invited to attend the public hearing and provide comments regarding the proposed budget amendment. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov prior to the public hearing.\r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendment.\r\n\r\nIndividuals requiring special accommodations to participate in the public hearing should contact Grantsville City at 435-884-3411 at least 48 hours prior to the meeting.\r\n\r\nDated this 25th day of November, 2026.\r\n\r\nAlicia Fairbourne\r\nCity Recorder\r\nGrantsville City",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "November 25, 2026 01:15 PM",
-      "attachments": [
-        {
-          "file_name": "12.02.2026 FY27 Budget Amendment and Fire Truck Purchase Public Hearing Notice.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1523563.pdf",
-          "date_added": "2026/11/25 01:15 PM",
-          "file_id": "1523563"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1125609",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125609.html",
-      "title": "Community Development Block Grant (CDBG) First Public Hearing Notice",
-      "event_date": "December 2, 2026 06:45 PM",
-      "event_date_iso": "2026-12-02T18:45:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "COMMUNITY DEVELOPMENT BLOCK GRANT (CDBG)\r\nFIRST PUBLIC HEARING NOTICE\r\n\r\nNotice is hereby given that Grantsville City will hold a public hearing on December 2, 2026 at Grantsville City Hall, located at 429 E Main St., Grantsville Utah, as well as electronically via Zoom at 6:45 p.m. Grantsville City is eligible to apply for funding under the Community Development Block Grant (CDBG) Small Cities Program, a federally funded program administered by the State of Utah, Division of Housing and Community Development (HCD).\r\n\r\nGrantsville City is eligible to apply for CDBG funding provided Grantsville City meets the applicable program requirements.\r\n\r\nThe purpose of the public hearing is to provide citizens with pertinent information about the\r\nCommunity Development Block Grant program and to allow for discussion of possible projects. This public hearing will cover eligible activities, program requirements, and expected funding allocations in the region. The CDBG Program can fund a broad range of activities, including, but not limited to: construction of public works and facilities, e.g., water and sewer lines, fire stations, acquisition of real property, and provision of public services such as food banks or homeless shelters. In the event that Grantsville City chooses to apply for CDBG funding, a second public hearing will be held at a later time to discuss the project. Further information can be obtained by contacting Alexis Stewart at 435-884-4600 or by email at astewart@grantsvilleut.gov.  \r\n\r\nIn compliance with the Americans with Disabilities Act, individuals needing special accommodations (including auxiliary communicative aids and services) during this hearing should notify Alicia Fairbourne at 435-884-4603 or by email at afairbourne@grantsvilleut.gov at 429 E Main St., Grantsville, Utah, 84029 at least three days prior to the hearing. Individuals with speech and/or hearing impairments may call the Relay Utah by dialing 711.\r\nSpanish Relay Utah: 1-888-346-3162.\r\n\r\nPublished on State of Utah's Public Meeting Notice Website - www.utah.gov/pmn on 11/23/2026",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "November 23, 2026 10:48 AM",
-      "attachments": [
-        {
-          "file_name": "2026 COMMUNITY DEVELOPMENT BLOCK GRANT First Public Hearing Notice.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1521875.pdf",
-          "date_added": "2026/11/23 10:48 AM",
-          "file_id": "1521875"
-        }
-      ],
-      "canceled": false
-    },
-    {
       "notice_id": "1126637",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1126637.html",
       "title": "Grantsville City Council Special Meeting and Public Hearing (CDBG First Public Hearing)",
@@ -226,6 +206,33 @@
           "url": "https://www.utah.gov/pmn/files/1523807.pdf",
           "date_added": "2026/11/25 05:49 PM",
           "file_id": "1523807"
+        }
+      ],
+      "canceled": false
+    },
+    {
+      "notice_id": "1125609",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1125609.html",
+      "title": "Community Development Block Grant (CDBG) First Public Hearing Notice",
+      "event_date": "December 2, 2026 06:45 PM",
+      "event_date_iso": "2026-12-02T18:45:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "COMMUNITY DEVELOPMENT BLOCK GRANT (CDBG)\r\nFIRST PUBLIC HEARING NOTICE\r\n\r\nNotice is hereby given that Grantsville City will hold a public hearing on December 2, 2026 at Grantsville City Hall, located at 429 E Main St., Grantsville Utah, as well as electronically via Zoom at 6:45 p.m. Grantsville City is eligible to apply for funding under the Community Development Block Grant (CDBG) Small Cities Program, a federally funded program administered by the State of Utah, Division of Housing and Community Development (HCD).\r\n\r\nGrantsville City is eligible to apply for CDBG funding provided Grantsville City meets the applicable program requirements.\r\n\r\nThe purpose of the public hearing is to provide citizens with pertinent information about the\r\nCommunity Development Block Grant program and to allow for discussion of possible projects. This public hearing will cover eligible activities, program requirements, and expected funding allocations in the region. The CDBG Program can fund a broad range of activities, including, but not limited to: construction of public works and facilities, e.g., water and sewer lines, fire stations, acquisition of real property, and provision of public services such as food banks or homeless shelters. In the event that Grantsville City chooses to apply for CDBG funding, a second public hearing will be held at a later time to discuss the project. Further information can be obtained by contacting Alexis Stewart at 435-884-4600 or by email at astewart@grantsvilleut.gov.  \r\n\r\nIn compliance with the Americans with Disabilities Act, individuals needing special accommodations (including auxiliary communicative aids and services) during this hearing should notify Alicia Fairbourne at 435-884-4603 or by email at afairbourne@grantsvilleut.gov at 429 E Main St., Grantsville, Utah, 84029 at least three days prior to the hearing. Individuals with speech and/or hearing impairments may call the Relay Utah by dialing 711.\r\nSpanish Relay Utah: 1-888-346-3162.\r\n\r\nPublished on State of Utah's Public Meeting Notice Website - www.utah.gov/pmn on 11/23/2026",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "November 23, 2026 10:48 AM",
+      "attachments": [
+        {
+          "file_name": "2026 COMMUNITY DEVELOPMENT BLOCK GRANT First Public Hearing Notice.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1521875.pdf",
+          "date_added": "2026/11/23 10:48 AM",
+          "file_id": "1521875"
         }
       ],
       "canceled": false
@@ -318,9 +325,9 @@
       "canceled": false
     },
     {
-      "notice_id": "1116389",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1116389.html",
-      "title": "Grantsville City Council Regular Meeting and Public Hearing",
+      "notice_id": "1115709",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1115709.html",
+      "title": "Notice of Public Hearing",
       "event_date": "October 21, 2026 07:00 PM",
       "event_date_iso": "2026-10-21T19:00:00",
       "notice_types": [
@@ -328,32 +335,25 @@
         "Meeting",
         "Hearing"
       ],
-      "agenda_text": "PUBLIC NOTICE:\r\n\r\nThe Grantsville City Council will hold its Regular Meeting and Public Hearing on Wednesday, October 21, 2026 in person at 429 East Main Street, Grantsville UT 84029 and electronically via Zoom beginning at 7:00 pm. \r\n\r\nThe agenda is as follows: \r\n\r\nROLL CALL \r\n\r\nAGENDA: \r\n1.\tPublic Comment\r\n2.\tSummary Action Items\r\n     a.\tApproval of Minutes from the October 5, 2026 City Council Regular Meeting\r\n     b.\tApproval of bills\r\n3.\tConsideration of Resolution 2026-78 appointing Russell Christensen as a member of the Grantsville City Planning Commission\r\n4.\tConsideration of Resolution 2026-79 appointing Ellona Oviatt as a member of the Grantsville City Planning Commission\r\n5.\tConsideration of Resolution 2026-71 approving a Master Development Agreement with VT Grantsville Land Co, LLC for the Deseret Subdivision\r\n6.\tConsideration of Resolution 2026-73 approving the First Amendment to the Amended and Restated Master Development Agreement for the Highlands Subdivision\r\n7.\tConsideration of Ordinance 2026-27 approving the Alington Planned Unit Development located at approximately 948 East Main Street (SR-138) within the Mixed Use (MU) zoning district\r\n8.\tConsideration of Resolution 2026-62 approving a Master Development Agreement for the Alington Flex Homes Planned Unit Development located at approximately 948 East Main Street (SR-138)\r\n9.\tPUBLIC HEARING ITEM: Consideration of Resolution 2026-74 approving amendments to the Grantsville City Fiscal Year 2027 Budget\r\n          (the floor will be opened to the public to present comments to the Council regarding this subject)\r\n10.\tConsideration of Ordinance 2026-32 amending Chapters 2, 8, and 15 of the Grantsville City Land Use Development and Management Code regarding animal encounter facilities\r\n11.\tConsideration of Resolution 2026-72 approving the second plat amendment for Stansbury Shadows Phase III Subdivision\r\n12.\tConsideration of Resolution 2026-70 approving the High Visibility Enforcement Overtime Agreement with the Utah Department of Public Safety, Highway Safety Office\r\n13.\tConsideration of Ordinance 2026-31 amending Chapters 2, 8, and 16 of the Grantsville City Land Use Development and Management Code regarding animal rescue land use\r\n14.\tConsideration of Resolution 2026-75 amending the Grantsville City Consolidated Fee Schedule regarding non-utility payment processing fees\r\n15.\tCouncil Reports\r\n16.\tAdjourn\r\n\r\nAlicia Fairbourne\t\t\r\nCity Recorder",
+      "agenda_text": "GRANTSVILLE CITY\r\nNOTICE OF PUBLIC HEARING\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENTS\r\n\r\nNOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, October 21, 2026, at 7:00 p.m., or as soon thereafter as the matter may be heard, at the Council Chambers of Grantsville City Hall, located at 429 E. Main Street, Grantsville, Utah and electronically via Zoom, to receive public comment regarding proposed amendments to the City's Fiscal Year 2027 budget, covering July 1, 2026, through June 30, 2027.\r\n\r\nThe public hearing will be conducted pursuant to Utah Code Sections 10-6-127, 10-6-113, and 10-6-114.\r\n\r\nThe proposed amendments include increased appropriations for general government professional services, dues and fees; library employee appreciation and grant expenditures; rodeo expenses; Building Department computer software; Community Development grant expenses; and Planning Commission stipends. The amendments also include reductions to Parks and Recreation and Cemetery salary appropriations, increases to Water and Sewer salary appropriations, a corresponding reduction to the Water capital water line project appropriation, and a reduction to the Sewer contribution to fund balance.\r\n\r\nThe proposed budget increases the amount budgeted for use of General Fund balance from $1,593,698 to $1,665,104, an increase of $71,406. The total Water and Sewer fund budgets remain unchanged, with adjustments to appropriations within those funds.\r\n\r\nCopies of the proposed budget amendments will be available for public inspection before the hearing at Grantsville City Hall, located at 429 E. Main Street, Grantsville, Utah and on the City's website at www.grantsvilleut.gov.\r\n\r\nAll interested persons are invited to attend the public hearing and will be given an opportunity to speak for or against the proposed amendments, including any affected revenue or expenditure item. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov before the hearing. Written comments must be received prior to 12:00 p.m. on the day of the meeting. \r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendments.\r\n\r\n\r\nDated this 14th day of October, 2026.\r\nAlicia Fairbourne\r\nGrantsville City Recorder",
       "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
       "contact_name": "Alicia Fairbourne",
       "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "October 16, 2026 10:24 PM",
+      "posted_on": "October 14, 2026 06:32 PM",
       "attachments": [
         {
-          "file_name": "10.21.2026 City Council Regular Meeting Minutes FINAL.pdf",
-          "category": "Meeting Minutes",
-          "url": "https://www.utah.gov/pmn/files/1520243.pdf",
-          "date_added": "2026/11/19 01:02 PM",
-          "file_id": "1520243"
+          "file_name": "10.21.2026 Public Hearing Notice Budget Amendment.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1501539.pdf",
+          "date_added": "2026/10/14 06:30 PM",
+          "file_id": "1501539"
         },
         {
-          "file_name": "10.21.2026 City Council Meeting Agenda.pdf",
+          "file_name": "A FY2027 Working Budget - 10.14.2026.pdf",
           "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1502959.pdf",
-          "date_added": "2026/10/16 10:24 PM",
-          "file_id": "1502959"
-        },
-        {
-          "file_name": "10.21.2026 City Council Packet.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1502961.pdf",
-          "date_added": "2026/10/16 10:24 PM",
-          "file_id": "1502961"
+          "url": "https://www.utah.gov/pmn/files/1501541.pdf",
+          "date_added": "2026/10/14 06:30 PM",
+          "file_id": "1501541"
         }
       ],
       "canceled": false
