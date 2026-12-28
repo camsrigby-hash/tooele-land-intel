@@ -4,8 +4,33 @@
   "public_body": "Planning Commission",
   "body_id": "183",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/183.html",
-  "scraped_at": "2026-12-21T17:40:16.451109+00:00",
+  "scraped_at": "2026-12-28T18:38:53.284731+00:00",
   "notices": [
+    {
+      "notice_id": "1132779",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1132779.html",
+      "title": "Planning Commission Public Notice",
+      "event_date": "January 6, 2027 06:30 PM",
+      "event_date_iso": "2027-01-06T18:30:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "NOTICE OF PUBLIC HEARINGS________________________________________\r\nNotice is hereby given that the American Fork City Planning Commission will hold a Public Hearing on January 6, 2027, in the City Hall, located at 31 N. Church Street, commencing at 6:30 PM. \r\nThe public and each affected entity is invited to provide information and comment for American Fork City to consider in the process of the proposed items.\r\n-\tNotice of public hearings and public meetings on adoption or modification of land use regulation.\r\no\tPublic hearing, review and action on proposed Code Text Amendments, amending Sections 17.4.402, 17.6.116, 17.12.202, 17.12.203, 17.12.205, 17.12.219, 17.12.220 and 5.36.030. The Code Text Amendments plans to provide new regulations and definitions for Body Art Establishments.\r\n \tDescription: The Code Text Amendments provide new regulations and definitions in relation to Body Art Establishments for land use and business licenses. \r\n\r\n-\tNotice of public hearings and public meetings to consider general plan modifications.\r\no\tPublic hearing, review, and action on a proposed Land Use Map Amendment, located at approximately 275 E 200 N, American Fork City. Consisting of 12.37 acres, the property proposes to change from the Attached Residential Land Use designation to the Civic Land Use designation. \r\n \tDescription: The Land Use Map Amendment is to change the property's associated land use with American Fork City's Public Works Building and Facilities. This is to clean up land remaining in a residential land use to correspond with the civic use for the public works facility.\r\n\r\no\tPublic hearing, review, and action on a proposed Zone Change, located at approximately 275 E 200 N, American Fork City. Consisting of 12.37 acres, the property proposes to change from the R2-7500 and R4-7500 Zones to the PF Zone.\r\n \tDescription: The Zone Change is to change the property's associated Zone with American Fork City's Public Works Building and Facilities. This is to clean up land remaining in a residential zone to correspond with the civic use for the public works facility.\r\n\r\no\tPublic hearing, review, and action on a proposed Land Use Map Amendment, located at approximately 760 W 620 S, American Fork City. Consisting of 10.63 acres, the property proposes to change from the Detached Residential Land Use designation to the Civic Land Use designation. \r\n \tDescription: The Land Use Map Amendment is to change the property's associated land use with American Fork City's temporary location for a fire station.\r\n\r\no\tPublic hearing, review, and action on a proposed Zone Change, located at approximately 760 W 620 S, American Fork City. Consisting of 3.60 acres, the property proposes to change from the RA-1 Zone to the PF Zone. \r\n \tDescription: The Zone Change is to change the property's associated Zone with American Fork City's temporary location for a fire station.\r\n\r\n\r\nShortly before the public hearing, supporting documentation is posted on the city website at www.americanfork.gov or available by contacting the City Recorder at 801.763.3000.",
+      "meeting_location": "31 N Church Street American Fork, UT 84003 Show in Apple Maps Show in Google Maps",
+      "contact_name": null,
+      "contact_email": null,
+      "posted_on": "December 22, 2026 05:17 PM",
+      "attachments": [
+        {
+          "file_name": "2027.01.06_PC Public Notice Letter.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1536987.pdf",
+          "date_added": "2026/12/22 05:17 PM",
+          "file_id": "1536987"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1130827",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130827.html",
@@ -356,32 +381,6 @@
         }
       ],
       "canceled": false
-    },
-    {
-      "notice_id": "1097205",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1097205.html",
-      "title": "Planning Commission Meeting - Canceled",
-      "event_date": "August 5, 2026 06:30 PM",
-      "event_date_iso": "2026-08-05T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting"
-      ],
-      "agenda_text": "Notice is hereby given that the American Fork City Planning Commission session on August 5, 2026, has been canceled. All agenda items will be carried over to the August 19, 2026, Planning Commission meeting. \r\n\r\n\r\nAMERICAN FORK CITY\r\nAMENDED PLANNING COMMISSION AGENDA\r\n________________________________________\r\nRegular Session\r\nAugust 5, 2026\r\nWednesday 6:30 PM\r\n\r\nAmerican Fork City Hall\r\n31 North Church Street\r\nAmerican Fork City, UT 84003\r\nhttps://www.americanfork.gov/AgendaCenter\r\n\r\nPlanning Commission Members\r\n\r\nChristine Anderson, Chair\r\nChris Christiansen, Vice Chair   \r\nGeoff Dupaix\r\nRod Martin\r\nDavid Bird\r\nHarold Dudley\r\nClaire Oldham\r\n\r\nNotice is hereby given that the American Fork City Planning Commission session on August 5, 2026, has been canceled. All agenda items will be carried over to the August 19, 2026, Planning Commission meeting. \r\n\r\n1.\tRegular Session\r\na.\tPledge of Allegiance\r\nb.\tRoll Call\r\n\r\n2.\tPublic Comments\r\na.\tUp to a 20-minute public comment period to receive public comments. Each speaker is limited to two minutes.\r\n\r\n3.\tCommon Consent Agenda (Common Consent is that class of Commission action that requires no further discussion or which is routine in nature. All items on the Common Consent Agenda are adopted by a single motion unless removed from the Common Consent Agenda).\r\na.\tApproval of the July 8, 2026, Planning Commission minutes\r\n\r\n4.\tAction Items (Action Items is that class of Commission action that requires further discussion on Site Plans and proposed zoning designation for annexing areas. The Planning Commission will have authority to approve Site Plans for final action and provide recommendations for the zone of annexing property.)\r\na.\tReview and action on a proposed Request for Consideration for a project known as Lone Automotive located at 105 S 700 E Unit E. The applicants for this project request to operate an Auto Dealership in the GC-1 General Commercial Zoning.  \r\nb.\tReview and recommendation on a proposed Request for Consideration for a project known as American Fork Hotel located at 714 S 600 E. The applicants for this project request consideration of an adjustment in parking to decrease the number of required parking stalls, as outlined in Section 17.5.133(D) of the American Fork Municipal Code.\r\n\r\n5.\tOther Business\r\na.\tUpcoming Projects\r\n\r\n6.\tAdjournment\r\n\r\nDated this 30th day of July 2026\r\n\r\nPatrick O'Brien\r\nDevelopment Services Director\r\n\r\n*The order of agenda items may change at the discretion of the Planning Commission Chair",
-      "meeting_location": "31 North Church Street American Fork, UT 84003 Show in Apple Maps Show in Google Maps",
-      "contact_name": null,
-      "contact_email": null,
-      "posted_on": "July 22, 2026 01:50 PM",
-      "attachments": [
-        {
-          "file_name": "2026.08.05_Planning Commission Amended Agenda - CANCELED.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1469005.pdf",
-          "date_added": "2026/08/03 12:47 PM",
-          "file_id": "1469005"
-        }
-      ],
-      "canceled": true
     }
   ]
 }

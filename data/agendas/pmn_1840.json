@@ -4,8 +4,61 @@
   "public_body": "Grantsville City Council",
   "body_id": "1840",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1840.html",
-  "scraped_at": "2026-12-21T17:36:25.416665+00:00",
+  "scraped_at": "2026-12-28T18:34:58.159916+00:00",
   "notices": [
+    {
+      "notice_id": "1132765",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1132765.html",
+      "title": "Notice of Ordinance Adoption",
+      "event_date": "December 22, 2026 04:00 PM",
+      "event_date_iso": "2026-12-22T16:00:00",
+      "notice_types": [
+        "Notice"
+      ],
+      "agenda_text": "NOTICE OF ORDINANCE ADOPTION\r\n\r\nPUBLIC NOTICE IS HEREBY GIVEN that at the regular Grantsville City Council Meetings held on October 21, November 4, and December 16, 2026, the Grantsville City Council adopted the following ordinances:\r\n\r\n-\tOrdinance 2026-31 amends Chapters 2, 8, and 16 of the Grantsville City Land Use Development and Management Code to establish Animal Rescue as a conditional use in the C-S zoning district, establishing standards for the operation of fully enclosed, nonprofit animal rescue facilities for cats and dogs.\r\n\r\n-\tOrdinance 2026-32 amends Chapters 2, 8, and 15 of the Grantsville City Land Use Development and Management Code to establish Animal Encounter Facilities as a conditional use in the R-1-21 zoning district, establishing minimum property requirements, operational standards, and regulations governing public interaction with domesticated farm animals.\r\n\r\n-\tOrdinance 2026-33 approves the rezoning of approximately 6.34 acres of property located at 848 North Cooley Street from RR-2.5 (Rural Residential) to RR-1 (Rural Residential) for the proposed Storybook Subdivision.\r\n\r\n-\tOrdinance 2026-37 amends Chapter 8-5 of the Grantsville City Code to clarify the administrative support, procedural authority, and financial responsibilities of the Historic Preservation Commission, including the designation of a staff liaison, adoption of bylaws, and management of donations and grant funds.\r\n\r\nComplete copies of the adopted ordinances are available for review at the Grantsville City Recorder's office during regular business hours and online through the City's website at https://grantsville.municipalcodeonline.com/book?type=orddoc#name=2026 and the Utah Public Notice Website at https://www.utah.gov/pmn/sitemap/publicbody/1840.html.\r\n\r\nAlicia Fairbourne\r\nGrantsville City Recorder\r\n\r\nPublished and posted on December 22, 2026 in accordance with UCA § 10-3-711",
+      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Alicia Fairbourne",
+      "contact_email": "afairbourne@grantsvilleut.gov",
+      "posted_on": "December 22, 2026 04:19 PM",
+      "attachments": [
+        {
+          "file_name": "Ord 31, 32, 33, 37.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1536961.pdf",
+          "date_added": "2026/12/22 04:18 PM",
+          "file_id": "1536961"
+        },
+        {
+          "file_name": "ORDINANCE_2026-31 AMENDING CH 2, 8, AND 16 OF GLUDMC REGARDING ANIMAL RESCUE LAND USE.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1536963.pdf",
+          "date_added": "2026/12/22 04:18 PM",
+          "file_id": "1536963"
+        },
+        {
+          "file_name": "ORDINANCE_2026-32 AMENDING CH 2, 8, AND 15 OF GLUDMC REGARDING ANIMAL ENCOUNTER FACILITIES.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1536965.pdf",
+          "date_added": "2026/12/22 04:19 PM",
+          "file_id": "1536965"
+        },
+        {
+          "file_name": "ORDINANCE_2026-33 Storybook Rezone.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1536967.pdf",
+          "date_added": "2026/12/22 04:19 PM",
+          "file_id": "1536967"
+        },
+        {
+          "file_name": "ORDINANCE_2026-37 Amending Chapters 8-5 of the Grantsville City Code Regarding the Historic Preservation Commission.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1536969.pdf",
+          "date_added": "2026/12/22 04:19 PM",
+          "file_id": "1536969"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1130723",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1130723.html",
@@ -320,40 +373,6 @@
           "url": "https://www.utah.gov/pmn/files/1509195.pdf",
           "date_added": "2026/10/31 03:47 PM",
           "file_id": "1509195"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1115709",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1115709.html",
-      "title": "Notice of Public Hearing",
-      "event_date": "October 21, 2026 07:00 PM",
-      "event_date_iso": "2026-10-21T19:00:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "GRANTSVILLE CITY\r\nNOTICE OF PUBLIC HEARING\r\nPROPOSED FISCAL YEAR 2027 BUDGET AMENDMENTS\r\n\r\nNOTICE IS HEREBY GIVEN that the Grantsville City Council will hold a public hearing on Wednesday, October 21, 2026, at 7:00 p.m., or as soon thereafter as the matter may be heard, at the Council Chambers of Grantsville City Hall, located at 429 E. Main Street, Grantsville, Utah and electronically via Zoom, to receive public comment regarding proposed amendments to the City's Fiscal Year 2027 budget, covering July 1, 2026, through June 30, 2027.\r\n\r\nThe public hearing will be conducted pursuant to Utah Code Sections 10-6-127, 10-6-113, and 10-6-114.\r\n\r\nThe proposed amendments include increased appropriations for general government professional services, dues and fees; library employee appreciation and grant expenditures; rodeo expenses; Building Department computer software; Community Development grant expenses; and Planning Commission stipends. The amendments also include reductions to Parks and Recreation and Cemetery salary appropriations, increases to Water and Sewer salary appropriations, a corresponding reduction to the Water capital water line project appropriation, and a reduction to the Sewer contribution to fund balance.\r\n\r\nThe proposed budget increases the amount budgeted for use of General Fund balance from $1,593,698 to $1,665,104, an increase of $71,406. The total Water and Sewer fund budgets remain unchanged, with adjustments to appropriations within those funds.\r\n\r\nCopies of the proposed budget amendments will be available for public inspection before the hearing at Grantsville City Hall, located at 429 E. Main Street, Grantsville, Utah and on the City's website at www.grantsvilleut.gov.\r\n\r\nAll interested persons are invited to attend the public hearing and will be given an opportunity to speak for or against the proposed amendments, including any affected revenue or expenditure item. Written comments may also be submitted to the City Recorder at afairbourne@grantsvilleut.gov before the hearing. Written comments must be received prior to 12:00 p.m. on the day of the meeting. \r\n\r\nFollowing the public hearing, the City Council may consider adoption of the proposed budget amendments.\r\n\r\n\r\nDated this 14th day of October, 2026.\r\nAlicia Fairbourne\r\nGrantsville City Recorder",
-      "meeting_location": "429 E Main St. Grantsville, UT 84029 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Alicia Fairbourne",
-      "contact_email": "afairbourne@grantsvilleut.gov",
-      "posted_on": "October 14, 2026 06:32 PM",
-      "attachments": [
-        {
-          "file_name": "10.21.2026 Public Hearing Notice Budget Amendment.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1501539.pdf",
-          "date_added": "2026/10/14 06:30 PM",
-          "file_id": "1501539"
-        },
-        {
-          "file_name": "A FY2027 Working Budget - 10.14.2026.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1501541.pdf",
-          "date_added": "2026/10/14 06:30 PM",
-          "file_id": "1501541"
         }
       ],
       "canceled": false

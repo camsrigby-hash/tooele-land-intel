@@ -4,8 +4,41 @@
   "public_body": "Planning Commission",
   "body_id": "531",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/531.html",
-  "scraped_at": "2026-12-21T17:40:35.077914+00:00",
+  "scraped_at": "2026-12-28T18:39:13.564703+00:00",
   "notices": [
+    {
+      "notice_id": "1132757",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1132757.html",
+      "title": "Vineyard Planning Commission 01/06/2027",
+      "event_date": "January 6, 2027 07:00 PM",
+      "event_date_iso": "2027-01-06T19:00:00",
+      "notice_types": [
+        "Notice",
+        "Hearing"
+      ],
+      "agenda_text": "NOTICE OF A REGULAR\r\nPLANNING COMMISSION MEETING\r\nJanuary 6, 2027, at 7:00 PM\r\n________________\r\nPUBLIC NOTICE is hereby given that the Vineyard Planning Commission will hold a regularly\r\nscheduled Planning Commission meeting on Wednesday, January 6, 2027, at 7:00 PM, in the\r\nCity Council Chambers at City Hall, 125 South Main Street, Vineyard, UT. This meeting can\r\nalso be viewed on our live stream page.\r\n-PUBLIC COMMENTS PC\r\nTime dedicated for public comment. Comments will be limited to three (3) minutes. No\r\nactions may be taken by the Planning Commission due to the need for proper public\r\nnoticing. Public comments can be submitted ahead of time to planning@vineyardutah.gov.\r\n- CONSENT ITEMS\r\n4.1. Approval of 11/10/2026 and 12/2/2026 Meeting Minutes\r\n5. BUSINESS ITEMS\r\n5.2. Approve the 2027 Planning Commission meeting schedule\r\n5.3. Updating parking standards for public assembly areas\r\n5.4. SB 284 General Provisions\r\n5.5  Proposal of Ordinance to amend the zoning ordinance section 15.06.030 Vineyard Planning Commission",
+      "meeting_location": "125 South Main Street Vineyard, UT 84059 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Robin Bond",
+      "contact_email": "robinr@vineyardutah.gov",
+      "posted_on": "December 22, 2026 03:46 PM",
+      "attachments": [
+        {
+          "file_name": "Planning Commission Agenda 01062027.pdf",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1537193.pdf",
+          "date_added": "2026/12/23 01:27 PM",
+          "file_id": "1537193"
+        },
+        {
+          "file_name": "Planning Commission packet 01062027.pdf",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1537195.pdf",
+          "date_added": "2026/12/23 01:27 PM",
+          "file_id": "1537195"
+        }
+      ],
+      "canceled": false
+    },
     {
       "notice_id": "1127469",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html",

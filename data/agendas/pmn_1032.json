@@ -4,7 +4,7 @@
   "public_body": "Planning Commission",
   "body_id": "1032",
   "body_url": "https://www.utah.gov/pmn/sitemap/publicbody/1032.html",
-  "scraped_at": "2026-12-21T17:38:54.937256+00:00",
+  "scraped_at": "2026-12-28T18:37:30.779324+00:00",
   "notices": [
     {
       "notice_id": "1129453",
@@ -94,6 +94,33 @@
       "canceled": false
     },
     {
+      "notice_id": "1120105",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120105.html",
+      "title": "Notice of Public Hearing",
+      "event_date": "November 10, 2026 06:30 PM",
+      "event_date_iso": "2026-11-10T18:30:00",
+      "notice_types": [
+        "Notice",
+        "Meeting",
+        "Hearing"
+      ],
+      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the South Jordan City Planning Commission will hold an in-person meeting on Tuesday November 10, 2026 beginning at 6:30 PM in the South Jordan City Hall, located at 1600 W. Towne Center Drive, South Jordan, Utah for the purpose of receiving public input on and reviewing each of the following:\r\n\r\n-\tPLZBA202600197 - Brown Residential Zone Amendment, Rezone, 2929 W 11400 S, VAL Y BROWN (applicant)\r\n\r\nThe meeting may also be joined virtually via Zoom.us phone and video conferencing.  All those who desire to attend the meeting via Zoom, please visit https://www.sjc.utah.gov/planning-commission/  for further instructions on the day of the meeting. Ability to connect and view is dependent on an individual's internet connection, not the City. \r\n\r\nPublic comment allowed only in person or written.  To assure your comments are reviewed and included in the record, written comments may be submitted in advance of the meeting by emailing Greg Schindler at gschindler@sjc.utah.gov, by 12:00 p.m. on November 10, 2026.  Any attachments to the email must be less than 20 Mb in size.\r\nQuestions may be addressed Monday through Friday during regular business hours at the South Jordan City Offices at 801-254-3742.",
+      "meeting_location": "1600 West Towne Center Drive Council Chamber and Zoom South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
+      "contact_name": "Anna Crookston",
+      "contact_email": "acrookston@sjc.utah.gov",
+      "posted_on": "November 03, 2026 08:40 AM",
+      "attachments": [
+        {
+          "file_name": "11-10-26 Notice of Public Hearing.pdf",
+          "category": "Audio Recording",
+          "url": "https://www.utah.gov/pmn/files/1509845.pdf",
+          "date_added": "2026/11/03 08:39 AM",
+          "file_id": "1509845"
+        }
+      ],
+      "canceled": false
+    },
+    {
       "notice_id": "1121163",
       "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1121163.html",
       "title": "Planning Commission Agenda",
@@ -135,28 +162,28 @@
       "canceled": false
     },
     {
-      "notice_id": "1120105",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1120105.html",
+      "notice_id": "1115739",
+      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1115739.html",
       "title": "Notice of Public Hearing",
-      "event_date": "November 10, 2026 06:30 PM",
-      "event_date_iso": "2026-11-10T18:30:00",
+      "event_date": "October 27, 2026 06:30 PM",
+      "event_date_iso": "2026-10-27T18:30:00",
       "notice_types": [
         "Notice",
         "Meeting",
         "Hearing"
       ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the South Jordan City Planning Commission will hold an in-person meeting on Tuesday November 10, 2026 beginning at 6:30 PM in the South Jordan City Hall, located at 1600 W. Towne Center Drive, South Jordan, Utah for the purpose of receiving public input on and reviewing each of the following:\r\n\r\n-\tPLZBA202600197 - Brown Residential Zone Amendment, Rezone, 2929 W 11400 S, VAL Y BROWN (applicant)\r\n\r\nThe meeting may also be joined virtually via Zoom.us phone and video conferencing.  All those who desire to attend the meeting via Zoom, please visit https://www.sjc.utah.gov/planning-commission/  for further instructions on the day of the meeting. Ability to connect and view is dependent on an individual's internet connection, not the City. \r\n\r\nPublic comment allowed only in person or written.  To assure your comments are reviewed and included in the record, written comments may be submitted in advance of the meeting by emailing Greg Schindler at gschindler@sjc.utah.gov, by 12:00 p.m. on November 10, 2026.  Any attachments to the email must be less than 20 Mb in size.\r\nQuestions may be addressed Monday through Friday during regular business hours at the South Jordan City Offices at 801-254-3742.",
-      "meeting_location": "1600 West Towne Center Drive Council Chamber and Zoom South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
+      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the South Jordan City Planning Commission will hold an in-person meeting on Tuesday, October 27, 2026 beginning at 6:30 PM in the South Jordan City Hall, located at 1600 W. Towne Center Drive, South Jordan, Utah for the purpose of receiving public input on and reviewing each of the following:\r\n\r\n-\tPLCUP202600189 - IEC Education of Utah, Conditional Use Permit, 10888 S. 300 W., Sandi Monsen (applicant)\r\n\r\n-\tPLZTA202600194 - Monopole Distance Requirement Reduction, City Code Amendment - Ordinance 2026-26, Rocky Schutjer / RAGE Development (applicant)\r\n\r\nThe meeting may also be joined virtually via Zoom.us phone and video conferencing.  All those who desire to attend the meeting via Zoom, please visit https://www.sjc.utah.gov/planning-commission/  for further instructions on the day of the meeting. Ability to connect and view is dependent on an individual's internet connection, not the City. \r\n\r\nPublic comment allowed only in person or written.  To assure your comments are reviewed and included in the record, written comments may be submitted in advance of the meeting by emailing Greg Schindler at gschindler@sjc.utah.gov, by 12:00 p.m. on October 27, 2026.  Any attachments to the email must be less than 20 Mb in size.\r\nQuestions may be addressed Monday through Friday during regular business hours at the South Jordan City Offices at 801-254-3742.",
+      "meeting_location": "1600 W. Towne Center Drive City Council Chambers South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
       "contact_name": "Anna Crookston",
       "contact_email": "acrookston@sjc.utah.gov",
-      "posted_on": "November 03, 2026 08:40 AM",
+      "posted_on": "October 15, 2026 08:45 AM",
       "attachments": [
         {
-          "file_name": "11-10-26 Notice of Public Hearing.pdf",
-          "category": "Audio Recording",
-          "url": "https://www.utah.gov/pmn/files/1509845.pdf",
-          "date_added": "2026/11/03 08:39 AM",
-          "file_id": "1509845"
+          "file_name": "10-27-2026 Notice Planning Commission State Notice Website Combined.pdf",
+          "category": "Public Information Handout",
+          "url": "https://www.utah.gov/pmn/files/1501651.pdf",
+          "date_added": "2026/10/15 08:44 AM",
+          "file_id": "1501651"
         }
       ],
       "canceled": false
@@ -198,33 +225,6 @@
           "url": "https://www.utah.gov/pmn/files/1506357.pdf",
           "date_added": "2026/10/23 03:51 PM",
           "file_id": "1506357"
-        }
-      ],
-      "canceled": false
-    },
-    {
-      "notice_id": "1115739",
-      "notice_url": "https://www.utah.gov/pmn/sitemap/notice/1115739.html",
-      "title": "Notice of Public Hearing",
-      "event_date": "October 27, 2026 06:30 PM",
-      "event_date_iso": "2026-10-27T18:30:00",
-      "notice_types": [
-        "Notice",
-        "Meeting",
-        "Hearing"
-      ],
-      "agenda_text": "NOTICE OF PUBLIC HEARING\r\n\r\nNotice is hereby given that the South Jordan City Planning Commission will hold an in-person meeting on Tuesday, October 27, 2026 beginning at 6:30 PM in the South Jordan City Hall, located at 1600 W. Towne Center Drive, South Jordan, Utah for the purpose of receiving public input on and reviewing each of the following:\r\n\r\n-\tPLCUP202600189 - IEC Education of Utah, Conditional Use Permit, 10888 S. 300 W., Sandi Monsen (applicant)\r\n\r\n-\tPLZTA202600194 - Monopole Distance Requirement Reduction, City Code Amendment - Ordinance 2026-26, Rocky Schutjer / RAGE Development (applicant)\r\n\r\nThe meeting may also be joined virtually via Zoom.us phone and video conferencing.  All those who desire to attend the meeting via Zoom, please visit https://www.sjc.utah.gov/planning-commission/  for further instructions on the day of the meeting. Ability to connect and view is dependent on an individual's internet connection, not the City. \r\n\r\nPublic comment allowed only in person or written.  To assure your comments are reviewed and included in the record, written comments may be submitted in advance of the meeting by emailing Greg Schindler at gschindler@sjc.utah.gov, by 12:00 p.m. on October 27, 2026.  Any attachments to the email must be less than 20 Mb in size.\r\nQuestions may be addressed Monday through Friday during regular business hours at the South Jordan City Offices at 801-254-3742.",
-      "meeting_location": "1600 W. Towne Center Drive City Council Chambers South Jordan, UT 84095 Show in Apple Maps Show in Google Maps",
-      "contact_name": "Anna Crookston",
-      "contact_email": "acrookston@sjc.utah.gov",
-      "posted_on": "October 15, 2026 08:45 AM",
-      "attachments": [
-        {
-          "file_name": "10-27-2026 Notice Planning Commission State Notice Website Combined.pdf",
-          "category": "Public Information Handout",
-          "url": "https://www.utah.gov/pmn/files/1501651.pdf",
-          "date_added": "2026/10/15 08:44 AM",
-          "file_id": "1501651"
         }
       ],
       "canceled": false
